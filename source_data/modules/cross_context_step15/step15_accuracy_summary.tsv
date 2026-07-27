@@ -1,0 +1,3 @@
+metric	n_test_samples	n_correct	accuracy
+euclidean	10	4	0.4
+cosine	10	4	0.4

@@ -1,0 +1,38 @@
+# Local environment and secrets
+.env
+*.env.local
+
+# Internal repository preparation
+internal_inventory_DO_NOT_UPLOAD/
+internal_staging_DO_NOT_UPLOAD/
+
+# Deposited separately on Zenodo
+zenodo_large_files/
+
+# Generated upload archives
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp

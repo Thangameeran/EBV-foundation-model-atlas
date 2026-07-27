@@ -1,0 +1,9 @@
+train_donor	test_donor	test_sample	actual_dpi	pred_dpi_euclidean	pred_dpi_cosine	correct_euclidean	correct_cosine
+TX1241	TX1242	GSE189141__TX1242_0	0	0	0	True	True
+TX1241	TX1242	GSE189141__TX1242_2	2	2	2	True	True
+TX1241	TX1242	GSE189141__TX1242_5	5	5	5	True	True
+TX1241	TX1242	GSE189141__TX1242_8	8	5	5	False	False
+TX1242	TX1241	GSE189141__TX1241_0	0	0	0	True	True
+TX1242	TX1241	GSE189141__TX1241_2	2	2	2	True	True
+TX1242	TX1241	GSE189141__TX1241_5	5	8	8	False	False
+TX1242	TX1241	GSE189141__TX1241_8	8	8	8	True	True

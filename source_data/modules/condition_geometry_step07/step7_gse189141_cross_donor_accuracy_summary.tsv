@@ -1,0 +1,7 @@
+metric	train_donor	test_donor	n_test_samples	n_correct	accuracy
+euclidean	TX1241	TX1242	4	3	0.75
+euclidean	TX1242	TX1241	4	3	0.75
+euclidean	overall	overall	8	6	0.75
+cosine	TX1241	TX1242	4	3	0.75
+cosine	TX1242	TX1241	4	3	0.75
+cosine	overall	overall	8	6	0.75

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software release and associated manuscript."
+type: software
+title: "A foundation-model atlas reveals context-constrained host-response geometry across EBV-associated B-cell states"
+version: "1.0.0"
+date-released: "2026-07-27"
+doi: "10.5281/zenodo.21619106"
+repository-code: "https://github.com/Thangameeran/EBV-foundation-model-atlas"
+url: "https://doi.org/10.5281/zenodo.21619106"
+license: MIT
+authors:
+  - family-names: "S"
+    given-names: "Meeran"
+    affiliation: "National Dong Hwa University, Taiwan"
+  - family-names: "Peng"
+    given-names: "Chih-Wen"
+    affiliation: "National Dong Hwa University, Taiwan"
+keywords:
+  - Epstein-Barr virus
+  - foundation models
+  - single-cell RNA sequencing
+  - scGPT
+  - Geneformer
+  - LoRA
+  - representation learning
+  - response geometry
