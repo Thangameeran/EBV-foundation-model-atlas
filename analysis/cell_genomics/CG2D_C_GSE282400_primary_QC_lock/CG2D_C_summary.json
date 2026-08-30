@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "input_shape": [
+    41309,
+    33637
+  ],
+  "primary_QC_rule": "n_genes_by_counts >= 200 AND total_counts >= 500",
+  "primary_mitochondrial_cutoff": null,
+  "cells_before": 41309,
+  "cells_after": 40097,
+  "cells_removed": 1212,
+  "retained_percent": 97.06601466992664,
+  "features_before": 33637,
+  "features_after": 33637,
+  "gene_filtering_applied": false,
+  "normalization_applied": false,
+  "sensitivity_rules_locked": [
+    ">=300 genes AND >=500 UMIs",
+    ">=300 genes AND >=500 UMIs AND mt<=50%",
+    ">=300 genes AND >=500 UMIs AND mt<=20%"
+  ],
+  "guardrail": "QC selection used technical complexity metrics only. No EBV abundance, genotype, timepoint, embedding, or downstream biological endpoint entered rule selection."
+}

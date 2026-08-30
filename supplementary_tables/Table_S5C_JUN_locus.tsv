@@ -1,0 +1,41 @@
+record_type	donor	day	chrom	start	end	distance_from_TSS_kb	metric	value	direction	main_figure
+Locus definition			1	58759048.0	58809048.0		Locked integrated locus window	±25 kb		Figure 4F
+Locus definition			1	58776844.0	58784048.0	0.0	JUN TSS	58784048	minus strand	Figure 4F
+Dynamic architecture			1	58759048.0	58809048.0		Dual-concordant 500-bp bins	149	113 UP; 35 DOWN	Figure 4F
+Dynamic architecture			1	58759048.0	58809048.0		Fraction total dynamic score captured	0.7167997696806038		Figure 4F
+Promoter accessibility	TX1241	0	1			0.0	Mean fragments per 1,000 retained cells	451.2972489375978		Figure 4F
+Promoter accessibility	TX1241	0	1			0.0	Mean accessible retained cells (%)	28.784108700514427		Figure 4F
+Promoter accessibility	TX1241	2	1			0.0	Mean fragments per 1,000 retained cells	318.35163845876843		Figure 4F
+Promoter accessibility	TX1241	2	1			0.0	Mean accessible retained cells (%)	22.211469211379185		Figure 4F
+Promoter accessibility	TX1241	5	1			0.0	Mean fragments per 1,000 retained cells	163.94160949471683		Figure 4F
+Promoter accessibility	TX1241	5	1			0.0	Mean accessible retained cells (%)	13.508438079022486		Figure 4F
+Promoter accessibility	TX1241	8	1			0.0	Mean fragments per 1,000 retained cells	240.10023511941588		Figure 4F
+Promoter accessibility	TX1241	8	1			0.0	Mean accessible retained cells (%)	18.21170028461824		Figure 4F
+Promoter accessibility	TX1242	0	1			0.0	Mean fragments per 1,000 retained cells	435.309491576414		Figure 4F
+Promoter accessibility	TX1242	0	1			0.0	Mean accessible retained cells (%)	28.55464049338147		Figure 4F
+Promoter accessibility	TX1242	2	1			0.0	Mean fragments per 1,000 retained cells	292.79885760913913		Figure 4F
+Promoter accessibility	TX1242	2	1			0.0	Mean accessible retained cells (%)	21.869645042839657		Figure 4F
+Promoter accessibility	TX1242	5	1			0.0	Mean fragments per 1,000 retained cells	272.8650938694135		Figure 4F
+Promoter accessibility	TX1242	5	1			0.0	Mean accessible retained cells (%)	20.65127097524506		Figure 4F
+Promoter accessibility	TX1242	8	1			0.0	Mean fragments per 1,000 retained cells	407.7114531916674		Figure 4F
+Promoter accessibility	TX1242	8	1			0.0	Mean accessible retained cells (%)	27.222245461390447		Figure 4F
+Dynamic bin rank 1	TX1241/TX1242	D8-D0	1	58785048.0	58785548.0	1.25	Donor-concordant dynamic bin	132.3993301884446	DOWN	Figure 4F
+Dynamic bin rank 2	TX1241/TX1242	D8-D0	1	58784548.0	58785048.0	0.75	Donor-concordant dynamic bin	100.05632268301554	DOWN	Figure 4F
+Dynamic bin rank 3	TX1241/TX1242	D8-D0	1	58784048.0	58784548.0	0.25	Donor-concordant dynamic bin	89.22090109648298	DOWN	Figure 4F
+Dynamic bin rank 4	TX1241/TX1242	D8-D0	1	58806048.0	58806548.0	22.25	Donor-concordant dynamic bin	61.09991142604967	DOWN	Figure 4F
+Dynamic bin rank 5	TX1241/TX1242	D8-D0	1	58813048.0	58813548.0	29.25	Donor-concordant dynamic bin	26.79022219295933	DOWN	Figure 4F
+Dynamic bin rank 6	TX1241/TX1242	D8-D0	1	58854548.0	58855048.0	70.75	Donor-concordant dynamic bin	24.48490719215845	DOWN	Figure 4F
+Dynamic bin rank 7	TX1241/TX1242	D8-D0	1	58857548.0	58858048.0	73.75	Donor-concordant dynamic bin	22.481901611759103	UP	Figure 4F
+Dynamic bin rank 8	TX1241/TX1242	D8-D0	1	58781048.0	58781548.0	-2.75	Donor-concordant dynamic bin	14.529928203178564	UP	Figure 4F
+Dynamic bin rank 9	TX1241/TX1242	D8-D0	1	58780548.0	58781048.0	-3.25	Donor-concordant dynamic bin	10.306304737679454	UP	Figure 4F
+Dynamic bin rank 10	TX1241/TX1242	D8-D0	1	58726548.0	58727048.0	-57.25	Donor-concordant dynamic bin	7.120908517653302	UP	Figure 4F
+Dynamic bin rank 11	TX1241/TX1242	D8-D0	1	58812548.0	58813048.0	28.75	Donor-concordant dynamic bin	6.756711312941924	DOWN	Figure 4F
+Dynamic bin rank 12	TX1241/TX1242	D8-D0	1	58816548.0	58817048.0	32.75	Donor-concordant dynamic bin	6.2148058737475935	DOWN	Figure 4F
+Dynamic bin rank 13	TX1241/TX1242	D8-D0	1	58780048.0	58780548.0	-3.75	Donor-concordant dynamic bin	5.559705521297158	UP	Figure 4F
+Dynamic bin rank 14	TX1241/TX1242	D8-D0	1	58816048.0	58816548.0	32.25	Donor-concordant dynamic bin	4.682889552471977	DOWN	Figure 4F
+Dynamic bin rank 15	TX1241/TX1242	D8-D0	1	58815048.0	58815548.0	31.25	Donor-concordant dynamic bin	3.9957945998482094	DOWN	Figure 4F
+Dynamic bin rank 16	TX1241/TX1242	D8-D0	1	58807048.0	58807548.0	23.25	Donor-concordant dynamic bin	3.9625151880968223	DOWN	Figure 4F
+Dynamic bin rank 17	TX1241/TX1242	D8-D0	1	58731548.0	58732048.0	-52.25	Donor-concordant dynamic bin	3.9245891886806654	UP	Figure 4F
+Dynamic bin rank 18	TX1241/TX1242	D8-D0	1	58841548.0	58842048.0	57.75	Donor-concordant dynamic bin	3.8340915174888224	DOWN	Figure 4F
+Dynamic bin rank 19	TX1241/TX1242	D8-D0	1	58710548.0	58711048.0	-73.25	Donor-concordant dynamic bin	2.5752867736423246	UP	Figure 4F
+Dynamic bin rank 20	TX1241/TX1242	D8-D0	1	58806548.0	58807048.0	22.75	Donor-concordant dynamic bin	2.479438873252368	DOWN	Figure 4F

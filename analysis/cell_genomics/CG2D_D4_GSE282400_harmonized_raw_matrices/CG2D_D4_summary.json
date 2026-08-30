@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "cells": 40097,
+  "source_features": 33637,
+  "locked_host_genes": 21490,
+  "locked_host_symbols_present": 21490,
+  "locked_host_symbol_coverage": 1.0,
+  "unique_one_feature_host_symbols": 21479,
+  "multi_feature_host_symbols_summed": 11,
+  "host_source_feature_rows_used": 21501,
+  "corrected_EBV_features": 99,
+  "old_regex_EBV_features": 56,
+  "rescued_EBV_reference_features": 43,
+  "host_duplicate_count_conservation": true,
+  "corrected_EBV_equals_prior_all_nonhuman_counts": true,
+  "zero_expression_locked_genes": 3140,
+  "normalization_applied": false,
+  "model_inference_applied": false,
+  "independence_guardrail": "The GSE282400 host feature space was projected onto the pre-existing frozen Stage-1 21,490-gene universe. GSE282400 did not define, expand, or tune this universe."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "representation": "frozen scGPT",
+  "primary_seed": 1701,
+  "source_cells": 40097,
+  "embedded_cells": 40097,
+  "sample_units": 7,
+  "embedding_dimensions": 512,
+  "historical_scgpt_inference_completed": true,
+  "scgpt_recomputed_during_repair": false,
+  "repair_required": true,
+  "repair_reason": "The historical scGPT script correctly computed seven sample centroids, but the wrapper supplied cell-level metadata (40097 rows) to the historical sample-metadata merge, expanding the final TSV to 40097 rows. Cell embeddings were unaffected.",
+  "repair_action": "Preserved the erroneous expanded TSV and recreated the sample-level output using the exact historical sample centroid calculation followed by a one-to-one merge with verified sample-constant metadata.",
+  "embedding_npy_sha256": "8f0518e40d4daac322ff3ff124cc54cb793976384ccfb52737c92d8c36b338e1",
+  "embedding_h5ad_sha256": "b5bdd5b13e4c0e959036e0e1e4a2312b92c38b6e25d7a8c982a21d81f5e4c219",
+  "corrected_sample_mean_sha256": "bcda089e577e5bd539975b2531bc62fcdf2889ace52d06126daf2aaf503b0f9c",
+  "pre_repair_sample_mean_sha256": "238b95aa187ffb58ae6ac34d273874ad7e53b198115caac9e0e76605351e5bd0",
+  "training": false,
+  "fine_tuning": false,
+  "external_result_parameter_tuning": false
+}

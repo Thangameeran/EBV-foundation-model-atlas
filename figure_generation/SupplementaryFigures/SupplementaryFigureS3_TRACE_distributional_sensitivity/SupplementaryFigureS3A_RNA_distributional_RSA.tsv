@@ -1,0 +1,3 @@
+method	RSA_vs_centroid
+Sliced-Wasserstein	0.985465
+Sinkhorn	0.980209

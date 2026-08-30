@@ -1,0 +1,20 @@
+{
+  "panel": "Figure 5B",
+  "panel_type": "paired EBNA2 gene-direction recovery wheels",
+  "analysis_level": "gene-level independent biological validation",
+  "contains_model_comparison": false,
+  "external_signature_genes": 421,
+  "exact_atlas_matches": 356,
+  "matched_external_UP": 209,
+  "matched_external_DOWN": 147,
+  "direction_recovery": {
+    "TX1241": 0.6039325842696629,
+    "TX1242": 0.6235955056179775
+  },
+  "cross_donor_D8_D0_gene_effect_spearman": 0.9429,
+  "locked_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/02_atlas_projection/CG8C3_GSE189141_direction_recovery.tsv",
+  "important_note": "Rounded direction-recovery fractions are displayed directly. No integer recovered-gene count is inferred from the rounded fractions.",
+  "interpretation": "A majority of exact-matched externally defined EBNA2-responsive genes change in the expected direction during infection in both donors, while the full 356-gene D8-D0 effect pattern is strongly reproducible across donors.",
+  "contains_causal_claim": false,
+  "cells_as_biological_replicates": false
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "stage": "Stage 3 \u2014 paired GSE189141 scATAC validation",
+  "paired_ATAC_samples": 8,
+  "ATAC_cells": 105715,
+  "donors": [
+    "TX1241",
+    "TX1242"
+  ],
+  "days": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "primary_LSI_dimensions": "LSI2-LSI50",
+  "predefined_sensitivity_dimensions": "LSI2-LSI30",
+  "LSI1_excluded": true,
+  "LSI1_exclusion_reason": "Excluded a priori in frozen checkpoint 13D as the conventional depth-sensitive component.",
+  "equal_cell_iterations": 100,
+  "equal_cells_per_sample": 8941,
+  "equal_cell_sampling_with_replacement": false,
+  "sampling_intervals_are_biological_confidence_intervals": false,
+  "biological_replicate_inference": false,
+  "cross_modal_direct_coordinate_comparison": false,
+  "cross_modal_absolute_distance_comparison": false,
+  "RNA_ATAC_RSA_inferential_p_values": false,
+  "CG3B_exactly_reproduced_before_sensitivity": true,
+  "interpretation_flags": {
+    "primary_full_nearest_time_accuracy": 1.0,
+    "sensitivity_full_nearest_time_accuracy": 1.0,
+    "primary_fraction_equal_cell_nearest_accuracy_1": 1.0,
+    "sensitivity_fraction_equal_cell_nearest_accuracy_1": 1.0,
+    "PCA_has_highest_full_RSA_primary": true,
+    "PCA_has_highest_equal_cell_median_RSA_primary": true,
+    "PCA_has_highest_full_RSA_sensitivity": true,
+    "PCA_has_highest_equal_cell_median_RSA_sensitivity": true
+  },
+  "artifact_sha256": {
+    "ATAC_LSI": "3ed2f60199604b96c47cf94cae72ffab592290eac32e2d78db29a795f368bda7",
+    "CG3B_cross_donor": "a122a1d9ed4b08e13497f37b4867f290ad85c7624fadc3bf923da4e25c0e14e3",
+    "CG3B_stepwise": "6db626cd974f134d8d43d128b6984d4527e570b1ba3935497c870704f6ca4d0e",
+    "CG3B_nearest": "edcea73b3e18f0e839364b655e1b3978c7fa9600d4d4a289a2b8e2c5783384e3",
+    "CG3B_RSA": "050eb064ecd6acf809fe7a207046ad509b5504ce5e83aaa18b3c740515ec4e87",
+    "CG3C_replicates": "14bcf24bf8d74dee7f502a765836fe6bb1a2c5b614e4a952e520af13be7f258b",
+    "CG3C_summary": "782648ee2ebd9ae875b65bafac28f0c149eb66282db89018c0367bdd28920f63",
+    "CG3C_snapshot": "79b184e594c23cbac4d3a144d3decd5b4bfb0b5abca119d6a103c45b9d25ac0c"
+  }
+}

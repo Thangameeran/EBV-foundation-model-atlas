@@ -1,0 +1,44 @@
+{
+  "panel": "Figure 6A",
+  "panel_type": "cross-context braided rank-switch landscape",
+  "purpose": "manuscript-wide synthesis of representation fidelity",
+  "benchmarks": {
+    "Primary host response": {
+      "metric": "Spearman rho",
+      "values": {
+        "scGPT": 0.929825,
+        "Geneformer": 0.768834,
+        "PCA": 0.839009
+      }
+    },
+    "Independent WT transfer": {
+      "metric": "matched-day cosine",
+      "values": {
+        "scGPT": 0.65286,
+        "Geneformer": 0.640353,
+        "PCA": 0.876199
+      }
+    },
+    "RNA-ATAC geometry": {
+      "metric": "RSA rho",
+      "values": {
+        "scGPT": 0.735714,
+        "Geneformer": 0.632143,
+        "PCA": 0.814286
+      }
+    },
+    "External EBNA2 ruler": {
+      "metric": "mean cross-donor axis fidelity",
+      "values": {
+        "scGPT": 0.4,
+        "Geneformer": 0.7,
+        "PCA": 1.0
+      }
+    }
+  },
+  "vertical_coordinate": "within-benchmark ordinal rank",
+  "raw_metric_cross_benchmark_comparison": false,
+  "central_conclusion": "Representation fidelity is context-dependent rather than universally ranked across biological tests.",
+  "pairwise_significance_claim": false,
+  "cells_as_biological_replicates": false
+}

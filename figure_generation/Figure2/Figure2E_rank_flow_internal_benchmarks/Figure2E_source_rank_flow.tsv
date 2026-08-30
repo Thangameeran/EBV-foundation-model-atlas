@@ -1,0 +1,13 @@
+benchmark	method	score	rank
+D0 → D2 concordance	scGPT	0.985	1
+D0 → D2 concordance	Geneformer	0.97	2
+D0 → D2 concordance	PCA	0.95	3
+D0 → D5 concordance	scGPT	0.952	1
+D0 → D5 concordance	Geneformer	0.876	3
+D0 → D5 concordance	PCA	0.931	2
+D0 → D8 concordance	scGPT	0.916	2
+D0 → D8 concordance	Geneformer	0.905	3
+D0 → D8 concordance	PCA	0.934	1
+Host-response fidelity	scGPT	0.93	1
+Host-response fidelity	Geneformer	0.769	3
+Host-response fidelity	PCA	0.839	2

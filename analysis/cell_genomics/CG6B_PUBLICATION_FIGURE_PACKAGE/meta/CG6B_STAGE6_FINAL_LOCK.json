@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "major_stage": 6,
+  "stage_name": "Figures and Results",
+  "main_figures": 6,
+  "supplementary_figures": 3,
+  "figure_formats": [
+    "PDF",
+    "SVG",
+    "PNG_600dpi"
+  ],
+  "results_sections": 6,
+  "figure_legends_complete": true,
+  "figure_source_data_exported": true,
+  "supplementary_tables_exported": true,
+  "locked_sources_only": true,
+  "guardrails": {
+    "new_model_fitting": false,
+    "new_embedding_inference": false,
+    "new_biological_hypothesis_test": false,
+    "plots_derive_from_locked_tables": true,
+    "PCA_reported_when_stronger": true,
+    "foundation_model_universal_superiority_claim": false,
+    "cell_level_biological_inference": false,
+    "downsampling_ranges_called_confidence_intervals": false,
+    "seed_ranges_called_confidence_intervals": false,
+    "cross_modal_absolute_coordinate_comparison": false,
+    "motif_interpreted_as_direct_binding": false,
+    "nearest_gene_interpreted_as_causal_target": false
+  },
+  "next_stage": "Stage 7 \u2014 rewrite Summary, Introduction, Results integration and Discussion for Cell Genomics"
+}

@@ -1,0 +1,7 @@
+representation	comparison	ATAC_cross_donor_cosine
+scGPT	Matched-day	0.822
+Geneformer	Matched-day	0.777
+PCA	Matched-day	0.721
+scGPT	Stepwise	0.822
+Geneformer	Stepwise	0.804
+PCA	Stepwise	0.792

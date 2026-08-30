@@ -1,0 +1,57 @@
+{
+  "stage": "TRACE-2C",
+  "status": "PASS",
+  "master_seed": 1701,
+  "primary_cells_per_node": 512,
+  "sampling": "without replacement",
+  "source_nodes": 8,
+  "external_nodes": 7,
+  "source_representations": {
+    "scGPT": [
+      8,
+      512,
+      512
+    ],
+    "PCA": [
+      8,
+      512,
+      19
+    ],
+    "Geneformer": [
+      8,
+      512,
+      1152
+    ],
+    "ATAC_LSI2_50": [
+      8,
+      512,
+      49
+    ]
+  },
+  "external_representations": {
+    "scGPT": [
+      7,
+      512,
+      512
+    ],
+    "PCA": [
+      7,
+      512,
+      19
+    ],
+    "Geneformer": [
+      7,
+      512,
+      1152
+    ]
+  },
+  "pairing_policy": {
+    "scGPT_PCA": "exact same sampled RNA cells within every biological node",
+    "Geneformer": "independent deterministic sample within the same biological sample; historical per-cell IDs unavailable",
+    "ATAC": "independent deterministic sample within the matched donor-day node"
+  },
+  "ATAC_primary_dimensions": "LSI2-LSI50",
+  "representation_values": "raw frozen representation coordinates retained; no cross-representation normalization imposed at TRACE-2",
+  "planned_sensitivity": "additional cell counts and random seeds reserved for TRACE-7 robustness",
+  "next_stage": "TRACE-3 baseline geometry: centroid, RSA, and ordinary geometry before distributional OT"
+}

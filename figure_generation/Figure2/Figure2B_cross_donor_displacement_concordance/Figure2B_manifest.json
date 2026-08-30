@@ -1,0 +1,39 @@
+{
+  "panel": "Figure 2B",
+  "panel_type": "nested donor-bridge concordance map",
+  "dataset": "GSE189141",
+  "biological_units": [
+    "TX1241",
+    "TX1242"
+  ],
+  "reference_state": "D0 within each donor",
+  "displacements": [
+    "D0_to_D2",
+    "D0_to_D5",
+    "D0_to_D8"
+  ],
+  "metric": "cosine similarity between matched donor infection-displacement vectors",
+  "values": {
+    "scGPT": {
+      "D2": 0.985,
+      "D5": 0.952,
+      "D8": 0.916
+    },
+    "Geneformer": {
+      "D2": 0.97,
+      "D5": 0.876,
+      "D8": 0.905
+    },
+    "PCA": {
+      "D2": 0.95,
+      "D5": 0.931,
+      "D8": 0.934
+    }
+  },
+  "arc_width_encodes": "cross-donor cosine concordance",
+  "arc_opacity_encodes": "cross-donor cosine concordance",
+  "exact_values_printed": true,
+  "value_box_structure": "model name plus exact cosine value",
+  "cells_as_biological_replicates": false,
+  "interpretation": "The two donors show positive concordance of infection-induced displacement across all three representations, while concordance varies by representation and infection stage."
+}

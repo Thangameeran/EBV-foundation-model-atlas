@@ -1,0 +1,28 @@
+STEP 1: frozen scGPT baseline data package
+atlas_rds	/media/user/新增磁碟區/EBV_virtualcell/data/phase5_states_v1/real_sc_atlas_seurat_v2_scored_step17_state_v1.rds
+bundle_dir	/media/user/新增磁碟區/EBV_virtualcell/LLM_DL_HANDOFF_20260405_120745
+assay_used	RNA
+n_genes	22258
+n_cells	198273
+nnzero	526555040
+sample_column_detected	sample
+dataset_column_detected	dataset
+donor_column_detected	donor
+time_column_detected	dpi
+condition_column_detected	condition
+celltype_column_detected	NA
+cluster_column_detected	NA
+batch_column_detected	NA
+n_unique_samples	21
+
+[SAMPLE SPLITS]
+ split n_samples
+  test         3
+ train        15
+   val         3
+
+[CELL SPLITS]
+ split n_cells
+  test   18332
+ train  154734
+   val   25207

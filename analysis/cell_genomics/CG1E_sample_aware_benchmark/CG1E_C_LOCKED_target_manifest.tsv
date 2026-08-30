@@ -1,0 +1,8 @@
+target	dtype	n_total_nonmissing	n_train_nonmissing	n_val_nonmissing	n_test_nonmissing	unique_nonmissing_values	usable_train_val_test
+AI18_join_matched	bool	20	15	2	3	2	True
+AI18_median_signed_low	float64	18	15	1	2	18	True
+AI18_n_cells	float64	18	15	1	2	18	True
+AI18_pearson_signed_vs_log1p_lytic	float64	18	15	1	2	18	True
+AI18_spearman_signed_vs_log1p_lytic	float64	18	15	1	2	18	True
+AI18_auc_signed_mixed_vs_low	float64	12	9	1	2	12	True
+AI18_median_signed_mixed	float64	12	9	1	2	12	True

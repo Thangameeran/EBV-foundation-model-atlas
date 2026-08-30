@@ -1,0 +1,5 @@
+         2  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_exit_status.txt
+         2  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/meta/CG2E_B_initial_wrapper_exit_status.txt
+        42  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_PASS.txt
+      1032  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/step4_scgpt_frozen_summary.txt
+      1301  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/meta/CG2E_B_primary_summary.json

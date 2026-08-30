@@ -1,0 +1,14 @@
+{
+  "stage": "CG8C3",
+  "status": "PASS",
+  "authoritative_signature_size": 421,
+  "exact_symbol_matches_used": 356,
+  "coverage": 0.8456057007125891,
+  "UP_used": 209,
+  "DOWN_used": 147,
+  "HGNC_remappings_used": false,
+  "fuzzy_matching_used": false,
+  "biological_unit": "sample pseudobulk",
+  "cells_as_biological_replicates": false,
+  "cross_donor_D8_D0_gene_effect_spearman": 0.9429307466032666
+}

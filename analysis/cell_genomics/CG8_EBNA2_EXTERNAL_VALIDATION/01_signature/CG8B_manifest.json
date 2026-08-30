@@ -1,0 +1,12 @@
+{
+  "stage": "CG8B",
+  "dataset": "GSE177046",
+  "source_definition": "abs(log2FC) >= log2(1.5) and padj < 0.05 in B95.8 vs uninfected, but not meeting both thresholds in P3HR1 vs uninfected",
+  "expected_total": 421,
+  "expected_up": 243,
+  "expected_down": 178,
+  "observed_total": 953,
+  "observed_up": 498,
+  "observed_down": 455,
+  "exact_publication_reproduction": false
+}

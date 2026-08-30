@@ -1,0 +1,3 @@
+/mnt/EBV_Data_2TB/EBV_virtualcell/foundation_model_v2/step4_scgpt_frozen_embeddings_20260416_150841/embeddings/atlas_scgpt_frozen_embeddings_only.h5ad
+sample_column=sample_std
+dataset_column=dataset_std

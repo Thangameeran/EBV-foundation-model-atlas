@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "stage": "CG4A \u2014 regulatory evidence source lock and summary",
+  "source_analysis_recomputed": false,
+  "upstream_EBV_REGAL_products_reused": true,
+  "RNA_ATAC_contrasts": 27,
+  "motif_enrichment_sets": 54,
+  "chromVAR_temporal_contrasts": 27,
+  "high_confidence_multiomic_TF_program_rows": 2535,
+  "global_RNA_ATAC_concordance": {
+    "all_nearest_gene_HC_RNA_matches": 0.734146025158864,
+    "promoter_HC_RNA_matches": 0.7652111667859699
+  },
+  "inferential_claim_from_cell_count": false,
+  "Stage3_lock_present": true
+}

@@ -1,0 +1,3 @@
+scope	matched_pairs	concordant_pairs	weighted_concordance_fraction
+all_nearest_gene_HC_RNA_matches	15422	11322	0.734146025158864
+promoter_HC_RNA_matches	2794	2138	0.7652111667859699

@@ -1,0 +1,16 @@
+{
+  "dataset": "GSE189141",
+  "n_samples": 8,
+  "n_donors": 2,
+  "timepoints": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "correlation_fix": "scipy pearsonr/spearmanr on aligned numpy arrays; supersedes CG1D-G Spearman values only",
+  "CG1D_G_PCA_coordinates_remain_valid": true,
+  "CG1D_G_dataset_eta_squared_remains_valid": true,
+  "CG1D_G_loadings_remain_valid": true,
+  "CG1D_G_technical_correlations_remain_valid": true
+}

@@ -1,0 +1,7 @@
+test_id	test_label	inner_display_label
+T1	Cross-donor temporal reproducibility	Cross-donor / temporal / reproducibility
+T2	Cross-context/system transfer	Cross-context / / system / transfer
+T3	Independent GSE282400 WT trajectory	Independent / GSE282400 WT / trajectory
+T4	EBNA-LP knockout	EBNA-LP / knockout
+T5	RNA–ATAC concordance	RNA–ATAC / concordance
+T6	Independent EBNA2 program	Independent / EBNA2 / program

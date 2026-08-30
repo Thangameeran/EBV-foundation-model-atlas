@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "primary_gene_universe": 21490,
+  "sensitivity_gene_universe": 22187,
+  "additional_host_genes": 697,
+  "viral_features_in_sensitivity": 0,
+  "PCA_fit": "inside each outer LOSO training fold only",
+  "gene_variance_filter": "training fold only",
+  "pre_PCA_gene_scaling": false,
+  "post_PCA_score_scaling": "StandardScaler trained on outer training scores only",
+  "ridge": "RidgeCV",
+  "alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "actual_PCA_fits": 30,
+  "PCA_cache_hits": 66,
+  "input_sha256": {
+    "pseudobulk": "2b9e16f44ac169099011ee20f6e2ed0f85d2f5029c3bf4d40c1728904bcf5daf",
+    "host_all_gene_list": "339b99399e92c2d6908e6234b374417875081241a4003450b2a52b76c0e9a401",
+    "targets": "75a96285ee85ef2e1c11f791aa1a033ee1bc799c6398d5481900b4c40100a8eb",
+    "primary_PCA_summary": "a1782856d4fb256f5fc6852f769b3a3fb047d122a69623ee2d72591812ddc3c0"
+  }
+}

@@ -1,0 +1,23 @@
+checkpoint	path	key	shape	dtype
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_pred_k15	(103298,)	int16
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_purity_k15	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_margin_k15	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_entropy_k15	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_pred_k30	(103298,)	int16
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_purity_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_margin_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_entropy_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_pred_k50	(103298,)	int16
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_purity_k50	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_margin_k50	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_entropy_k50	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	local_same_donor_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_pred_k15	(103298,)	int16
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_pred_k30	(103298,)	int16
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_pred_k50	(103298,)	int16
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_purity_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_margin_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_entropy_k30	(103298,)	float32
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/neighbor_validation_arrays.npz	heldout_true_state_present	(103298,)	int8
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/sample_validation_arrays.npz	silhouette_indices	(7000,)	int64
+14A	/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14A_frozen_RNA_state_ATAC_validation/tmp/sample_validation_arrays.npz	silhouette_values	(7000,)	float32

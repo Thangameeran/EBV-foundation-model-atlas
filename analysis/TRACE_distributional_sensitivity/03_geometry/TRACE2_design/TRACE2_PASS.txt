@@ -1,0 +1,4 @@
+TRACE-2 PASS
+Canonical biological nodes constructed.
+Experimental-design graph constructed.
+Balanced empirical cell distributions constructed.

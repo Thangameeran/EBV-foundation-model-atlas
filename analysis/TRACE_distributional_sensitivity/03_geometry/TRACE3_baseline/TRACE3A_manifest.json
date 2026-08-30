@@ -1,0 +1,13 @@
+{
+  "stage": "TRACE-3A",
+  "status": "PASS",
+  "purpose": "Establish simple centroid-based geometry that distributional TRACE methods must match or improve upon.",
+  "primary_centroid_metric": "Euclidean",
+  "metric_reason": "Translation-invariant and applicable to scGPT, Geneformer, PCA and ATAC without requiring arbitrary shared coordinate scaling.",
+  "rsa_statistic": "Spearman rank correlation",
+  "source_pairs": 28,
+  "external_pairs": 21,
+  "p_values": "Saved only as descriptive conventional Spearman outputs; donor/design-aware null inference is deferred to TRACE-7.",
+  "normalization": "Median pairwise-distance normalization is saved only for descriptive edge comparisons; RSA uses raw Euclidean distances.",
+  "next_step": "TRACE-3B representation agreement and cross-context centroid transfer baseline"
+}

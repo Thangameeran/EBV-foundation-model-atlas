@@ -1,0 +1,10 @@
+model	day	matched_day_cosine
+scGPT	2	0.655
+scGPT	5	0.634
+scGPT	8	0.669
+Geneformer	2	0.666
+Geneformer	5	0.632
+Geneformer	8	0.624
+PCA	2	0.875
+PCA	5	0.852
+PCA	8	0.902

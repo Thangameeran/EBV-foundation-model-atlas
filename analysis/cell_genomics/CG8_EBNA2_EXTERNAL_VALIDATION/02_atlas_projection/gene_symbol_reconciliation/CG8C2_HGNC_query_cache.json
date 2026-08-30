@@ -1,0 +1,172 @@
+{
+  "prev_symbol|AFF1-AS1": [],
+  "alias_symbol|AFF1-AS1": [],
+  "prev_symbol|C18ORF61": [],
+  "alias_symbol|C18ORF61": [],
+  "prev_symbol|C2ORF27A": [
+    {
+      "symbol": "LINC03124",
+      "hgnc_id": "HGNC:25077"
+    }
+  ],
+  "alias_symbol|C2ORF27A": [],
+  "prev_symbol|C7ORF72": [
+    {
+      "symbol": "SPMIP7",
+      "hgnc_id": "HGNC:22564"
+    }
+  ],
+  "alias_symbol|C7ORF72": [],
+  "prev_symbol|CAND1.11": [],
+  "alias_symbol|CAND1.11": [],
+  "prev_symbol|FAM167A-AS1": [],
+  "alias_symbol|FAM167A-AS1": [],
+  "prev_symbol|FLJ32255": [],
+  "alias_symbol|FLJ32255": [],
+  "prev_symbol|FNDC10": [],
+  "alias_symbol|FNDC10": [],
+  "prev_symbol|GUCY1B3": [
+    {
+      "symbol": "GUCY1B1",
+      "hgnc_id": "HGNC:4687"
+    }
+  ],
+  "alias_symbol|GUCY1B3": [],
+  "prev_symbol|LINC00959": [
+    {
+      "symbol": "C10ORF143",
+      "hgnc_id": "HGNC:48677"
+    }
+  ],
+  "alias_symbol|LINC00959": [],
+  "prev_symbol|LINC01644": [],
+  "alias_symbol|LINC01644": [],
+  "prev_symbol|LINC01887": [],
+  "alias_symbol|LINC01887": [],
+  "prev_symbol|LINC02363": [],
+  "alias_symbol|LINC02363": [],
+  "prev_symbol|LINC02446": [],
+  "alias_symbol|LINC02446": [],
+  "prev_symbol|LOC100129034": [],
+  "alias_symbol|LOC100129034": [],
+  "prev_symbol|LOC100130476": [],
+  "alias_symbol|LOC100130476": [],
+  "prev_symbol|LOC100506098": [],
+  "alias_symbol|LOC100506098": [],
+  "prev_symbol|LOC105377372": [],
+  "alias_symbol|LOC105377372": [],
+  "prev_symbol|LOC155060": [],
+  "alias_symbol|LOC155060": [],
+  "prev_symbol|LOC728739": [],
+  "alias_symbol|LOC728739": [],
+  "prev_symbol|MELTF": [],
+  "alias_symbol|MELTF": [],
+  "prev_symbol|MIR1324": [],
+  "alias_symbol|MIR1324": [],
+  "prev_symbol|MIR215": [],
+  "alias_symbol|MIR215": [],
+  "prev_symbol|MIR4496": [],
+  "alias_symbol|MIR4496": [],
+  "prev_symbol|MIR5087": [],
+  "alias_symbol|MIR5087": [],
+  "prev_symbol|NECTIN1": [],
+  "alias_symbol|NECTIN1": [],
+  "prev_symbol|NKAPP1": [],
+  "alias_symbol|NKAPP1": [],
+  "prev_symbol|PCED1B-AS1": [],
+  "alias_symbol|PCED1B-AS1": [],
+  "prev_symbol|PRAMENP": [],
+  "alias_symbol|PRAMENP": [],
+  "prev_symbol|RNU4ATAC": [],
+  "alias_symbol|RNU4ATAC": [],
+  "prev_symbol|SNORD116-20": [],
+  "alias_symbol|SNORD116-20": [],
+  "prev_symbol|TBC1D27": [
+    {
+      "symbol": "TBC1D27P",
+      "hgnc_id": "HGNC:28104"
+    }
+  ],
+  "alias_symbol|TBC1D27": [],
+  "prev_symbol|UBE2Q2P1": [],
+  "alias_symbol|UBE2Q2P1": [],
+  "prev_symbol|ZNF826P": [],
+  "alias_symbol|ZNF826P": [],
+  "prev_symbol|ALOX15P1": [],
+  "alias_symbol|ALOX15P1": [],
+  "prev_symbol|BIRC6-AS2": [],
+  "alias_symbol|BIRC6-AS2": [],
+  "prev_symbol|CERNA2": [],
+  "alias_symbol|CERNA2": [],
+  "prev_symbol|EHMT1-IT1": [
+    {
+      "symbol": "EHMT1",
+      "hgnc_id": "HGNC:24650"
+    }
+  ],
+  "alias_symbol|EHMT1-IT1": [],
+  "prev_symbol|FBXW4P1": [],
+  "alias_symbol|FBXW4P1": [],
+  "prev_symbol|HTATSF1P2": [],
+  "alias_symbol|HTATSF1P2": [],
+  "prev_symbol|LOC100130872": [],
+  "alias_symbol|LOC100130872": [],
+  "prev_symbol|LOC100505622": [],
+  "alias_symbol|LOC100505622": [],
+  "prev_symbol|LOC100506985": [],
+  "alias_symbol|LOC100506985": [],
+  "prev_symbol|LOC101927730": [],
+  "alias_symbol|LOC101927730": [],
+  "prev_symbol|LOC101928551": [],
+  "alias_symbol|LOC101928551": [],
+  "prev_symbol|LOC654342": [],
+  "alias_symbol|LOC654342": [],
+  "prev_symbol|LOC729652": [],
+  "alias_symbol|LOC729652": [],
+  "prev_symbol|MAP3K20": [],
+  "alias_symbol|MAP3K20": [],
+  "prev_symbol|MIR302C": [],
+  "alias_symbol|MIR302C": [],
+  "prev_symbol|MIR4451": [],
+  "alias_symbol|MIR4451": [],
+  "prev_symbol|MIR4459": [],
+  "alias_symbol|MIR4459": [],
+  "prev_symbol|MIR4539": [],
+  "alias_symbol|MIR4539": [],
+  "prev_symbol|MIR5194": [],
+  "alias_symbol|MIR5194": [],
+  "prev_symbol|MIR920": [],
+  "alias_symbol|MIR920": [],
+  "prev_symbol|OR7E47P": [],
+  "alias_symbol|OR7E47P": [],
+  "prev_symbol|PNMA8A": [],
+  "alias_symbol|PNMA8A": [],
+  "prev_symbol|PSMD5-AS1": [
+    {
+      "symbol": "CUTALP",
+      "hgnc_id": "HGNC:27367"
+    }
+  ],
+  "alias_symbol|PSMD5-AS1": [],
+  "prev_symbol|RPS6KA2-IT1": [],
+  "alias_symbol|RPS6KA2-IT1": [],
+  "prev_symbol|SNORA104": [],
+  "alias_symbol|SNORA104": [],
+  "prev_symbol|SNORA90": [],
+  "alias_symbol|SNORA90": [],
+  "prev_symbol|SNORD7": [],
+  "alias_symbol|SNORD7": [],
+  "prev_symbol|SUGT1P3": [],
+  "alias_symbol|SUGT1P3": [],
+  "prev_symbol|TMEM14EP": [],
+  "alias_symbol|TMEM14EP": [],
+  "prev_symbol|TNRC6C-AS1": [
+    {
+      "symbol": "TMC6",
+      "hgnc_id": "HGNC:18021"
+    }
+  ],
+  "alias_symbol|TNRC6C-AS1": [],
+  "prev_symbol|ZSCAN12P1": [],
+  "alias_symbol|ZSCAN12P1": []
+}

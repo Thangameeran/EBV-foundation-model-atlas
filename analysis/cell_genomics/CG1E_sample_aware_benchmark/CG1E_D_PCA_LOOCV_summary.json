@@ -1,0 +1,35 @@
+{
+  "representation": "pseudobulk_log1pCPM_PCA",
+  "gene_universe": "21490 scGPT-vocabulary-matched human genes",
+  "n_locked_samples": 20,
+  "n_regression_targets": 6,
+  "n_outer_predictions": 96,
+  "PCA_fit": "inside each outer LOSO training fold only",
+  "PCA_feature_centering": true,
+  "PCA_feature_unit_variance_scaling_before_PCA": false,
+  "PCA_components": "all non-redundant training PCs; n_train-1",
+  "post_PCA_scaling": "StandardScaler fit on outer training PCs only",
+  "ridge": "RidgeCV",
+  "ridge_alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "metrics": [
+    "Pearson",
+    "Spearman",
+    "RMSE",
+    "MAE"
+  ],
+  "n_actual_PCA_fits": 30,
+  "n_PCA_cache_hits": 66,
+  "input_checksums": {
+    "pseudobulk": "2b9e16f44ac169099011ee20f6e2ed0f85d2f5029c3bf4d40c1728904bcf5daf",
+    "gene_list": "361b4f4cc206938b8d391e206929522779b34aa3517f7d09221da9ca16bde19b",
+    "target_table": "75a96285ee85ef2e1c11f791aa1a033ee1bc799c6398d5481900b4c40100a8eb"
+  }
+}

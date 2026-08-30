@@ -1,0 +1,16 @@
+﻿Analysis section,Representation,Seed,Primary seed,Host-response Spearman,Mean Spearman across targets,Median Spearman across targets,Mean Pearson across targets,Median Pearson across targets,Mean Spearman rank,Mean Pearson rank,Spearman wins,Pearson wins,RMSE wins,MAE wins,Minimum centroid cosine,Median centroid cosine,Maximum centroid Euclidean delta,WT mean matched-source cosine,WT Day 8 matched-source cosine,LPKO mean matched-source cosine,LPKO-WT Day 2 source-axis fraction,LPKO-WT Day 5 source-axis fraction,LPKO-WT Day 8 source-axis fraction,Analysis source
+Primary host-response fidelity,scGPT,,,0.929825,,,,,,,,,,,,,,,,,,,,Locked primary host-response benchmark
+Primary host-response fidelity,Geneformer,,,0.768834,,,,,,,,,,,,,,,,,,,,Locked primary host-response benchmark
+Primary host-response fidelity,PCA,,,0.839009,,,,,,,,,,,,,,,,,,,,Locked primary host-response benchmark
+Sample-aware representation benchmark,scGPT,,,,0.5638271257466305,0.7678018575851393,0.5802500156048035,0.7553900742920002,1.6666666666666667,1.8333333333333333,2,1,1,2,,,,,,,,,,CG1E sample-aware benchmark
+Sample-aware representation benchmark,Geneformer,,,,0.3879398894878771,0.6759545923632612,0.4961270507545674,0.6618387464650528,2.5,2.1666666666666665,1,2,2,1,,,,,,,,,,CG1E sample-aware benchmark
+Sample-aware representation benchmark,PCA,,,,0.6109150567354901,0.6728586171310629,0.6137557826095432,0.6232905551621737,1.8333333333333333,2.0,3,3,3,3,,,,,,,,,,CG1E sample-aware benchmark
+scGPT stochastic centroid stability,scGPT,2027,No,,,,,,,,,,,,0.9999938334689684,0.9999979850618954,0.003229459547358,,,,,,,CG5A centroid seed stability
+scGPT stochastic centroid stability,scGPT,31415,No,,,,,,,,,,,,0.999993364061176,0.999998133857358,0.0033437310821163,,,,,,,CG5A centroid seed stability
+scGPT stochastic centroid stability,scGPT,271828,No,,,,,,,,,,,,0.9999950204700604,0.9999976363797384,0.0028955135717626,,,,,,,CG5A centroid seed stability
+scGPT stochastic centroid stability,scGPT,424242,No,,,,,,,,,,,,0.9999960331977312,0.9999975173751804,0.0025865224738344,,,,,,,CG5A centroid seed stability
+scGPT external-transfer and EBNA-LP seed sensitivity,scGPT,1701,Yes,,,,,,,,,,,,,,,0.6528595139731839,0.6691887583222825,0.6192853181154889,-0.1260264367698942,-0.0409296576334732,-0.4339722542859617,CG5A final seed-sensitivity snapshot
+scGPT external-transfer and EBNA-LP seed sensitivity,scGPT,2027,No,,,,,,,,,,,,,,,0.6528733674243369,0.6689998681704371,0.6191706984558233,-0.1275894955949326,-0.0381401672036685,-0.4364187833525129,CG5A final seed-sensitivity snapshot
+scGPT external-transfer and EBNA-LP seed sensitivity,scGPT,31415,No,,,,,,,,,,,,,,,0.6526917652718642,0.6680892445761144,0.6188538457857037,-0.1282707609726256,-0.0396817159314359,-0.4347585277176037,CG5A final seed-sensitivity snapshot
+scGPT external-transfer and EBNA-LP seed sensitivity,scGPT,271828,No,,,,,,,,,,,,,,,0.6530190480844255,0.6688233201506933,0.6192365776406153,-0.1294412135554214,-0.0366181104775331,-0.4370742786013986,CG5A final seed-sensitivity snapshot
+scGPT external-transfer and EBNA-LP seed sensitivity,scGPT,424242,No,,,,,,,,,,,,,,,0.652997271041308,0.6689255083096736,0.6193876196401682,-0.1249076530542914,-0.0413839265389144,-0.4375989846886495,CG5A final seed-sensitivity snapshot

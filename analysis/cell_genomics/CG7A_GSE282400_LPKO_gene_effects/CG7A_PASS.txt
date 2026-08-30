@@ -1,0 +1,3 @@
+CG7A PASS
+Direct HDF5 CSR pseudobulk aggregation completed.
+No pseudoreplication used.

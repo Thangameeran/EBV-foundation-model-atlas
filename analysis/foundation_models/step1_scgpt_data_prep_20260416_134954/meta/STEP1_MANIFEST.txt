@@ -1,0 +1,15 @@
+step1_outdir	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954
+bundle_dir	/media/user/新增磁碟區/EBV_virtualcell/LLM_DL_HANDOFF_20260405_120745
+atlas_rds	/media/user/新增磁碟區/EBV_virtualcell/data/phase5_states_v1/real_sc_atlas_seurat_v2_scored_step17_state_v1.rds
+
+key_outputs
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/raw/counts.mtx.gz
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/raw/genes.tsv.gz
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/meta/cell_metadata.tsv.gz
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/meta/sample_metadata.tsv.gz
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/splits/cell_splits.tsv
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/splits/sample_splits.tsv
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/meta/ai16_positive_genes_clean.txt
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/meta/ai16_negative_genes_clean.txt
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/meta/step1_scgpt_package_summary.txt
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954/logs/step1_prepare_scgpt_package.log

@@ -1,0 +1,14 @@
+field	value
+release_version	2.0.0
+release_date	2026-08-30
+manuscript_title	Epstein–Barr Virus Exposes Context-Dependent Fidelity in Single-Cell Foundation Models
+primary_atlas_cells	194153
+primary_atlas_sample_units	20
+primary_atlas_datasets	GSE158275;GSE189141;GSE272763
+external_validation_dataset	GSE282400
+software_license	MIT
+derived_data_license	CC-BY-4.0
+github_repository	https://github.com/Thangameeran/EBV-foundation-model-atlas
+zenodo_v2_doi	PENDING
+previous_software_doi	10.5281/zenodo.21619106
+previous_large_data_doi	10.5281/zenodo.21619130

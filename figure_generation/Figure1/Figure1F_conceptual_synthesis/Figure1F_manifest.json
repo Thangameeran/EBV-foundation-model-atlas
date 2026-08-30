@@ -1,0 +1,18 @@
+{
+  "panel": "Figure 1F",
+  "panel_type": "conceptual synthesis",
+  "central_message": "Representation agreement is not equivalent to biological fidelity.",
+  "left_theme": "agreement across representations",
+  "right_theme": "independent biological validation",
+  "stress_tests": [
+    "Cross-donor reproducibility",
+    "Cross-context transfer",
+    "Independent WT trajectory",
+    "EBNA-LP perturbation",
+    "RNA\u2013ATAC concordance",
+    "Published EBNA2 program"
+  ],
+  "contains_exact_numeric_results": false,
+  "contains_model_ranking": false,
+  "intended_role": "closing conceptual panel for Figure 1"
+}

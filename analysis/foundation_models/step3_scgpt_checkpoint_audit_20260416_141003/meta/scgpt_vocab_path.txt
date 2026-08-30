@@ -1,0 +1,1 @@
+/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step3_scgpt_checkpoint_audit_20260416_141003/checkpoints/whole-human/vocab.json

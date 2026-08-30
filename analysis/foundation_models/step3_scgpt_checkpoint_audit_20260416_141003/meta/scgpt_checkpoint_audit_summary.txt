@@ -1,0 +1,12 @@
+h5ad	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/h5ad/atlas_scgpt_input.h5ad
+checkpoint_root	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step3_scgpt_checkpoint_audit_20260416_141003/checkpoints/whole-human
+vocab_path	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step3_scgpt_checkpoint_audit_20260416_141003/checkpoints/whole-human/vocab.json
+n_h5ad_genes	22258
+n_vocab_tokens	60697
+n_special_tokens	3
+n_exact_overlap	21490
+pct_exact_overlap	96.5496
+n_casefold_overlap	21490
+pct_casefold_overlap	96.5496
+n_missing_exact	768
+n_model_files_found	1

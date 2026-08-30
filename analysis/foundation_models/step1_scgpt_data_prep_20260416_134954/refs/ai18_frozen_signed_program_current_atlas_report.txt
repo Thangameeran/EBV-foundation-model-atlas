@@ -1,0 +1,157 @@
+============================================================
+AI18 REUSABLE SIGNED RESIDUAL PROGRAM SCORER
+Generated: 2026-04-03 22:49:53 
+============================================================
+
+Input RDS: virtual_cells_v2/sc_v2/step_v2_03/real_sc_atlas_seurat_v2_scored_with_EBVstate.rds 
+Output prefix: virtual_cells_v2/sc_v2/step_v2_03/ai18_frozen_signed_program_current_atlas 
+Positive genes file: virtual_cells_v2/sc_v2/step_v2_03/ai16_pc1_program_positive_20260403_223254.txt 
+Negative genes file: virtual_cells_v2/sc_v2/step_v2_03/ai16_pc1_program_negative_20260403_223254.txt 
+sample_col: sample 
+dataset_col: dataset 
+state_col: EBV_state 
+lytic_col: lytic_proxy 
+dataset_filter: NONE 
+state_filter: LowLytic_only,Mixed_strictLytic+Latent 
+
+Positive genes loaded: 30 
+ [1] "PLCG2"   "PNISR"   "NKTR"    "NHSL2"   "ZFAS1"   "PNN"     "ANKRD11"
+ [8] "ARGLU1"  "CENPF"   "LUC7L3"  "NUSAP1"  "CLSPN"   "TAF1D"   "MKI67"  
+[15] "SAP18"   "HNRNPH1" "FTL"     "RBM25"   "GPX4"    "UQCR11"  "POLR2L" 
+[22] "PPDPF"   "UPF3A"   "LRMP"    "LGALS1"  "ALDOA"   "HLA-C"   "NDUFA13"
+[29] "SLC25A6" "ARL6IP4"
+
+Negative genes loaded: 30 
+ [1] "PFN1"      "PTMA"      "CFL1"      "SET"       "ARPC2"     "ANP32B"   
+ [7] "HNRNPD"    "NCL"       "SERBP1"    "SERF2"     "H3F3A"     "ACTB"     
+[13] "HNRNPA2B1" "NPM1"      "H2AFZ"     "HMGN2"     "PTGES3"    "NUCKS1"   
+[19] "HNRNPC"    "RAN"       "HNRNPU"    "YWHAZ"     "TUBB"      "HMGB1"    
+[25] "LDHB"      "EEF1A1"    "HNRNPK"    "NAP1L1"    "EEF2"      "CCT6A"    
+
+Loading Seurat object...
+Cells retained after filtering: 49875 
+Datasets retained:
+
+GSE158275 GSE189141 GSE272763 
+      562      7960     41353 
+
+States retained:
+
+           LowLytic_only Mixed_strictLytic+Latent 
+                   39843                    10032 
+
+Program genes requested: 60 
+Program genes present in matrix: 60 
+
+Positive genes present: 30 
+ [1] "PLCG2"   "PNISR"   "NKTR"    "NHSL2"   "ZFAS1"   "PNN"     "ANKRD11"
+ [8] "ARGLU1"  "CENPF"   "LUC7L3"  "NUSAP1"  "CLSPN"   "TAF1D"   "MKI67"  
+[15] "SAP18"   "HNRNPH1" "FTL"     "RBM25"   "GPX4"    "UQCR11"  "POLR2L" 
+[22] "PPDPF"   "UPF3A"   "LRMP"    "LGALS1"  "ALDOA"   "HLA-C"   "NDUFA13"
+[29] "SLC25A6" "ARL6IP4"
+
+Negative genes present: 30 
+ [1] "PFN1"      "PTMA"      "CFL1"      "SET"       "ARPC2"     "ANP32B"   
+ [7] "HNRNPD"    "NCL"       "SERBP1"    "SERF2"     "H3F3A"     "ACTB"     
+[13] "HNRNPA2B1" "NPM1"      "H2AFZ"     "HMGN2"     "PTGES3"    "NUCKS1"   
+[19] "HNRNPC"    "RAN"       "HNRNPU"    "YWHAZ"     "TUBB"      "HMGB1"    
+[25] "LDHB"      "EEF1A1"    "HNRNPK"    "NAP1L1"    "EEF2"      "CCT6A"    
+
+WROTE: virtual_cells_v2/sc_v2/step_v2_03/ai18_frozen_signed_program_current_atlas_global_summary.csv 
+WROTE: virtual_cells_v2/sc_v2/step_v2_03/ai18_frozen_signed_program_current_atlas_by_dataset.csv 
+WROTE: virtual_cells_v2/sc_v2/step_v2_03/ai18_frozen_signed_program_current_atlas_by_sample.csv 
+WROTE: virtual_cells_v2/sc_v2/step_v2_03/ai18_frozen_signed_program_current_atlas_scores.csv.gz 
+
+Global summary:
+                         metric        value
+                        n_cells 4.987500e+04
+                      n_samples 1.800000e+01
+                     n_datasets 3.000000e+00
+            n_pos_genes_present 3.000000e+01
+            n_neg_genes_present 3.000000e+01
+ spearman_signed_vs_log1p_lytic 3.317331e-01
+  pearson_signed_vs_log1p_lytic 5.545876e-01
+        auc_signed_mixed_vs_low 8.863275e-01
+
+Dataset summary:
+   dataset n_cells n_samples spearman_signed_vs_log1p_lytic
+ GSE158275     562         2                      0.4851073
+ GSE272763   41353        10                      0.4611117
+ GSE189141    7960         6                      0.0555588
+ pearson_signed_vs_log1p_lytic auc_signed_mixed_vs_low median_signed_low
+                     0.5815484               0.8965459      -0.082841099
+                     0.5975063               0.8885909      -0.265046601
+                     0.0668078                      NA      -0.001918429
+ median_signed_mixed
+           0.4876236
+           0.7031206
+                  NA
+
+Sample summary:
+   dataset                    sample n_cells spearman_signed_vs_log1p_lytic
+ GSE272763    GSM8410361_B958_HT_24h    5678                     0.77781515
+ GSE272763        GSM8410360_B958_UT    1070                     0.33582094
+ GSE272763       GSM8410358_Akata_UT       8                     0.71428571
+ GSE272763 GSM8410357_P3_HT_24h_rep2   10496                     0.63525785
+ GSE272763      GSM8410353_P3_HT_24h    9647                     0.64096240
+ GSE158275                GSM4796271     262                     0.48464058
+ GSE158275                GSM4796272     300                     0.48548228
+ GSE272763   GSM8410359_Akata_Ig_24h     163                     0.59558249
+ GSE272763      GSM8410354_P3_HT_48h    7093                     0.48972199
+ GSE272763      GSM8410355_P3_HT_72h    4060                     0.09307009
+ GSE272763    GSM8410356_P3_MeOH_24h    2821                     0.18495250
+ GSE272763          GSM8410352_P3_UT     317                    -0.03475795
+ GSE189141                  TX1241_2     566                     0.07135281
+ GSE189141                  TX1242_8    1644                     0.06792871
+ GSE189141                  TX1242_2     739                     0.06471670
+ GSE189141                  TX1242_5    1555                     0.05794391
+ GSE189141                  TX1241_5    1756                     0.04920771
+ GSE189141                  TX1241_8    1700                     0.04117603
+ pearson_signed_vs_log1p_lytic auc_signed_mixed_vs_low median_signed_low
+                    0.85311365               0.9647270     -0.7487385098
+                    0.79827420               0.9606369     -0.1810116576
+                    0.68963301               0.9333333     -0.4363421328
+                    0.72325136               0.9301897     -0.2738879876
+                    0.69072286               0.9285595     -0.3343589188
+                    0.59874583               0.9168030     -0.0911215811
+                    0.56709764               0.8783648     -0.0592500067
+                    0.62019814               0.8771930     -0.3695995482
+                    0.59999446               0.8721512     -0.2174642243
+                    0.34180954               0.7228347     -0.0783313575
+                    0.13110293               0.6432942     -0.0746356960
+                    0.02502089               0.5990783      0.0418275097
+                    0.07886557                      NA      0.0076383306
+                    0.07841870                      NA      0.0009738484
+                    0.06520759                      NA     -0.0098518328
+                    0.05658071                      NA      0.0003555690
+                    0.05976986                      NA     -0.0055471937
+                    0.07230847                      NA     -0.0058067547
+ median_signed_mixed
+           0.7026485
+           1.1801612
+           0.4923334
+           0.7581773
+           0.7280357
+           0.4956458
+           0.4465234
+           0.4910300
+           0.6280513
+           0.3609127
+           0.2123098
+           0.1966484
+                  NA
+                  NA
+                  NA
+                  NA
+                  NA
+                  NA
+
+Scoring manifest:
+Positive file: virtual_cells_v2/sc_v2/step_v2_03/ai16_pc1_program_positive_20260403_223254.txt 
+Negative file: virtual_cells_v2/sc_v2/step_v2_03/ai16_pc1_program_negative_20260403_223254.txt 
+Positive genes present: PLCG2,PNISR,NKTR,NHSL2,ZFAS1,PNN,ANKRD11,ARGLU1,CENPF,LUC7L3,NUSAP1,CLSPN,TAF1D,MKI67,SAP18,HNRNPH1,FTL,RBM25,GPX4,UQCR11,POLR2L,PPDPF,UPF3A,LRMP,LGALS1,ALDOA,HLA-C,NDUFA13,SLC25A6,ARL6IP4 
+Negative genes present: PFN1,PTMA,CFL1,SET,ARPC2,ANP32B,HNRNPD,NCL,SERBP1,SERF2,H3F3A,ACTB,HNRNPA2B1,NPM1,H2AFZ,HMGN2,PTGES3,NUCKS1,HNRNPC,RAN,HNRNPU,YWHAZ,TUBB,HMGB1,LDHB,EEF1A1,HNRNPK,NAP1L1,EEF2,CCT6A 
+sample_col: sample 
+dataset_col: dataset 
+state_col: EBV_state 
+lytic_col: lytic_proxy 

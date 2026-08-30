@@ -1,0 +1,8 @@
+dataset_path	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_C_GSE282400_Geneformer_PCA/geneformer/refs/ebv_locked_v2.dataset
+model_directory	/mnt/EBV_Data_2TB/EBV_virtualcell/foundation_model_v2/vendor/Geneformer
+n_samples_attempted	7
+n_samples_succeeded	7
+n_samples_failed	0
+succeeded_sample_units	['GSE282400__GSM8642542', 'GSE282400__GSM8642543', 'GSE282400__GSM8642544', 'GSE282400__GSM8642545', 'GSE282400__GSM8642546', 'GSE282400__GSM8642547', 'GSE282400__GSM8642548']
+failed_sample_units	[]
+combined_output	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_C_GSE282400_Geneformer_PCA/geneformer/embeddings/geneformer_frozen_sample_mean_embeddings.tsv.gz

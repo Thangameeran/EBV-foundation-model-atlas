@@ -1,0 +1,2 @@
+split	sample_unit	y_true	y_pred
+val	GSE272763__GSM8410358_Akata_UT	-0.43634212017059326	-0.15828648381685134

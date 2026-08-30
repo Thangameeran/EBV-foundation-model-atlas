@@ -1,0 +1,17 @@
+h5ad	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/h5ad/atlas_scgpt_input.h5ad
+checkpoint_dir	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step3_scgpt_checkpoint_audit_20260416_141003/checkpoints/whole-human
+device	cuda
+batch_size	64
+max_length	1200
+n_cells_input	198273
+n_cells_used	194153
+n_cells_dropped_zero_vocab	4120
+n_genes_input	22258
+n_genes_in_vocab	21490
+pct_genes_in_vocab	96.5496
+n_genes_missing	768
+embedding_dim	512
+n_samples_with_means	20
+embeddings_h5ad	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step4_scgpt_frozen_embeddings_20260416_150841/embeddings/atlas_scgpt_frozen_embeddings_only.h5ad
+embeddings_npy	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step4_scgpt_frozen_embeddings_20260416_150841/embeddings/atlas_scgpt_frozen_embeddings.npy
+sample_mean_tsv	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step4_scgpt_frozen_embeddings_20260416_150841/embeddings/sample_mean_scgpt_frozen_embeddings.tsv.gz

@@ -1,0 +1,52 @@
+TRACE-GW METHOD DEVELOPMENT — STOP RECORD
+Date: 2026-08-13
+
+STAGE-I STATUS
+Completed checkpoints: TRACE-0 through TRACE-4
+Stopped after checkpoint: 5/8
+
+DECISION
+NO-GO
+
+PREDEFINED PRINCIPLE
+Continue full-distribution method development only if it adds
+interpretable and reproducible information beyond centroid/sample-level
+geometry.
+
+EVIDENCE
+Mean RNA sliced-Wasserstein vs centroid RSA:
+0.985465
+
+Mean RNA Sinkhorn vs centroid RSA:
+0.980209
+
+Mean RNA sliced-Wasserstein change in design RSA:
+-0.016636
+
+Mean RNA Sinkhorn change in design RSA:
+-0.024838
+
+ATAC graph-design RSA:
+Centroid  = 0.832042
+SW        = 0.634706
+Sinkhorn  = 0.255036
+
+INTERPRETATION
+Across the core RNA representations, both sliced-Wasserstein and debiased Sinkhorn geometries were highly redundant with centroid geometry and did not produce a consistent improvement in biological-design fidelity. ATAC showed substantial distributional divergence, but this weakened rather than improved its strong centroid-level correspondence with the experimental graph. Therefore full cell-distribution OT/GW does not currently justify the added methodological complexity.
+
+RETAIN
+- Centroid/sample-level geometry
+- RSA and CKA
+- Ordinary GW comparator
+- GSE282400 independent external validation
+- WT versus EBNA-LP knockout perturbation geometry
+- RNA-ATAC orthogonal validation
+- SW/Sinkhorn as supplementary robustness evidence
+
+DO NOT PURSUE NOW
+- Full distributional TRACE-GW centerpiece
+- TRACE checkpoints 6-8 as originally planned
+- TRACE Stage-II method development
+
+NEXT ACTION
+Return to the Cell Genomics manuscript revision.

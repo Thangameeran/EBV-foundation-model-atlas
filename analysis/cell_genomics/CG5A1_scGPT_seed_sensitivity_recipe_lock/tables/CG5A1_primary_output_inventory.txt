@@ -1,0 +1,6 @@
+      1032  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/step4_scgpt_frozen_summary.txt
+     35986  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.tsv.gz
+   2597633  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/cell_metadata_used_for_embeddings.tsv.gz
+   5986957  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.PRE_REPAIR_40097rows.tsv.gz
+  82118784  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/atlas_scgpt_frozen_embeddings.npy
+  85387679  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/atlas_scgpt_frozen_embeddings_only.h5ad

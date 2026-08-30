@@ -1,0 +1,3 @@
+relationship_class	total	direction_concordant	direction_discordant	concordant_fraction
+Genome-wide	15422	11322	4100	0.734146025158864
+Promoter-linked	2794	2138	656	0.7652111667859699

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "analysis": "Source-defined GSE189141 to independent GSE282400 external trajectory transfer",
+  "source_dataset": "GSE189141",
+  "external_dataset": "GSE282400",
+  "representations": [
+    "scGPT",
+    "Geneformer",
+    "PCA"
+  ],
+  "source_samples": 8,
+  "external_samples": 7,
+  "source_donors": 2,
+  "external_day0": 1,
+  "external_WT_timepoints": [
+    2,
+    5,
+    8
+  ],
+  "external_LPKO_timepoints": [
+    2,
+    5,
+    8
+  ],
+  "source_axis_definition": "Equal-donor mean GSE189141 Day8 minus equal-donor mean GSE189141 Day0.",
+  "target_fitting": false,
+  "target_tuning": false,
+  "cell_level_inference": false,
+  "cross_representation_euclidean_comparison": false,
+  "primary_evidence": [
+    "matched-day response-vector cosine",
+    "source-axis progression",
+    "nearest-time recognition",
+    "WT versus LPKO source-axis deviation"
+  ],
+  "input_sha256": {
+    "scGPT_source": "5a5d239d20cb9b3c3592b9f8de9da012c7d668e90cf7a4c6ec2016cd9b4dc297",
+    "scGPT_external": "bcda089e577e5bd539975b2531bc62fcdf2889ace52d06126daf2aaf503b0f9c",
+    "Geneformer_source": "3edeef83a6d4d743907f69e1d57c61797ab66e75aae1616e6704a2e40a0edd07",
+    "Geneformer_external": "9fa67d17ff9d8fae1f5f7085a809186077d42367f284e48498fa59ce10bd03bc",
+    "PCA_source": "cfe3d5b2ac77aaadcb1d5cb81f5064795d1b99df399753a6813e563a0b3cf7b5",
+    "PCA_external": "efa1fb66d7055978f14715390f4bc0e506487609e58ee4044fa5cdfb587f68b7"
+  },
+  "outputs": {
+    "by_day": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2F_GSE189141_to_GSE282400_external_transfer/tables/CG2F_external_transfer_by_day.tsv",
+    "summary": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2F_GSE189141_to_GSE282400_external_transfer/tables/CG2F_external_transfer_summary.tsv",
+    "nearest_time": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2F_GSE189141_to_GSE282400_external_transfer/tables/CG2F_WT_nearest_source_time.tsv",
+    "stepwise": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2F_GSE189141_to_GSE282400_external_transfer/tables/CG2F_WT_stepwise_transfer.tsv",
+    "source_donor_concordance": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2F_GSE189141_to_GSE282400_external_transfer/tables/CG2F_source_cross_donor_concordance.tsv"
+  }
+}

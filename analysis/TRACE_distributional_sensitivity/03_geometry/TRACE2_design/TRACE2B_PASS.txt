@@ -1,0 +1,4 @@
+TRACE-2B PASS
+15 biological nodes
+19 primary design edges
+8 cross-context matched-day anchors

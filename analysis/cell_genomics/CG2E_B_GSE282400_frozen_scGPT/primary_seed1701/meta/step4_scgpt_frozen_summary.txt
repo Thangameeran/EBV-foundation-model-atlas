@@ -1,0 +1,17 @@
+h5ad	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/input/CG2E_B_GSE282400_scGPT_raw_input.h5ad
+checkpoint_dir	/mnt/EBV_Data_2TB/EBV_virtualcell/foundation_model_v2/step3_scgpt_checkpoint_audit_20260416_141003/checkpoints/whole-human
+device	cuda
+batch_size	64
+max_length	1200
+n_cells_input	40097
+n_cells_used	40097
+n_cells_dropped_zero_vocab	0
+n_genes_input	21490
+n_genes_in_vocab	21490
+pct_genes_in_vocab	100.0
+n_genes_missing	0
+embedding_dim	512
+n_samples_with_means	7
+embeddings_h5ad	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/atlas_scgpt_frozen_embeddings_only.h5ad
+embeddings_npy	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/atlas_scgpt_frozen_embeddings.npy
+sample_mean_tsv	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.tsv.gz

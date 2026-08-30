@@ -1,5 +1,0 @@
-actual_state	pred_state_cosine	n
-baseline_control	baseline_control	2
-early_perturbation	baseline_control	1
-early_perturbation	late_perturbation	1
-late_perturbation	late_perturbation	2

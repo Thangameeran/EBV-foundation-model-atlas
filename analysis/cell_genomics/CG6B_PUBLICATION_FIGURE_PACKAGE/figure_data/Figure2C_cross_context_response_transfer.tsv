@@ -1,0 +1,6 @@
+analysis	comparison	metric	Frozen_scGPT	Pseudobulk_PCA	PCA_minus_scGPT
+GSE272763_response_vector_transfer	P3_late_mean vs B958_HT24	cosine_similarity	-0.0625495226979765	0.0050795215361427	0.0676290442341192
+GSE272763_response_vector_transfer	P3_late_mean vs Akata_Ig24	cosine_similarity	-0.4278120325397187	-0.0187730216323807	0.4090390109073379
+GSE272763_response_vector_transfer	P3_late_mean vs P3_MeOH24	cosine_similarity	0.3807881819010983	0.1820134121935996	-0.1987747697074986
+GSE272763_response_vector_transfer	P3_HT48 vs P3_HT72	cosine_similarity	0.8434887491581533	0.8961305503314109	0.0526418011732575
+GSE272763_response_vector_transfer	B958_HT24 vs Akata_Ig24	cosine_similarity	0.4786611471063378	0.0128402810641111	-0.4658208660422266

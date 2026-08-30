@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "cells": 40097,
+  "external_locked_host_genes": 21490,
+  "historical_geneformer_features": 20842,
+  "historical_features_present_external": 20428,
+  "historical_features_absent_external": 414,
+  "historical_feature_transfer_pct": 98.01362633144612,
+  "feature_mapping": "Frozen historical Geneformer source symbols and Ensembl IDs; no external remapping.",
+  "raw_counts": true,
+  "training": false,
+  "fine_tuning": false,
+  "external_parameter_tuning": false,
+  "input_h5ad": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_C_GSE282400_Geneformer_PCA/geneformer/input/GSE282400_source_locked_Geneformer_input.h5ad",
+  "input_h5ad_sha256": "65ad05bf8b052322e52854bdf7d6dbfba5f6cc9e309be895e7b48149f4ecb437",
+  "external_D4_sha256": "8091d128a2bae17c27fc3603e7c210da15c2dedd79c52fb19ce2e15f06151519",
+  "historical_Geneformer_source_h5ad_sha256": "1c28fd900a901860c931ebf7342ca554573ad183561317444e8e2baba536c227"
+}

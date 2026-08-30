@@ -1,0 +1,24 @@
+{
+  "n_total_locked_samples": 20,
+  "n_embedding_dims": 1152,
+  "usable_targets_input": [
+    "AI18_join_matched",
+    "AI18_median_signed_low",
+    "AI18_n_cells",
+    "AI18_pearson_signed_vs_log1p_lytic",
+    "AI18_spearman_signed_vs_log1p_lytic",
+    "AI18_auc_signed_mixed_vs_low",
+    "AI18_median_signed_mixed"
+  ],
+  "regression_targets_benchmarked": [
+    "AI18_median_signed_low",
+    "AI18_n_cells",
+    "AI18_pearson_signed_vs_log1p_lytic",
+    "AI18_spearman_signed_vs_log1p_lytic",
+    "AI18_auc_signed_mixed_vs_low",
+    "AI18_median_signed_mixed"
+  ],
+  "targets_deferred": [
+    "AI18_join_matched"
+  ]
+}

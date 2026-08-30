@@ -1,0 +1,15 @@
+{
+  "stage": "TRACE-2A",
+  "status": "PASS",
+  "source_nodes": 8,
+  "external_nodes": 7,
+  "total_nodes": 15,
+  "source_design": "two GSE189141 donors measured at days 0,2,5,8",
+  "external_design": "seven GSE282400 experimental samples; raw day/genotype/perturbation annotations preserved",
+  "representation_alignment": {
+    "scGPT_PCA": "same locked RNA cell row order",
+    "Geneformer": "aligned by biological sample distribution; no one-to-one cell identity asserted",
+    "ATAC": "aligned to GSE189141 by donor and day"
+  },
+  "next_step": "TRACE-2B construct experimental-design graph edges"
+}

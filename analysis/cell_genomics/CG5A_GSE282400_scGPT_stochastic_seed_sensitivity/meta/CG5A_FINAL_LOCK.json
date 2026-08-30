@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "primary_seed": 1701,
+  "alternate_seeds": [
+    2027,
+    31415,
+    271828,
+    424242
+  ],
+  "same_external_input": true,
+  "external_input_sha256": "f7f62dca618129b2dc6ddd93c66a6c2b74f026b08c0de3cebf70cf060733014a",
+  "same_frozen_scGPT_recipe": true,
+  "same_max_length": 1200,
+  "only_intended_variable": "RNG seed controlling stochastic token sampling",
+  "primary_stage2_key_metrics_reproduced": true,
+  "scientific_stability_flags": {
+    "all_five_seeds_keep_PCA_stronger_for_broad_WT_transfer": true,
+    "all_five_seeds_keep_day8_LPKO_minus_WT_delta_negative": true,
+    "all_five_seeds_keep_scGPT_day8_LPKO_departure_more_negative_than_PCA": true,
+    "seed_ranges_are_confidence_intervals": false,
+    "biological_replicate_inference": false,
+    "training": false,
+    "fine_tuning": false,
+    "target_tuning": false
+  },
+  "outputs": {
+    "metrics": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG5A_GSE282400_scGPT_stochastic_seed_sensitivity/tables/CG5A_scGPT_stage2_metrics_all_five_seeds.tsv",
+    "stability": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG5A_GSE282400_scGPT_stochastic_seed_sensitivity/tables/CG5A_sample_centroid_stability_summary.tsv",
+    "snapshot": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG5A_GSE282400_scGPT_stochastic_seed_sensitivity/tables/CG5A_FINAL_SEED_SENSITIVITY_SNAPSHOT.tsv"
+  }
+}

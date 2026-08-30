@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "stage": "Stage 1 conventional PCA/expression benchmark",
+  "primary_target": "AI18_median_signed_low",
+  "primary_endpoint_spearman": {
+    "Pseudobulk PCA \u2014 21,490 matched genes": 0.8390092879256965,
+    "Frozen scGPT": 0.9298245614035088,
+    "Frozen Geneformer": 0.7688338493292053,
+    "Pseudobulk PCA \u2014 22,187 host genes": 0.8410732714138286,
+    "Pseudobulk PCA \u2014 5,000 HVGs": 0.7358101135190918
+  },
+  "key_geometry": {
+    "GSE189141_response_direction | 0_to_2 | cosine_similarity": {
+      "Frozen_scGPT": 0.9852698247008996,
+      "Pseudobulk_PCA": 0.950373735991574
+    },
+    "GSE189141_response_direction | 0_to_8 | cosine_similarity": {
+      "Frozen_scGPT": 0.9164220172717704,
+      "Pseudobulk_PCA": 0.9342227641195684
+    },
+    "GSE189141_cross_donor_recognition | overall | euclidean_accuracy": {
+      "Frozen_scGPT": 0.75,
+      "Pseudobulk_PCA": 0.875
+    },
+    "GSE272763_response_vector_transfer | P3_HT48 vs P3_HT72 | cosine_similarity": {
+      "Frozen_scGPT": 0.8434887491581533,
+      "Pseudobulk_PCA": 0.8961305503314109
+    },
+    "mixed_context_state_classification | overall | euclidean_accuracy": {
+      "Frozen_scGPT": 0.4,
+      "Pseudobulk_PCA": 0.2
+    },
+    "P3_only_state_classification | overall | euclidean_accuracy": {
+      "Frozen_scGPT": 0.6666666666666666,
+      "Pseudobulk_PCA": 0.6666666666666666
+    }
+  },
+  "locked_claim": "Conventional expression PCA captures substantial sample composition and biologically meaningful EBV-response structure, whereas frozen foundation-model representations preferentially preserve specific biologically defined response features. Performance is endpoint- and context-dependent, and cross-system transfer remains limited.",
+  "prohibited_claim": "Foundation models universally outperform PCA."
+}

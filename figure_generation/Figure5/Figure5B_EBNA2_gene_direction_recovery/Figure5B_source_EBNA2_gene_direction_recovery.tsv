@@ -1,0 +1,3 @@
+donor	direction_recovery	external_signature_genes	exact_atlas_matches	matched_external_UP	matched_external_DOWN	cross_donor_D8_D0_gene_effect_spearman
+TX1241	0.6039325842696629	421	356	209	147	0.9429
+TX1242	0.6235955056179775	421	356	209	147	0.9429

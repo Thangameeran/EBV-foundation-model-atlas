@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "stage": "Stage 4 \u2014 gene-level and regulatory interpretation",
+  "CG4A_source_lock_present": true,
+  "Stage3_multimodal_lock_present": true,
+  "tri_modal_rows": 204,
+  "unique_tri_modal_candidate_TFs": 41,
+  "recurrent_multistate_trimodal_TFs": 11,
+  "RNA_ATAC_direction_concordant_peak_gene_rows": 11322,
+  "unique_RNA_ATAC_concordant_genes": 2998,
+  "candidate_TF_gene_intersection": 25,
+  "top_trimodal_TF": "JUN",
+  "top_RNA_ATAC_gene": "SCIRT",
+  "promoter_gene_status": "PASS_1067_UNIQUE_GENES",
+  "guardrails": {
+    "tri_modal_rows_expected_204": true,
+    "all_trimodal_chromVAR_donor_concordant": true,
+    "all_trimodal_chromVAR_match_DA_direction": true,
+    "all_trimodal_RNA_high_confidence": true,
+    "all_trimodal_RNA_match_DA_direction": true,
+    "motif_implies_causal_TF_binding": false,
+    "nearest_gene_implies_direct_peak_gene_regulation": false,
+    "chromVAR_p_values_generated": false,
+    "new_cell_level_inference_performed": false,
+    "ranking_uses_arbitrary_composite_score": false,
+    "ranking_basis": "descriptive recurrence/breadth first: rows, states, contrasts, temporal phases, then effect magnitude"
+  },
+  "source_sha256": {
+    "state_map": "5692555212934d20551cd2bead087bc614f5c0b19aae4b510519e44fe218f0c6",
+    "TF_programs": "5ae9f6c36e194224c75729150405b7a82264d01f2b19be82f5df7cc3146f9247",
+    "RNA_ATAC": "3f51d781c757177e7e011d2022bdab6d6a078d9b8f8568e45dd70b60faa1045c",
+    "all_TF_support": "36973b663cfcb7bcb6e91b9ca978e7fa2e0e5a56b46a8fc7048f98d9ef40a2c1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "TRACE-4B",
+  "status": "PASS",
+  "method": "debiased entropic Sinkhorn divergence",
+  "ground_cost": "squared Euclidean",
+  "cells_per_node": 512,
+  "regularization": 0.1,
+  "regularization_definition": "epsilon after dividing ground squared distances by source-only representation-specific median squared cell distance",
+  "cost_scale_calibration": "source data only; same frozen scale applied to external GSE282400",
+  "source_external_leakage": false,
+  "debiased": true,
+  "sinkhorn_objective": "<P,C> + epsilon * KL(P || a tensor b)",
+  "reported_distance": "sqrt(max(OTxy - 0.5 OTxx - 0.5 OTyy, 0))",
+  "device": "cuda",
+  "formal_inference": "deferred to TRACE-7",
+  "epsilon_sensitivity": "reserved for TRACE-7; primary epsilon=0.10",
+  "next_step": "TRACE-4C distributional GO/NO-GO: determine whether OT geometry adds sufficient information beyond centroid baselines"
+}

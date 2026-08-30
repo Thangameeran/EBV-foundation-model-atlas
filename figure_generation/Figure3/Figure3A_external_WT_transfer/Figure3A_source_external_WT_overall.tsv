@@ -1,0 +1,4 @@
+model	overall_matched_day_cosine
+scGPT	0.65286
+Geneformer	0.640353
+PCA	0.876199

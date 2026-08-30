@@ -1,0 +1,7 @@
+13:from scgpt.data_collator import DataCollator
+24:max_length = int(sys.argv[6])
+143:collator = DataCollator(
+149:    max_length=max_length,
+150:    sampling=True,
+210:    "max_length": int(max_length),
+260:    f"max_length\t{max_length}",

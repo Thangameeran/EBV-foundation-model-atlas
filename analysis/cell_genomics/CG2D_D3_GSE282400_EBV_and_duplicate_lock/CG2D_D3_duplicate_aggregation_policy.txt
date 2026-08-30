@@ -1,0 +1,1 @@
+For each of the 11 locked Stage-1 gene symbols represented by multiple GSE282400 human Ensembl feature rows, sum the raw integer counts across all corresponding rows to produce exactly one symbol-level coordinate. Unique mappings are copied unchanged. No feature is selected based on expression magnitude or outcome.

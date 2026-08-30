@@ -1,0 +1,26 @@
+{
+  "panel": "Figure 1D",
+  "panel_type": "radial biological stress-test landscape",
+  "representations": [
+    "scGPT",
+    "Geneformer",
+    "PCA"
+  ],
+  "stress_tests": [
+    "Donor reproducibility",
+    "Context transfer",
+    "External WT trajectory",
+    "Viral perturbation",
+    "Orthogonal chromatin",
+    "External EBNA2 program"
+  ],
+  "contains_quantitative_performance": false,
+  "purpose": "Conceptual overview of the six independent biological criteria used to evaluate representation fidelity.",
+  "design_notes": {
+    "central_question_removed": true,
+    "stress_test_caption": "curved along upper inner circumference",
+    "external_test_labels": "centered within rounded boxes",
+    "sector_sizes": "conceptual only; not quantitative"
+  },
+  "interpretation": "Figure 1D defines the evaluation landscape only. Quantitative representation rankings are shown in later figures."
+}

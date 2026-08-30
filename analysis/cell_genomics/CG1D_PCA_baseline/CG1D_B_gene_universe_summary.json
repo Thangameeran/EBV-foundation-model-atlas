@@ -1,0 +1,9 @@
+{
+  "expression_genes": 22258,
+  "scgpt_vocab_overlap": 21490,
+  "scgpt_vocab_missing": 768,
+  "candidate_EBV_features": 72,
+  "primary_scgpt_matched_genes": 21489,
+  "host_all_sensitivity_genes": 22186,
+  "vocab_file": "/media/user/\u65b0\u589e\u78c1\u789f\u53401/EBV_virtualcell/foundation_model_v2/step3_scgpt_checkpoint_audit_20260416_141003/checkpoints/whole-human/vocab.json"
+}

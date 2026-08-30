@@ -1,0 +1,34 @@
+{
+  "representation": "Geneformer V2 CLS cell embeddings",
+  "geneformer_model": "V2-316M_default_repo_root",
+  "embedding_mode": "cls",
+  "embedding_layer": -1,
+  "embedding_dimension": 1152,
+  "summary_stat_for_saved_cell_matrix": null,
+  "important_note": "These matrices recover the individual cell-level embeddings written by Geneformer before the historical exact_mean summary was calculated.",
+  "cell_pairing_note": "Original per-cell biological IDs were not retained in the historical Geneformer CSV outputs. TRACE-GW therefore uses these embeddings as within-sample empirical cell distributions and does not claim one-to-one pairing with scGPT/PCA cells.",
+  "source": {
+    "label": "SOURCE",
+    "matrix": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/Geneformer_existing_cell_embeddings/SOURCE_Geneformer_V2_CLS_cell_embeddings.npy",
+    "metadata": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/Geneformer_existing_cell_embeddings/SOURCE_Geneformer_V2_CLS_row_metadata.tsv.gz",
+    "shape": [
+      194153,
+      1152
+    ],
+    "n_csv_files": 20,
+    "n_cells": 194153,
+    "embedding_dimension": 1152
+  },
+  "external": {
+    "label": "GSE282400",
+    "matrix": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/Geneformer_existing_cell_embeddings/GSE282400_Geneformer_V2_CLS_cell_embeddings.npy",
+    "metadata": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/Geneformer_existing_cell_embeddings/GSE282400_Geneformer_V2_CLS_row_metadata.tsv.gz",
+    "shape": [
+      40097,
+      1152
+    ],
+    "n_csv_files": 7,
+    "n_cells": 40097,
+    "embedding_dimension": 1152
+  }
+}

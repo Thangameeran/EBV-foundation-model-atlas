@@ -1,0 +1,5 @@
+headline_conclusion	equal_cell_GSE282400	ATAC_multimodal_GSE189141	alternate_ATAC_LSI	alternate_scGPT_seeds	final_status
+PCA captures/transfers the broad WT EBV infection trajectory more strongly than frozen scGPT.	SUPPORTED	SUPPORTED	SUPPORTED	SUPPORTED	ROBUST
+Frozen scGPT preserves a larger late EBNA-LP-knockout-associated departure from the source-defined infection axis than PCA.	SUPPORTED	NOT_APPLICABLE	NOT_APPLICABLE	SUPPORTED	ROBUST
+The GSE189141 infection trajectory corresponds to reproducible chromatin remodeling rather than an embedding-only artifact.	NOT_APPLICABLE	SUPPORTED	SUPPORTED	NOT_APPLICABLE	ROBUST
+Representation performance is endpoint- and context-dependent; no universal foundation-model superiority is supported.	SUPPORTED	SUPPORTED	SUPPORTED	SUPPORTED	ROBUST

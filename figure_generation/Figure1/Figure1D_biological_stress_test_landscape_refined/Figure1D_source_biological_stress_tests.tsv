@@ -1,0 +1,7 @@
+test_id	test_label	display_title
+T1	Donor reproducibility	Cross-donor temporal reproducibility
+T2	Context transfer	Cross-context and cross-system transfer
+T3	External WT trajectory	Independent GSE282400 WT trajectory
+T4	Viral perturbation	EBNA-LP knockout perturbation
+T5	Orthogonal chromatin	RNA–ATAC chromatin concordance
+T6	External EBNA2 program	Independent EBNA2 transcriptional program

@@ -1,0 +1,10 @@
+day	representation	cross_donor_cosine
+D2	scGPT	0.985
+D2	Geneformer	0.97
+D2	PCA	0.95
+D5	scGPT	0.952
+D5	Geneformer	0.876
+D5	PCA	0.931
+D8	scGPT	0.916
+D8	Geneformer	0.905
+D8	PCA	0.934

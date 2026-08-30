@@ -1,0 +1,13 @@
+CG2E-B POST-INFERENCE REPAIR
+dataset	GSE282400
+representation	frozen scGPT
+primary_seed	1701
+scgpt_inference_recomputed	NO
+cell_embedding_shape	40097 x 512
+sample_centroid_rows	7
+sample_centroid_dimensions	512
+cells_represented	40097
+original_failure	cell-level metadata expanded seven centroids to 40097 rows during historical metadata merge
+pre_repair_file	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.PRE_REPAIR_40097rows.tsv.gz
+corrected_file	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.tsv.gz
+status	PASS

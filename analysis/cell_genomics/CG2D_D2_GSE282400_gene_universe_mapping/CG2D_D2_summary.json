@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "stage1_locked_genes": 21490,
+  "stage1_locked_unique_genes": 21490,
+  "GSE282400_cells_after_primary_QC": 40097,
+  "GSE282400_total_features": 33637,
+  "GSE282400_human_ENSG_features": 33538,
+  "GSE282400_unique_human_symbols": 33514,
+  "GSE282400_duplicate_human_symbols": 24,
+  "locked_unique_exact_matches": 21479,
+  "locked_absent": 0,
+  "locked_multi_feature_symbol": 11,
+  "locked_exact_coverage_fraction": 0.9994881340158213,
+  "case_insensitive_only_matches": 0,
+  "GSE_human_symbols_outside_locked_universe": 12024,
+  "EBV_features": 56,
+  "other_nonhuman_features": 43,
+  "transformation_applied": false,
+  "normalization_applied": false,
+  "model_inference_applied": false,
+  "guardrail": "GSE282400 does not define or modify the Stage-1 21,490-gene universe. Mapping is audited against the pre-existing locked Stage-1 list."
+}

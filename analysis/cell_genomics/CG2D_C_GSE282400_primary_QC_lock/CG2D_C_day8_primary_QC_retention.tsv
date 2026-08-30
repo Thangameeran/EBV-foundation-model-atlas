@@ -1,0 +1,3 @@
+gsm	title	day	genotype	rule	n_total	n_keep	n_remove	retained_pct
+GSM8642547	Day8_LPKO	8	LPKO	primary_200genes_500UMI_noMT	1946	1763	183	90.59609455292909
+GSM8642548	Day8_WT	8	WT	primary_200genes_500UMI_noMT	7240	6877	363	94.98618784530387

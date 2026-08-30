@@ -1,0 +1,5 @@
+TRACE-2C PASS
+Primary empirical distributions constructed.
+512 cells per biological node.
+scGPT/PCA share exact sampled RNA cells.
+Geneformer and ATAC sampled independently within node.

@@ -1,0 +1,49 @@
+{
+  "panel": "Figure 5C",
+  "panel_type": "EBNA2 biological-ruler fidelity tracks",
+  "locked_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/03_representation_fidelity/CG8D_EBNA2_representation_fidelity_summary.tsv",
+  "values": {
+    "PCA": {
+      "TX1241": 1.0,
+      "TX1242": 1.0,
+      "mean": 1.0,
+      "exact_p": 0.0034662045060658
+    },
+    "Geneformer": {
+      "TX1241": 0.3999999999999999,
+      "TX1242": 1.0,
+      "mean": 0.7,
+      "exact_p": 0.0571923743500866
+    },
+    "scGPT": {
+      "TX1241": 0.3999999999999999,
+      "TX1242": 0.3999999999999999,
+      "mean": 0.3999999999999999,
+      "exact_p": 0.2114384748700173
+    }
+  },
+  "descriptive_ranking": [
+    "PCA",
+    "Geneformer",
+    "scGPT"
+  ],
+  "pairwise_model_significance_claim": false,
+  "interpretation": "Against the independent EBNA2 biological program, PCA shows the strongest target-axis recovery, followed by Geneformer and scGPT.",
+  "central_manuscript_implication": "This ordering differs from the internal host-response benchmark, supporting context-dependent representation fidelity.",
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "donor_vertical_offset": {
+      "TX1241": 0.145,
+      "TX1242": -0.145
+    },
+    "identical_donor_horizontal_jitter": {
+      "TX1241": -0.014,
+      "TX1242": 0.014
+    },
+    "smaller_mean_diamond": true,
+    "donor_markers_visible_when_equal_to_mean": true,
+    "vertical_donor_stems": true,
+    "p_value_box_moved_right": true,
+    "PCA_endpoint_clearance_improved": true
+  }
+}

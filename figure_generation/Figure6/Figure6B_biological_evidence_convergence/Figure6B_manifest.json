@@ -1,0 +1,58 @@
+{
+  "panel": "Figure 6B",
+  "panel_type": "biological evidence constellation",
+  "contains_model_ranking": false,
+  "central_biological_claim": "Independent temporal, external-system, perturbational, chromatin, regulatory and EBNA2 evidence supports a reproducible EBV-associated host-response trajectory.",
+  "evidence_layers": {
+    "longitudinal_reproducibility": {
+      "donors": 2,
+      "timepoints": [
+        0,
+        2,
+        5,
+        8
+      ]
+    },
+    "external_WT_validation": {
+      "dataset": "GSE282400"
+    },
+    "viral_perturbation": {
+      "perturbation": "EBNA-LP knockout",
+      "key_state": "Day 8",
+      "interpretation": "late departure from WT/source trajectory"
+    },
+    "RNA_ATAC_directional_concordance": {
+      "global": {
+        "concordant": 11322,
+        "total": 15422,
+        "fraction": 0.734146025158864
+      },
+      "promoter_linked": {
+        "concordant": 2138,
+        "total": 2794,
+        "fraction": 0.7652111667859699
+      }
+    },
+    "regulatory_convergence": {
+      "trimodal_relationships": 204,
+      "candidate_TFs": 41,
+      "intersecting_TFs": 25,
+      "recurrent_TFs": 11,
+      "recovered_AP1_core": [
+        "JUN",
+        "JUNB",
+        "FOS",
+        "FOSB"
+      ]
+    },
+    "external_EBNA2_validation": {
+      "external_signature": 421,
+      "exact_matches": 356,
+      "temporal_spearman_TX1241": 1.0,
+      "temporal_spearman_TX1242": 1.0,
+      "cross_donor_D8_D0_gene_effect_spearman": 0.9429
+    }
+  },
+  "causal_claim": false,
+  "cells_as_biological_replicates": false
+}

@@ -1,0 +1,40 @@
+{
+  "panel": "Figure 6D",
+  "panel_type": "final dual-stream manuscript synthesis",
+  "contains_new_analysis": false,
+  "biology_side": {
+    "longitudinal": "2 donors x 4 states",
+    "RNA_ATAC_directional_concordance_global": 0.734146025158864,
+    "RNA_ATAC_directional_concordance_promoter": 0.7652111667859699,
+    "trimodal_relationships": 204,
+    "recurrent_TFs": 11,
+    "EBNA2_exact_matches": 356,
+    "EBNA2_cross_donor_gene_effect_spearman": 0.9429
+  },
+  "representation_side": {
+    "internal_host_response": [
+      "scGPT",
+      "PCA",
+      "Geneformer"
+    ],
+    "external_WT": [
+      "PCA",
+      "scGPT",
+      "Geneformer"
+    ],
+    "RNA_ATAC_geometry": [
+      "PCA",
+      "scGPT",
+      "Geneformer"
+    ],
+    "external_EBNA2": [
+      "PCA",
+      "Geneformer",
+      "scGPT"
+    ]
+  },
+  "central_claim": "The biology is reproducible; the representations are conditional.",
+  "causal_claim": false,
+  "pairwise_model_significance_claim": false,
+  "cells_as_biological_replicates": false
+}

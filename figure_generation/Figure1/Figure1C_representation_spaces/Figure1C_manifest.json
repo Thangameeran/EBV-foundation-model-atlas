@@ -1,0 +1,17 @@
+{
+  "panel": "Figure 1C",
+  "biological_unit": "sample unit",
+  "n_samples": 20,
+  "representations": {
+    "scGPT": "mean frozen cell embedding per locked sample",
+    "Geneformer": "already-frozen Geneformer sample mean",
+    "PCA": "10-PC log1p-CPM sample-pseudobulk representation"
+  },
+  "option1": "independent sample-level UMAP for each representation",
+  "option2": "2-D UMAP layouts centered/scaled and orthogonally Procrustes-aligned for display only; curved inter-panel guides indicate matched sample identity.",
+  "quantitative_inference_from_umap": false,
+  "cells_used_as_biological_replicates": false,
+  "umap_random_seed": 17,
+  "umap_n_neighbors": 6,
+  "umap_min_dist": 0.3
+}

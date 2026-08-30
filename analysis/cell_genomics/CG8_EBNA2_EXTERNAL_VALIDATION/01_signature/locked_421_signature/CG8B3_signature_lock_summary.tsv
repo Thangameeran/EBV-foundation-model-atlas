@@ -1,0 +1,6 @@
+metric	expected	observed
+total	421.0	421
+UP	243.0	243
+DOWN	178.0	178
+Wang_UP_DOWN_comparable		111
+Wang_direction_agreement		73

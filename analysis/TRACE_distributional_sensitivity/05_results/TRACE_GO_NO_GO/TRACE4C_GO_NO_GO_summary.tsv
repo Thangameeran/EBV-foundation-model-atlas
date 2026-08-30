@@ -1,0 +1,10 @@
+metric	value
+mean_RNA_SW_vs_centroid_RSA	0.98546466305087
+mean_RNA_Sinkhorn_vs_centroid_RSA	0.9802093181403526
+mean_RNA_SW_design_delta	-0.016636289025585674
+mean_RNA_Sinkhorn_design_delta	-0.024838387684042288
+RNA_cohort_rep_cases_with_positive_SW_mean_gain	2.0
+RNA_cohort_rep_cases_with_positive_Sinkhorn_mean_gain	0.0
+ATAC_centroid_graph_RSA	0.8320416759310508
+ATAC_SW_graph_RSA	0.6347058554259057
+ATAC_Sinkhorn_graph_RSA	0.2550363528165912

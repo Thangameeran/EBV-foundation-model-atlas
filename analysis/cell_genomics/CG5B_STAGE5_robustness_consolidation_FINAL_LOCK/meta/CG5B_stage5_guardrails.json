@@ -1,0 +1,12 @@
+{
+  "downsampling_quantiles_are_confidence_intervals": false,
+  "stochastic_seed_ranges_are_confidence_intervals": false,
+  "cells_are_biological_replicates": false,
+  "GSE282400_has_biological_replicate_libraries": false,
+  "GSE189141_population_level_significance_claim": false,
+  "representation_superiority_significance_claim": false,
+  "target_tuning_performed": false,
+  "foundation_models_claimed_to_universally_outperform_PCA": false,
+  "new_model_training_in_stage5": false,
+  "new_biological_inference_from_cell_count": false
+}

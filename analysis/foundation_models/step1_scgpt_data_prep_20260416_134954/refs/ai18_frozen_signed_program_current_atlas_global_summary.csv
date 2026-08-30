@@ -1,0 +1,9 @@
+"metric","value"
+"n_cells",49875
+"n_samples",18
+"n_datasets",3
+"n_pos_genes_present",30
+"n_neg_genes_present",30
+"spearman_signed_vs_log1p_lytic",0.331733116197862
+"pearson_signed_vs_log1p_lytic",0.554587576641648
+"auc_signed_mixed_vs_low",0.886327519725449

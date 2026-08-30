@@ -1,0 +1,58 @@
+Deep-learning / LLM-based v2 build plan
+
+Goal:
+Learn a transferable EBV-positive host-state embedding/model that improves on or complements the frozen AI18 signed residual scorer.
+
+Current baseline to beat:
+- AI18 frozen signed scorer on current positive-state atlas
+- strong signal in GSE272763 and GSE158275
+- weak/partial signal in GSE189141 because mixed cells are absent there in current scored object
+
+Recommended model family order:
+1. scGPT frozen embeddings
+2. Geneformer frozen embeddings
+3. PEFT / LoRA fine-tuning on the better model
+4. only later, mechanistic transition modeling
+
+Concrete steps:
+Step 1. Freeze data package
+- use current positive-state cells first
+- host transcriptome only
+- sample-aware train/validation/test splits
+- external validation by dataset
+
+Step 2. Define tasks
+- primary: regression on log1p(lytic_proxy)
+- secondary: LowLytic_only vs Mixed_strictLytic+Latent
+- tertiary: recover AI16/AI18 signed score
+
+Step 3. Run scGPT frozen embedding baseline
+- extract embeddings
+- train a small regression/classification head
+- compare with AI18
+
+Step 4. Run Geneformer frozen embedding baseline
+- same setup
+- same metrics
+
+Step 5. Compare to AI18
+- Spearman / Pearson vs log1p(lytic_proxy)
+- AUC mixed vs low
+- held-out sample performance
+- transfer to GSE158275
+
+Step 6. Choose winner
+- whichever foundation model outperforms or complements AI18
+
+Step 7. Run PEFT / LoRA fine-tuning
+- regression head
+- binary head
+- optional multitask head
+
+Step 8. Interpret biology
+- correlate deep scores with AI16/AI18 signed program
+- inspect embedding dimensions / learned features
+- test whether model captures a cleaner progression axis
+
+Step 9. Only then consider mechanistic simulator
+- only if deep model learns a stable progression embedding across datasets

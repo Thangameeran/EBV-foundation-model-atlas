@@ -1,0 +1,5 @@
+order	title	ranking
+1	Internal host response	scGPT  >  PCA  >  Geneformer
+2	Independent WT transfer	PCA  >  scGPT  >  Geneformer
+3	RNA–ATAC geometry	PCA  >  scGPT  >  Geneformer
+4	External EBNA2 ruler	PCA  >  Geneformer  >  scGPT

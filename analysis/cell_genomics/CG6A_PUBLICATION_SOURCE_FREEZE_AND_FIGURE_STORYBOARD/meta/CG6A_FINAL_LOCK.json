@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "stage": "CG6A \u2014 publication-source freeze and figure storyboard",
+  "locked_stage_directories_found": 5,
+  "candidate_publication_artifacts": 100,
+  "main_figures_planned": 6,
+  "results_sections_planned": 6,
+  "new_analysis": false,
+  "guardrails": {
+    "new_analysis_in_CG6A": false,
+    "locked_results_modified": false,
+    "PCA_treated_as_serious_baseline": true,
+    "foundation_model_universal_superiority_claim": false,
+    "cells_treated_as_biological_replicates": false,
+    "downsampling_ranges_called_confidence_intervals": false,
+    "cross_modal_absolute_distance_comparison": false,
+    "motif_called_direct_TF_binding": false,
+    "nearest_gene_called_proven_regulatory_target": false,
+    "GSE282400_cell_level_significance": false,
+    "GSE189141_population_level_significance": false
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "panel": "Figure 2E",
+  "panel_type": "benchmark-dependent rank-flow plot",
+  "dataset": "GSE189141",
+  "representations": [
+    "scGPT",
+    "Geneformer",
+    "PCA"
+  ],
+  "benchmarks": [
+    "D0_to_D2_concordance",
+    "D0_to_D5_concordance",
+    "D0_to_D8_concordance",
+    "host_response_fidelity"
+  ],
+  "scores": {
+    "scGPT": [
+      0.985,
+      0.952,
+      0.916,
+      0.93
+    ],
+    "Geneformer": [
+      0.97,
+      0.876,
+      0.905,
+      0.769
+    ],
+    "PCA": [
+      0.95,
+      0.931,
+      0.934,
+      0.839
+    ]
+  },
+  "ranks": {
+    "scGPT": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "Geneformer": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "PCA": [
+      3,
+      2,
+      1,
+      2
+    ]
+  },
+  "rank_definition": "Rank 1 is the highest score within each benchmark.",
+  "interpretation": "Representation ranking changes across biological benchmarks; no single representation is assumed to be universally optimal.",
+  "output_directory": "/mnt/EBV_Data_2TB/EBV_virtualcell/MANUSCRIPT_FIGURES_V2/Figure2/Figure2E_rank_flow_internal_benchmarks"
+}

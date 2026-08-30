@@ -1,0 +1,16 @@
+{
+  "prepared_h5ad": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step16_scgpt_peft_prep_20260417_101418/prepared/scgpt_peft_locked_with_targets.h5ad",
+  "n_locked_samples": 20,
+  "n_locked_cells": 194153,
+  "n_target_manifests": 6,
+  "recommended_primary_target": "AI18_median_signed_low",
+  "recommended_secondary_target": "AI18_spearman_signed_vs_log1p_lytic",
+  "targets_in_plan": [
+    "AI18_median_signed_low",
+    "AI18_spearman_signed_vs_log1p_lytic",
+    "AI18_pearson_signed_vs_log1p_lytic",
+    "AI18_auc_signed_mixed_vs_low",
+    "AI18_median_signed_mixed",
+    "AI18_n_cells"
+  ]
+}

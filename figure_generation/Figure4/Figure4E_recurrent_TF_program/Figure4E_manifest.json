@@ -1,0 +1,52 @@
+{
+  "panel": "Figure 4E",
+  "panel_type": "recurrent TF constellation plus evidence fingerprints",
+  "analysis_level": "regulatory biology",
+  "contains_model_comparison": false,
+  "locked_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG4B_GSE189141_regulatory_program_prioritization_STAGE4_FINAL_LOCK/tables/CG4B_recurrent_multistate_trimodal_TFs.tsv",
+  "n_recurrent_TFs": 11,
+  "recurrent_TFs": [
+    "JUN",
+    "JUNB",
+    "FOS",
+    "FOSB",
+    "RFX5",
+    "EGR1",
+    "JDP2",
+    "SRF",
+    "PATZ1",
+    "ERF",
+    "NR4A1"
+  ],
+  "AP1_recovered_core": [
+    "JUN",
+    "JUNB",
+    "FOS",
+    "FOSB"
+  ],
+  "node_size_encodes": "trimodal_rows",
+  "fingerprint_columns": [
+    "trimodal_rows",
+    "states_supported",
+    "contrasts_supported",
+    "temporal_phases_supported"
+  ],
+  "TF_TF_edges_inferred": false,
+  "interpretation": "Multi-state regulatory evidence supports 11 recurrent transcription factors, including a coherent recovered AP-1 core comprising JUN, JUNB, FOS and FOSB.",
+  "novelty_caution": "AP-1 is presented as a recovered/consensus regulatory program, not as a newly discovered EBV regulator.",
+  "causal_claim": false,
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "smart_relation_badge_placement": true,
+    "outer_badges_radially_outward": true,
+    "top_AP1_badges_below_nodes": true,
+    "bottom_AP1_badges_above_nodes": true,
+    "outer_ring_radius": 2.05,
+    "recovered_AP1_label_inside_core": true,
+    "recovered_AP1_label_two_lines": true,
+    "AP1_external_label_box_removed": true,
+    "fingerprint_panel_bottom": 0.68,
+    "fingerprint_panel_extended_downward": true,
+    "NR4A1_bottom_margin_increased": true
+  }
+}

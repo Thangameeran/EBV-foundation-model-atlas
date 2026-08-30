@@ -1,0 +1,1 @@
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/03_representation_fidelity/CG8D_EBNA2_representation_fidelity_summary.tsv

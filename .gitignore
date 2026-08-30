@@ -1,38 +1,49 @@
-# Local environment and secrets
-.env
-*.env.local
-
-# Internal repository preparation
-internal_inventory_DO_NOT_UPLOAD/
-internal_staging_DO_NOT_UPLOAD/
-
-# Deposited separately on Zenodo
-zenodo_large_files/
-
-# Generated upload archives
+# Raw sequencing and archives
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.tar
+*.tar.gz
+*.tgz
 *.zip
 
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.venv/
+# Large single-cell objects
+*.h5
+*.h5ad
+*.hdf5
+*.loom
+*.rds
+*.RData
+
+# Embeddings and model weights
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Chromatin files
+*.bigWig
+*.bw
+*.bedGraph
+*.fragments.tsv
+*.fragments.tsv.gz
+*.tbi
+
+# Environments and caches
+.venv*/
 venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
 
-# R
-.Rhistory
-.RData
-.Ruserdata
-.Rproj.user/
-renv/library/
-
-# Operating-system files
+# Temporary/system files
+*.tmp
+*.temp
+*.swp
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Temporary files
-*~
-*.tmp
-*.bak
-*.swp

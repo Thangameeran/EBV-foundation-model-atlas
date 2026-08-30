@@ -1,0 +1,2 @@
+TRACE-0 PASS
+Input assets, row identities, representation provenance, and regeneration paths locked.

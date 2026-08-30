@@ -1,0 +1,22 @@
+{
+  "input_expression": "locked20 pseudobulk log1pCPM",
+  "input_samples": 20,
+  "input_primary_genes": 21490,
+  "zero_variance_genes": 459,
+  "genes_used_for_numerical_PCA": 21031,
+  "normalization": "log1p(count/sample_library_size*1e6)",
+  "feature_centering": true,
+  "feature_unit_variance_scaling": false,
+  "feature_selection": "all non-zero-variance genes from the locked 21490-gene scGPT-matched human universe",
+  "svd_solver": "full",
+  "n_components": 19,
+  "PC1_explained_variance_ratio": 0.6070352036554534,
+  "PC2_explained_variance_ratio": 0.1637543833836264,
+  "PC1_PC2_cumulative": 0.7707895870390797,
+  "PC1_PC5_cumulative": 0.9653922759036948,
+  "input_checksums": {
+    "pseudobulk_log1pCPM_sha256": "2b9e16f44ac169099011ee20f6e2ed0f85d2f5029c3bf4d40c1728904bcf5daf",
+    "primary_gene_list_sha256": "361b4f4cc206938b8d391e206929522779b34aa3517f7d09221da9ca16bde19b",
+    "locked_manifest_sha256": "01443b9235a9887778e816a7538ab09ed9a639f3d9a2cd4326798091049e16ee"
+  }
+}

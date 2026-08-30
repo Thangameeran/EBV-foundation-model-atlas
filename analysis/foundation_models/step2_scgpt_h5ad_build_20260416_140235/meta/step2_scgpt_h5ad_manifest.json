@@ -1,0 +1,12 @@
+{
+  "step1_dir": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954",
+  "step2_dir": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235",
+  "outputs": {
+    "h5ad": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/h5ad/atlas_scgpt_input.h5ad",
+    "cell_metadata_copy": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/meta/cell_metadata_copy.tsv.gz",
+    "sample_metadata_copy": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/meta/sample_metadata_copy.tsv.gz",
+    "cell_splits_copy": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/meta/cell_splits_copy.tsv",
+    "sample_splits_copy": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/meta/sample_splits_copy.tsv",
+    "summary": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/meta/step2_scgpt_h5ad_summary.txt"
+  }
+}

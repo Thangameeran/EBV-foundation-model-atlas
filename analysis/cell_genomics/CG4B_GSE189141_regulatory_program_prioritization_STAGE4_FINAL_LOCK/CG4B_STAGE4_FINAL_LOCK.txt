@@ -1,0 +1,5 @@
+CG4B_STAGE4_GSE189141_REGULATORY_INTERPRETATION_FINAL_LOCK_PASS
+Stage 4 gene-level/regulatory interpretation complete.
+Tri-modal evidence = motif enrichment + donor-concordant chromVAR direction + high-confidence RNA direction concordant with ATAC DA direction.
+Motif support is candidate-TF evidence, not causal binding proof.
+Nearest-gene linkage is regulatory association, not direct enhancer-target proof.

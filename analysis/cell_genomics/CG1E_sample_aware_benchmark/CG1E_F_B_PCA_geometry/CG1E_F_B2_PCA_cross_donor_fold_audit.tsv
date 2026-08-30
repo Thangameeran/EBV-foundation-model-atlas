@@ -1,0 +1,3 @@
+train_donor	test_donor	n_train	n_test	n_nonconstant_training_genes	n_pcs	pca_fit_train_donor_only
+TX1241	TX1242	4	4	19669	3	True
+TX1242	TX1241	4	4	19689	3	True

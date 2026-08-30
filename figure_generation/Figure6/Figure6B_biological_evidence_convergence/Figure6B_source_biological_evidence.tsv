@@ -1,0 +1,7 @@
+evidence_id	title	primary_value	secondary_value	description
+1	Longitudinal reproducibility	2 donors × 4 states	D0 → D2 → D5 → D8	Matched infection trajectory reproduced in TX1241 and TX1242.
+2	Independent WT system	GSE282400	external WT infection series	The source-atlas trajectory was challenged in an independent EBV infection context.
+3	Viral perturbation	EBNA-LP KO	late D8 departure from WT	Loss of EBNA-LP redirects the late infection-associated host state.
+4	RNA–ATAC coupling	73.4%  |  76.5%	global  |  promoter-linked	Most transcriptional relationships change with chromatin accessibility in the same direction.
+5	Regulatory convergence	204 → 11	relationships → recurrent TFs	Multi-layer evidence resolves a compact recurrent regulatory program.
+6	External EBNA2 program	356 genes	temporal ρ = 1.0 in both donors	Published EBNA2-responsive biology rises through infection; gene-effect ρ = 0.943.

@@ -1,0 +1,9 @@
+anchor_id	source_node	external_node	source_index	external_index	day	anchor_type	role
+A01	SRC__TX1241__D0	EXT__D0__UNINFECTED	0	8	0	matched_day_cross_context	source donor to external WT-compatible trajectory
+A02	SRC__TX1241__D2	EXT__D2__WT	1	9	2	matched_day_cross_context	source donor to external WT-compatible trajectory
+A03	SRC__TX1241__D5	EXT__D5__WT	2	10	5	matched_day_cross_context	source donor to external WT-compatible trajectory
+A04	SRC__TX1241__D8	EXT__D8__WT	3	11	8	matched_day_cross_context	source donor to external WT-compatible trajectory
+A05	SRC__TX1242__D0	EXT__D0__UNINFECTED	4	8	0	matched_day_cross_context	source donor to external WT-compatible trajectory
+A06	SRC__TX1242__D2	EXT__D2__WT	5	9	2	matched_day_cross_context	source donor to external WT-compatible trajectory
+A07	SRC__TX1242__D5	EXT__D5__WT	6	10	5	matched_day_cross_context	source donor to external WT-compatible trajectory
+A08	SRC__TX1242__D8	EXT__D8__WT	7	11	8	matched_day_cross_context	source donor to external WT-compatible trajectory

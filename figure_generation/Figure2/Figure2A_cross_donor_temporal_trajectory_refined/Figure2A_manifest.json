@@ -1,0 +1,37 @@
+{
+  "panel": "Figure 2A",
+  "panel_type": "paired longitudinal trajectory stream",
+  "dataset": "GSE189141",
+  "donors": [
+    "TX1241",
+    "TX1242"
+  ],
+  "days": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "n_biological_sample_units": 8,
+  "ribbon_width_encodes_quantity": false,
+  "vertical_position_encodes_quantity": false,
+  "cell_counts": {
+    "TX1241_D0": 8950,
+    "TX1241_D2": 11116,
+    "TX1241_D5": 20000,
+    "TX1241_D8": 16175,
+    "TX1242_D0": 13308,
+    "TX1242_D2": 12264,
+    "TX1242_D5": 12059,
+    "TX1242_D8": 11958
+  },
+  "purpose": "Establish the matched longitudinal two-donor design used for subsequent quantitative reproducibility tests.",
+  "important_interpretation": "Stream curvature and vertical position are graphical only. They do not represent expression magnitude or pseudotime.",
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "dedicated_donor_label_margin": true,
+    "increased_cell_count_label_offset": true,
+    "increased_day_header_spacing": true,
+    "lowered_temporal_arrow": true
+  }
+}

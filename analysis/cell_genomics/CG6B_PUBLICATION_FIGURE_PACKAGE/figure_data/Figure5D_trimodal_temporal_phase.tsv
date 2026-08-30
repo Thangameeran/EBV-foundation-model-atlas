@@ -1,0 +1,7 @@
+temporal_phase	DA_direction	trimodal_rows	unique_candidate_TFs	states	phase_short
+EARLY_TO_INTERMEDIATE_day5_vs_day2	DOWN	7	4	4	Day5 vs Day2
+EARLY_TO_INTERMEDIATE_day5_vs_day2	UP	22	11	6	Day5 vs Day2
+EARLY_TO_LATE_day8_vs_day2	DOWN	20	11	7	Day8 vs Day2
+EARLY_TO_LATE_day8_vs_day2	UP	129	23	9	Day8 vs Day2
+INTERMEDIATE_TO_LATE_day8_vs_day5	DOWN	3	3	3	Day8 vs Day5
+INTERMEDIATE_TO_LATE_day8_vs_day5	UP	23	8	5	Day8 vs Day5

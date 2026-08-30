@@ -1,0 +1,8 @@
+graph_index	node_id	dataset	sample_unit	day	genotype	infection_state	primary_role
+8	EXT__D0__UNINFECTED	GSE282400	GSE282400__GSM8642542	0	UNINFECTED	uninfected	shared_uninfected_baseline
+9	EXT__D2__WT	GSE282400	GSE282400__GSM8642544	2	WT	infected	WT_external_trajectory
+10	EXT__D5__WT	GSE282400	GSE282400__GSM8642546	5	WT	infected	WT_external_trajectory
+11	EXT__D8__WT	GSE282400	GSE282400__GSM8642548	8	WT	infected	WT_external_trajectory
+12	EXT__D2__LPKO	GSE282400	GSE282400__GSM8642543	2	LPKO	infected	LPKO_external_perturbation
+13	EXT__D5__LPKO	GSE282400	GSE282400__GSM8642545	5	LPKO	infected	LPKO_external_perturbation
+14	EXT__D8__LPKO	GSE282400	GSE282400__GSM8642547	8	LPKO	infected	LPKO_external_perturbation

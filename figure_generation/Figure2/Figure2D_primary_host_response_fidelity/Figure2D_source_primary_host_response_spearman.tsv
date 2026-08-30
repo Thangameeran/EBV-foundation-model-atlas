@@ -1,0 +1,4 @@
+model	spearman_rho
+scGPT	0.929825
+PCA	0.839009
+Geneformer	0.768834

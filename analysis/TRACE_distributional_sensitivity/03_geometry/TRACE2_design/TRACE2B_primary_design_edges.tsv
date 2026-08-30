@@ -1,0 +1,20 @@
+edge_id	source_node	target_node	source_index	target_index	edge_type	channel	directed	delta_day	biological_role
+E01	SRC__TX1241__D0	SRC__TX1241__D2	0	1	longitudinal_progression	source_trajectory	True	2	same-donor temporal progression
+E02	SRC__TX1241__D2	SRC__TX1241__D5	1	2	longitudinal_progression	source_trajectory	True	3	same-donor temporal progression
+E03	SRC__TX1241__D5	SRC__TX1241__D8	2	3	longitudinal_progression	source_trajectory	True	3	same-donor temporal progression
+E04	SRC__TX1242__D0	SRC__TX1242__D2	4	5	longitudinal_progression	source_trajectory	True	2	same-donor temporal progression
+E05	SRC__TX1242__D2	SRC__TX1242__D5	5	6	longitudinal_progression	source_trajectory	True	3	same-donor temporal progression
+E06	SRC__TX1242__D5	SRC__TX1242__D8	6	7	longitudinal_progression	source_trajectory	True	3	same-donor temporal progression
+E07	SRC__TX1241__D0	SRC__TX1242__D0	0	4	replicate_anchor	source_replicate	False	0	matched-day independent donor anchor
+E08	SRC__TX1241__D2	SRC__TX1242__D2	1	5	replicate_anchor	source_replicate	False	0	matched-day independent donor anchor
+E09	SRC__TX1241__D5	SRC__TX1242__D5	2	6	replicate_anchor	source_replicate	False	0	matched-day independent donor anchor
+E10	SRC__TX1241__D8	SRC__TX1242__D8	3	7	replicate_anchor	source_replicate	False	0	matched-day independent donor anchor
+E11	EXT__D0__UNINFECTED	EXT__D2__WT	8	9	longitudinal_progression	external_WT_trajectory	True	2	shared baseline to WT infection trajectory
+E12	EXT__D2__WT	EXT__D5__WT	9	10	longitudinal_progression	external_WT_trajectory	True	3	WT temporal progression
+E13	EXT__D5__WT	EXT__D8__WT	10	11	longitudinal_progression	external_WT_trajectory	True	3	WT temporal progression
+E14	EXT__D0__UNINFECTED	EXT__D2__LPKO	8	12	longitudinal_progression	external_LPKO_trajectory	True	2	shared baseline to LPKO trajectory
+E15	EXT__D2__LPKO	EXT__D5__LPKO	12	13	longitudinal_progression	external_LPKO_trajectory	True	3	LPKO temporal progression
+E16	EXT__D5__LPKO	EXT__D8__LPKO	13	14	longitudinal_progression	external_LPKO_trajectory	True	3	LPKO temporal progression
+E17	EXT__D2__WT	EXT__D2__LPKO	9	12	perturbation_contrast	external_WT_vs_LPKO	False	0	matched-day EBNA-LP perturbation contrast
+E18	EXT__D5__WT	EXT__D5__LPKO	10	13	perturbation_contrast	external_WT_vs_LPKO	False	0	matched-day EBNA-LP perturbation contrast
+E19	EXT__D8__WT	EXT__D8__LPKO	11	14	perturbation_contrast	external_WT_vs_LPKO	False	0	matched-day EBNA-LP perturbation contrast

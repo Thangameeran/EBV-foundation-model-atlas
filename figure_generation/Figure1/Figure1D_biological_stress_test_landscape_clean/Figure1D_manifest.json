@@ -1,0 +1,29 @@
+{
+  "panel": "Figure 1D",
+  "panel_type": "radial biological stress-test landscape",
+  "representations": [
+    "scGPT",
+    "Geneformer",
+    "PCA"
+  ],
+  "stress_tests": [
+    "Cross-donor temporal reproducibility",
+    "Cross-context/system transfer",
+    "Independent GSE282400 WT trajectory",
+    "EBNA-LP knockout",
+    "RNA\u2013ATAC concordance",
+    "Independent EBNA2 program"
+  ],
+  "contains_quantitative_performance": false,
+  "design_logic": {
+    "outer_layer": "6 biological stress tests",
+    "middle_layer": "3 representations",
+    "center": "Biological fidelity",
+    "model_to_hub_arrows_removed": true,
+    "number_badges_removed": true,
+    "external_label_boxes_removed": true,
+    "spokes_total": 6
+  },
+  "purpose": "Conceptual overview showing that the same three representations are jointly subjected to six biological stress tests.",
+  "interpretation": "This panel is conceptual and does not encode quantitative model performance by sector size or color."
+}

@@ -1,0 +1,27 @@
+{
+  "panel": "Figure 3B",
+  "panel_type": "directional perturbation-vector compass",
+  "dataset": "GSE282400",
+  "perturbation": "EBNA-LP knockout",
+  "contrast": "LPKO minus WT",
+  "timepoint": "Day 8",
+  "metric": "fraction of LPKO-WT displacement projected onto the source WT infection axis",
+  "values": {
+    "scGPT": -0.433972,
+    "Geneformer": -0.686717,
+    "PCA": -0.172173
+  },
+  "metric_direction": "negative values indicate displacement away from/opposite to the source WT infection trajectory",
+  "higher_is_better": false,
+  "statistical_inference": false,
+  "biological_replication": "GSE282400 contains one biological sample per genotype/day; individual cells are not treated as biological replicates.",
+  "interpretation": "EBNA-LP knockout produces a late-state departure from the WT/source infection trajectory in all three representations, with representation-dependent projected magnitude.",
+  "layout_refinement": {
+    "duplicate_model_labels_removed": true,
+    "model_tags_left_only": true,
+    "value_capsules_centered_on_endpoints": true,
+    "value_capsules_boundary_clamp_removed": true,
+    "wider_negative_axis_margin": true,
+    "vector_length_encodes_projection": true
+  }
+}

@@ -1,0 +1,13 @@
+panel_section	text
+left_claim	Cross-representation geometry can look strongly concordant.
+left_claim	Centroid and distributional organization may agree across models.
+left_claim	High representation agreement does not by itself prove biological faithfulness.
+right_claim	Biological fidelity must be challenged by independent evidence.
+right_claim	Transfer, perturbation, chromatin, and EBNA2 tests probe different biology.
+right_claim	Performance is benchmark-specific rather than universally ordered.
+stress_test	Cross-donor reproducibility
+stress_test	Cross-context transfer
+stress_test	Independent WT trajectory
+stress_test	EBNA-LP perturbation
+stress_test	RNA–ATAC concordance
+stress_test	Published EBNA2 program

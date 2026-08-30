@@ -1,0 +1,23 @@
+{
+  "stage": "TRACE-3C",
+  "status": "PASS",
+  "checkpoint": "TRACE-3 baseline geometry",
+  "CKA": {
+    "type": "linear CKA",
+    "unit": "biological-node centroids",
+    "node_correspondence": "fixed"
+  },
+  "ordinary_GW": {
+    "loss": "square loss",
+    "marginals": "uniform over biological nodes",
+    "distance_scaling": "each matrix divided by median positive pairwise distance",
+    "optimization": "deterministic multi-start Frank-Wolfe with linear assignment",
+    "starts": 26,
+    "biological_anchors": "none",
+    "design_constraints": "none",
+    "interpretation": "unconstrained structural alignment baseline for later anchored TRACE-GW"
+  },
+  "identity_preserving_comparator": "upper-triangle RMSE",
+  "inference": "descriptive; formal donor/design-aware null inference deferred to TRACE-7",
+  "next_checkpoint": "TRACE-4 distributional OT / Sinkhorn geometry"
+}

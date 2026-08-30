@@ -1,0 +1,3 @@
+method	design_delta_vs_centroid	positive_mean_gain_tests	total_tests
+Sliced-Wasserstein	-0.016636	2	6
+Sinkhorn	-0.024838	0	6

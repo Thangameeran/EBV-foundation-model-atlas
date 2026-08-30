@@ -1,0 +1,57 @@
+{
+  "panel": "Figure 4A",
+  "panel_type": "paired RNA-ATAC concordance mirror",
+  "dataset": "GSE189141",
+  "biological_design": {
+    "donors": [
+      "TX1241",
+      "TX1242"
+    ],
+    "days": [
+      0,
+      2,
+      5,
+      8
+    ],
+    "modalities": [
+      "RNA",
+      "ATAC"
+    ]
+  },
+  "metric": "cross-donor matched-day concordance",
+  "RNA_values": {
+    "scGPT": 0.985,
+    "Geneformer": 0.97,
+    "PCA": 0.95
+  },
+  "ATAC_values": {
+    "scGPT": 0.822,
+    "Geneformer": 0.777,
+    "PCA": 0.721
+  },
+  "RNA_minus_ATAC": {
+    "scGPT": 0.163,
+    "Geneformer": 0.193,
+    "PCA": 0.229
+  },
+  "statistical_inference": false,
+  "biological_replicates": 2,
+  "cells_as_biological_replicates": false,
+  "visual_encoding": {
+    "line_length": "cross-donor matched-day concordance",
+    "endpoint_position": "cross-donor matched-day concordance",
+    "printed_value": "exact concordance summary",
+    "model_box_color": "representation identity",
+    "left_side": "RNA",
+    "right_side": "ATAC"
+  },
+  "interpretation": "Substantial donor-consistent EBV infection structure is present in both transcriptional and chromatin-accessibility representations, providing orthogonal molecular validation.",
+  "important_caution": "The RNA and ATAC values summarize matched-day donor concordance. They are not independent replicate-level inferential statistics.",
+  "layout_refinement": {
+    "bulky_central_axis_box_removed": true,
+    "duplicate_bottom_modality_labels_removed": true,
+    "arrowheads_removed": true,
+    "mirrored_lollipop_encoding": true,
+    "exact_values_retained": true
+  }
+}

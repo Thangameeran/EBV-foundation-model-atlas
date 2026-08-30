@@ -1,0 +1,2 @@
+split	sample_unit	y_true	y_pred
+test	GSE272763__GSM8410356_P3_MeOH_24h	-0.07463569939136505	-0.1386865459166046

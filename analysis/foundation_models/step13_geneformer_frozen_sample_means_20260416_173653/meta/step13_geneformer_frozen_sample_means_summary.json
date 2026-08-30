@@ -1,0 +1,31 @@
+{
+  "dataset_path": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step13_geneformer_frozen_sample_means_20260416_173653/refs/ebv_locked_v2.dataset",
+  "model_directory": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step13_geneformer_frozen_sample_means_20260416_173653/refs/Geneformer_repo",
+  "n_samples_attempted": 20,
+  "n_samples_succeeded": 20,
+  "n_samples_failed": 0,
+  "succeeded_sample_units": [
+    "GSE158275__GSM4796271",
+    "GSE189141__TX1241_0",
+    "GSE272763__GSM8410359_Akata_Ig_24h",
+    "GSE158275__GSM4796272",
+    "GSE189141__TX1241_2",
+    "GSE189141__TX1241_5",
+    "GSE189141__TX1241_8",
+    "GSE189141__TX1242_2",
+    "GSE189141__TX1242_5",
+    "GSE189141__TX1242_8",
+    "GSE272763__GSM8410352_P3_UT",
+    "GSE272763__GSM8410353_P3_HT_24h",
+    "GSE272763__GSM8410354_P3_HT_48h",
+    "GSE272763__GSM8410355_P3_HT_72h",
+    "GSE272763__GSM8410356_P3_MeOH_24h",
+    "GSE272763__GSM8410357_P3_HT_24h_rep2",
+    "GSE272763__GSM8410360_B958_UT",
+    "GSE272763__GSM8410361_B958_HT_24h",
+    "GSE189141__TX1242_0",
+    "GSE272763__GSM8410358_Akata_UT"
+  ],
+  "failed_sample_units": [],
+  "combined_output": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step13_geneformer_frozen_sample_means_20260416_173653/embeddings/geneformer_frozen_sample_mean_embeddings.tsv.gz"
+}

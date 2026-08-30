@@ -1,0 +1,7 @@
+figure	panel_group	source_ids	analysis_status	message
+Figure 1	A-D	MANUAL_SCHEMATIC	NO_NEW_ANALYSIS	Study design, cohort/sample units, representations, external validation and multimodal validation.
+Figure 2	A-D	F2_LOSO;F2_geometry;F2_cross_context;F2_P3_only	LOCKED_STAGE1	PCA is a strong conventional comparator; representation performance is endpoint dependent.
+Figure 3	A-D	F3_transfer_summary;F3_transfer_by_day;F3_stepwise;F3_robustness_snapshot;F3_equal_cell	LOCKED_STAGE2	PCA transfers the broad WT trajectory most strongly; frozen foundation models show larger late LPKO departure.
+Figure 4	A-D	F4_cross_donor;F4_stepwise;F4_RSA;F4_robustness;F4_snapshot	LOCKED_STAGE3	Independent ATAC geometry validates reproducible cross-donor temporal remodeling.
+Figure 5	A-E	F5_global_concordance;F5_recurrent_TFs;F5_temporal;F5_intersection;F5_top_genes;F5_snapshot	LOCKED_STAGE4	Multiomic regulatory integration identifies a recurrent AP-1-centered program plus state-selective regulators.
+Figure 6	A-D	F6_geometry;F6_mixed_context;F6_P3_only;F6_robustness;F6_conclusion_matrix	LOCKED_STAGE1_AND_STAGE5	Cross-context transfer remains constrained despite robust within-system biology.

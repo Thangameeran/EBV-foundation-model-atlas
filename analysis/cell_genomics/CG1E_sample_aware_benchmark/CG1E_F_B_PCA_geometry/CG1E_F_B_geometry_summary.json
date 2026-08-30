@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "primary_gene_universe": 21490,
+  "descriptive_geometry_representation": "Locked CG1D-F global 19-PC pseudobulk PCA; used only for non-held-out geometry analyses (Step3, Step14, Step17).",
+  "heldout_geometry_representation": "PCA refit inside each training fold only; zero-variance genes removed using training data only; all non-redundant training PCs retained; no post-PCA score scaling.",
+  "step7": "PCA trained on the four samples of the training donor only.",
+  "step15": "PCA trained on the other 9 samples separately for every held-out sample.",
+  "step16": "PCA trained on the other 5 P3 samples separately for every held-out sample.",
+  "distance_metrics": [
+    "Euclidean",
+    "cosine"
+  ],
+  "input_sha256": {
+    "pseudobulk": "2b9e16f44ac169099011ee20f6e2ed0f85d2f5029c3bf4d40c1728904bcf5daf",
+    "gene_universe": "361b4f4cc206938b8d391e206929522779b34aa3517f7d09221da9ca16bde19b",
+    "global_PCA_scores": "cfe3d5b2ac77aaadcb1d5cb81f5064795d1b99df399753a6813e563a0b3cf7b5"
+  }
+}

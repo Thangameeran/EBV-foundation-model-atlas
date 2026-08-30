@@ -1,0 +1,17 @@
+{
+  "stage": "CG8D",
+  "status": "PASS",
+  "primary_metric": "Cross-donor D0-to-D8 representation-axis transfer correlated with external EBNA2 biological score",
+  "secondary_metrics": [
+    "within-donor-centered linear CKA",
+    "Euclidean distance RSA"
+  ],
+  "biological_unit": "sample",
+  "cells_as_biological_replicates": false,
+  "EBNA2_signature": "356 exact-symbol genes from authoritative 421-gene signature",
+  "scGPT_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/foundation_model_v2/step4_scgpt_frozen_embeddings_20260416_150841/embeddings/atlas_scgpt_frozen_embeddings.npy",
+  "Geneformer_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/foundation_model_v2/step14_geneformer_sample_benchmark_prep_20260417_095849/tables/geneformer_locked_embeddings_only.tsv.gz",
+  "Geneformer_dimensions": 1152,
+  "PCA_definition": "20-sample log1p CPM pseudobulk PCA; unsupervised gene filtering; 10 PCs maximum; EBNA2 scores not used during PCA fitting.",
+  "primary_manuscript_PCA_overwritten": false
+}

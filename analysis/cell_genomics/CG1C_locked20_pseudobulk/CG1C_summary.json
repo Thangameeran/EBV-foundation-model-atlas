@@ -1,0 +1,14 @@
+{
+  "full_atlas_cells": 198273,
+  "full_atlas_genes": 22258,
+  "full_atlas_sample_units": 21,
+  "locked_sample_units": 20,
+  "locked_cells": 194153,
+  "excluded_cells": 4120,
+  "pseudobulk_shape_genes_by_samples": [
+    22258,
+    20
+  ],
+  "normalization": "log1p(count / sample_library_size * 1e6)",
+  "inputs_modified": false
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "CG8B3",
+  "status": "PASS",
+  "source": "Hong et al. Supplemental Table S1",
+  "source_sheet": "EBNA2 DEGs",
+  "source_sha256": "763e8845505544af12fff6a36e48f141c6e0af2c0a4bc327f2d2641e35cb3dc5",
+  "signature_definition": "Author-designated EBNA2 differentially expressed genes from the 'This study' column; no threshold reconstruction used.",
+  "total": 421,
+  "up": 243,
+  "down": 178,
+  "authoritative_count_match": true,
+  "GEO_953_gene_reconstruction": "rejected and not used"
+}

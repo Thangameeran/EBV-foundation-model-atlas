@@ -1,0 +1,2 @@
+gene	chrom	gene_start_0based	gene_end_0based	strand	TSS_0based	window_start	window_end
+RFX5	1	151340639	151347326	-	151347326	151247326	151447326

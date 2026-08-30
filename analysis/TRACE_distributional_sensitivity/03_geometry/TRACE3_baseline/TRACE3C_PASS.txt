@@ -1,0 +1,4 @@
+TRACE-3C PASS
+Linear CKA calculated.
+Ordinary unconstrained GW calculated.
+Baseline geometry checkpoint complete.

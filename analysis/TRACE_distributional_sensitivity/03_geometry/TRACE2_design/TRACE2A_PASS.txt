@@ -1,0 +1,4 @@
+TRACE-2A PASS
+15 canonical biological nodes constructed.
+8 GSE189141 source nodes.
+7 GSE282400 external nodes.

@@ -1,0 +1,60 @@
+{
+  "figure": "Supplementary Figure S4",
+  "title": "Detailed RNA\u2013ATAC and recurrent regulatory support",
+  "panels": {
+    "S4A": "Global and promoter-linked RNA\u2013ATAC directional concordance",
+    "S4B": "Number of tri-modal direction-concordant relationships assigned to each recurrent TF",
+    "S4C": "State, contrast and temporal-phase support across the 11 recurrent TFs",
+    "S4D": "Quantitative RNA, chromVAR and motif-evidence profile across recurrent TFs"
+  },
+  "locked_sources": {
+    "S4A": "locked manuscript RNA-ATAC concordance counts",
+    "S4B_S4C_S4D": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG4B_GSE189141_regulatory_program_prioritization_STAGE4_FINAL_LOCK/tables/CG4B_recurrent_multistate_trimodal_TFs.tsv"
+  },
+  "directional_concordance": {
+    "global": {
+      "concordant": 11322,
+      "total": 15422,
+      "fraction": 0.734146025158864
+    },
+    "promoter_linked": {
+      "concordant": 2138,
+      "total": 2794,
+      "fraction": 0.7652111667859699
+    }
+  },
+  "recurrent_TFs": [
+    "EGR1",
+    "ERF",
+    "FOS",
+    "FOSB",
+    "JDP2",
+    "JUN",
+    "JUNB",
+    "NR4A1",
+    "PATZ1",
+    "RFX5",
+    "SRF"
+  ],
+  "recurrent_TF_count": 11,
+  "AP1_core": [
+    "JUN",
+    "JUNB",
+    "FOS",
+    "FOSB"
+  ],
+  "heatmap_note": "Heatmap color is independently min-max normalized within each metric. Raw quantitative values are printed inside every heatmap cell.",
+  "heatmap_text_rendering": "Cell-label font color is selected from the actual perceptual luminance of each viridis cell. A subtle opposite-color text stroke is added to preserve legibility across all backgrounds.",
+  "interpretation": "RNA and chromatin accessibility show broad directional agreement, while recurrent TFs are supported across multiple states, contrasts, temporal phases and independent regulatory evidence layers.",
+  "causal_TF_target_claim": false,
+  "AP1_claim": "recovery of established biology, not novel AP-1 discovery",
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "panel_A_legend_removed_from_data": true,
+    "panel_A_reserved_legend_space": true,
+    "panel_D_per_cell_luminance_text": true,
+    "panel_D_contrast_text_stroke": true,
+    "panel_D_cell_boundaries": true,
+    "panel_D_all_raw_values_visible": true
+  }
+}

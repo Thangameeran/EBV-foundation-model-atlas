@@ -1,0 +1,12 @@
+{
+  "new_model_fitting": false,
+  "new_biological_analysis": false,
+  "source_values_manually_retyped": false,
+  "plots_must_derive_from_locked_tables": true,
+  "PCA_hidden_when_stronger": false,
+  "downsampling_quantiles_called_confidence_intervals": false,
+  "cells_treated_as_biological_replicates": false,
+  "motif_called_direct_binding": false,
+  "nearest_gene_called_causal_target": false,
+  "cross_modal_absolute_distance_compared": false
+}

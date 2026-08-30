@@ -1,0 +1,4 @@
+TRACE-1C PASS
+Existing Geneformer V2 CLS cell embeddings consolidated.
+SOURCE: 194153 cells x 1152 dimensions
+GSE282400: 40097 cells x 1152 dimensions

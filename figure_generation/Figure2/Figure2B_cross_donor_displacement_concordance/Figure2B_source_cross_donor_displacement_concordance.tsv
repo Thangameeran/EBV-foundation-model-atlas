@@ -1,0 +1,10 @@
+day	model	cross_donor_cosine
+2	scGPT	0.985
+2	Geneformer	0.97
+2	PCA	0.95
+5	scGPT	0.952
+5	Geneformer	0.876
+5	PCA	0.931
+8	scGPT	0.916
+8	Geneformer	0.905
+8	PCA	0.934

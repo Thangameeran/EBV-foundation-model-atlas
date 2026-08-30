@@ -1,0 +1,31 @@
+{
+  "panel": "Figure 4C",
+  "panel_type": "dual directional-concordance rings",
+  "analysis_level": "gene/regulatory biology",
+  "contains_model_comparison": false,
+  "modality_pair": "RNA-ATAC",
+  "genome_wide": {
+    "total": 15422,
+    "concordant": 11322,
+    "discordant": 4100,
+    "fraction": 0.734146025158864
+  },
+  "promoter_linked": {
+    "total": 2794,
+    "concordant": 2138,
+    "discordant": 656,
+    "fraction": 0.7652111667859699
+  },
+  "promoter_minus_global_percentage_points": 3.106514162710594,
+  "interpretation": "A majority of evaluated RNA-ATAC relationships show directionally concordant molecular change during EBV infection, with slightly greater concordance among promoter-linked relationships.",
+  "important_caution": "The panel reports directional concordance counts and fractions only; it does not establish causal regulation.",
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "genome_wide_accent": "#385F7A",
+    "RNA_accent": "#496A9C",
+    "ATAC_accent": "#8C6BAE",
+    "promoter_accent": "#7B5E91",
+    "ring_title_offset": 0.13,
+    "both_ring_title_boxes_lowered_equally": true
+  }
+}

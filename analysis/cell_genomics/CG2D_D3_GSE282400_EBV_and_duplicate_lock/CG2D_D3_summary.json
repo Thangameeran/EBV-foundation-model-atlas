@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "total_features": 33637,
+  "human_ENSG_features": 33538,
+  "corrected_EBV_reference_features": 99,
+  "previous_regex_EBV_features": 56,
+  "EBV_features_rescued_by_reference_ID": 43,
+  "old_regex_EBV_false_positives": 0,
+  "unclassified_features_after_human_EBV_partition": 0,
+  "EBNA1BP2": "human host; not EBV",
+  "stage1_locked_symbols": 21490,
+  "unique_one_feature_locked_symbols": 21479,
+  "multi_feature_locked_symbols": 11,
+  "absent_locked_symbols": 0,
+  "effective_locked_symbol_coverage": 1.0,
+  "duplicate_handling_policy": "For each of the 11 locked Stage-1 gene symbols represented by multiple GSE282400 human Ensembl feature rows, sum the raw integer counts across all corresponding rows to produce exactly one symbol-level coordinate. Unique mappings are copied unchanged. No feature is selected based on expression magnitude or outcome.",
+  "expression_transformation_applied": false,
+  "normalization_applied": false,
+  "model_inference_applied": false,
+  "supersession_note": "CG2D-D3 supersedes the EBV feature classification reported in CG2D-D2. The CG2D-D2 host-gene mapping results remain valid."
+}

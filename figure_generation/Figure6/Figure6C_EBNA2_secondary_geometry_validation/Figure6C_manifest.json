@@ -1,0 +1,58 @@
+{
+  "panel": "Figure 6C",
+  "panel_type": "four-metric EBNA2 fidelity fingerprints",
+  "locked_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/03_representation_fidelity/CG8D_EBNA2_representation_fidelity_summary.tsv",
+  "metrics": [
+    "mean_cross_donor_axis_rho",
+    "within_donor_linear_CKA",
+    "euclidean_RSA_all8",
+    "euclidean_RSA_within_donor"
+  ],
+  "values": {
+    "PCA": {
+      "axis_fidelity": 1.0,
+      "axis_exact_p": 0.0034662045060658,
+      "linear_CKA": 0.8324666091369453,
+      "CKA_exact_p": 0.0034662045060658,
+      "RSA_all8": 0.8921729611384784,
+      "RSA_within_donor": 0.8531468531468532
+    },
+    "Geneformer": {
+      "axis_fidelity": 0.7,
+      "axis_exact_p": 0.0571923743500866,
+      "linear_CKA": 0.7509631663381015,
+      "CKA_exact_p": 0.0346620450606585,
+      "RSA_all8": 0.8412698412698413,
+      "RSA_within_donor": 0.7832167832167832
+    },
+    "scGPT": {
+      "axis_fidelity": 0.3999999999999999,
+      "axis_exact_p": 0.2114384748700173,
+      "linear_CKA": 0.598408242150462,
+      "CKA_exact_p": 0.0658578856152513,
+      "RSA_all8": 0.7772304324028462,
+      "RSA_within_donor": 0.6573426573426573
+    }
+  },
+  "descriptive_ordering": [
+    "PCA",
+    "Geneformer",
+    "scGPT"
+  ],
+  "pairwise_model_significance_claim": false,
+  "interpretation": "The descriptive EBNA2 fidelity ordering is recovered across target-axis, CKA and RSA-based geometric tests, supporting the robustness of this context-specific result.",
+  "main_figure_status": "Suitable for Figure 6C, but also a strong Extended Data candidate if the final main figure becomes too dense.",
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "repeated_metric_labels_removed": true,
+    "common_metric_legend_only": true,
+    "metric_petals_fixed_compass_positions": true,
+    "petal_distance_no_longer_encodes_score": true,
+    "petal_radius_has_narrow_score_encoding": true,
+    "top_axis_header_collision_removed": true,
+    "cross_card_metric_label_collisions_removed": true,
+    "bottom_RSA_label_pbox_collision_removed": true,
+    "pvalue_footer_split_into_two_columns": true,
+    "rank_text_high_zorder": true
+  }
+}

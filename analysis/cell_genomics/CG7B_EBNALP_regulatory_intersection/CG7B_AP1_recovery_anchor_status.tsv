@@ -1,0 +1,5 @@
+gene	present_external_promoter_overlap	external_all3	strict_4L	high_confidence_TF	strict_5L_TF
+JUN	False	False	False	True	False
+JUNB	False	False	False	True	False
+FOS	False	False	False	True	False
+FOSB	False	False	False	True	False

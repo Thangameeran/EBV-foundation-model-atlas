@@ -1,0 +1,11 @@
+{
+  "total_expression_genes": 22258,
+  "scgpt_vocab_genes": 21490,
+  "scgpt_missing_genes": 768,
+  "true_EBV_features": 71,
+  "host_all_sensitivity_genes": 22187,
+  "primary_scgpt_matched_host_genes": 21490,
+  "true_EBV_genes_in_scgpt_vocab": 0,
+  "corrected_false_positive": "EBNA1BP2",
+  "primary_PCA_gene_universe": "21490 scGPT-vocabulary-matched host genes"
+}

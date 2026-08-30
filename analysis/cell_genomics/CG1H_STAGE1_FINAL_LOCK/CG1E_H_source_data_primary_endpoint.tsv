@@ -1,0 +1,6 @@
+representation	gene_universe	feature_selection	spearman	pearson	rmse	mae
+Pseudobulk PCA — 21,490 matched genes	21,490 scGPT-vocabulary-matched human genes	none	0.8390092879256965	0.6554787485608183	0.1555928152916228	0.0979868149670581
+Frozen scGPT	foundation-model representation	not applicable	0.9298245614035088	0.796873200518124	0.1243588769447973	0.0654840890923905
+Frozen Geneformer	foundation-model representation	not applicable	0.7688338493292053	0.8016245946257127	0.1209866990742898	0.0832920185555605
+Pseudobulk PCA — 22,187 host genes	all 22,187 human genes; EBV features excluded	none	0.8410732714138286	0.6575661567104828	0.1610059961006631	0.1008899944934407
+Pseudobulk PCA — 5,000 HVGs	21,490 scGPT-vocabulary-matched human genes	top 5,000 training-fold HVGs	0.7358101135190918	0.4679448951874654	0.1913943839386626	0.1198167652562481

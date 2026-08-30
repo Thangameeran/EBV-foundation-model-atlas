@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "sample_units": 7,
+  "pca": {
+    "basis": "Stage-1 source-defined PCA",
+    "dimensions": 19,
+    "external_refit": false,
+    "sha256": "efa1fb66d7055978f14715390f4bc0e506487609e58ee4044fa5cdfb587f68b7"
+  },
+  "geneformer": {
+    "model": "Geneformer V2 frozen",
+    "embedding_mode": "cls",
+    "embedding_layer": -1,
+    "forward_batch_size": 8,
+    "dimensions": 1152,
+    "training": false,
+    "fine_tuning": false,
+    "sample_mean_sha256": "9fa67d17ff9d8fae1f5f7085a809186077d42367f284e48498fa59ce10bd03bc"
+  },
+  "external_parameter_tuning": false
+}

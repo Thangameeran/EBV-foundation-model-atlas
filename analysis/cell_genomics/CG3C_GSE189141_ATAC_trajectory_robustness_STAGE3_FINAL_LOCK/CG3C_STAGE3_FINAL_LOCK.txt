@@ -1,0 +1,6 @@
+CG3C_STAGE3_GSE189141_PAIRED_scATAC_FINAL_LOCK_PASS
+Stage 3 paired scATAC validation complete.
+Primary ATAC representation: LSI2-LSI50.
+Predefined sensitivity: LSI2-LSI30.
+Equal-cell sensitivity: 100 iterations, n=8941 per library.
+No biological-replicate inference from cell resampling.

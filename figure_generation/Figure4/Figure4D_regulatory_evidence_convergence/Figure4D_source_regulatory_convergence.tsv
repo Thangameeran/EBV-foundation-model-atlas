@@ -1,0 +1,5 @@
+stage	count	description
+Tri-modal relationships	204	direction-concordant regulatory relationships
+Candidate TFs	41	TFs supported by the regulatory analysis
+Intersecting TFs	25	TFs retained across intersecting evidence
+Recurrent TFs	11	TFs recurrent across the retained program

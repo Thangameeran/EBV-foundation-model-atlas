@@ -1,0 +1,16 @@
+{
+  "tokenized_dataset_path": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_C_GSE282400_Geneformer_PCA/geneformer/tokenized/ebv_locked_v2.dataset",
+  "n_rows_tokenized": 40097,
+  "column_names": [
+    "input_ids",
+    "sample_unit",
+    "split",
+    "dataset_std",
+    "sample_std",
+    "donor_std",
+    "time_std",
+    "condition_std",
+    "batch_std",
+    "length"
+  ]
+}

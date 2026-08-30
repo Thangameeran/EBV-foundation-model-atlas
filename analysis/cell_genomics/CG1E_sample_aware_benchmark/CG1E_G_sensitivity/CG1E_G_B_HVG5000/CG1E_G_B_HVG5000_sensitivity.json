@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "starting_gene_universe": 21490,
+  "HVG_count": 5000,
+  "HVG_selection": "Top 5000 genes by sample variance in OUTER TRAINING fold only; deterministic gene-symbol tie break.",
+  "pre_PCA_gene_scaling": false,
+  "PCA_fit": "outer training fold only",
+  "post_PCA_score_scaling": "StandardScaler fit outer-training scores only",
+  "RidgeCV_alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "actual_PCA_fits": 30,
+  "PCA_cache_hits": 66,
+  "input_sha256": {
+    "pseudobulk": "2b9e16f44ac169099011ee20f6e2ed0f85d2f5029c3bf4d40c1728904bcf5daf",
+    "gene_universe": "361b4f4cc206938b8d391e206929522779b34aa3517f7d09221da9ca16bde19b",
+    "targets": "75a96285ee85ef2e1c11f791aa1a033ee1bc799c6398d5481900b4c40100a8eb",
+    "primary_summary": "a1782856d4fb256f5fc6852f769b3a3fb047d122a69623ee2d72591812ddc3c0"
+  }
+}

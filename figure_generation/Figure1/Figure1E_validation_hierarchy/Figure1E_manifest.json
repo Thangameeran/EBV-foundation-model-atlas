@@ -1,0 +1,40 @@
+{
+  "panel": "Figure 1E",
+  "panel_type": "progressive evidence runway",
+  "contains_quantitative_results": false,
+  "stages": [
+    {
+      "tier": "SOURCE",
+      "title": "Locked EBV atlas",
+      "subtitle": "194,153 cells 20 sample units"
+    },
+    {
+      "tier": "INTERNAL",
+      "title": "Reproducibility",
+      "subtitle": "Temporal structure Cross-donor agreement"
+    },
+    {
+      "tier": "TRANSFER",
+      "title": "Generalization",
+      "subtitle": "Cross-context transfer GSE282400 WT trajectory"
+    },
+    {
+      "tier": "PERTURBATION",
+      "title": "Viral perturbation",
+      "subtitle": "EBNA-LP knockout Late-trajectory disruption"
+    },
+    {
+      "tier": "ORTHOGONAL",
+      "title": "Chromatin validation",
+      "subtitle": "Paired RNA\u2013ATAC Regulatory geometry"
+    },
+    {
+      "tier": "EXTERNAL",
+      "title": "Biological ruler",
+      "subtitle": "Independent published EBNA2 program"
+    }
+  ],
+  "central_message": "Representation fidelity was progressively tested against evidence increasingly independent of the source transcriptomic atlas.",
+  "biological_unit": "sample-level evidence where applicable",
+  "cells_as_biological_replicates": false
+}

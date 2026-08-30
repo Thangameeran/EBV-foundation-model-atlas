@@ -1,0 +1,4 @@
+RNA_representation	pairwise_response_relationships	ATAC_RNA_response_geometry_Spearman	P_value_used_for_inference	interpretation
+scGPT	15	0.7357142857142855	NO	Descriptive representation-similarity analysis; 15 pairwise entries are not independent biological replicates.
+Geneformer	15	0.6321428571428571	NO	Descriptive representation-similarity analysis; 15 pairwise entries are not independent biological replicates.
+PCA	15	0.8142857142857142	NO	Descriptive representation-similarity analysis; 15 pairwise entries are not independent biological replicates.

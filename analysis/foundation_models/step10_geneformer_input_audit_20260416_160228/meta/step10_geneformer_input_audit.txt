@@ -1,0 +1,18 @@
+h5ad	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step10_geneformer_input_audit_20260416_160228/refs/atlas_scgpt_input.h5ad
+n_cells	198273
+n_genes	22258
+nnz	526555040
+obs_has_n_counts	False
+obs_has_filter_pass	False
+obs_has_sample_unit	True
+obs_has_split	True
+var_has_ensembl_id	False
+n_valid_ensembl_id_rows	0
+n_varnames_that_look_like_ensembl	0
+n_cells_with_zero_total_counts	4120
+n_locked_samples_from_step6	20
+locked_split_counts_from_step6	{'test': 3, 'train': 15, 'val': 2}
+prepared_added_n_counts	True
+prepared_added_filter_pass	True
+prepared_added_ensembl_id_from_var_names	False
+geneformer_tokenizer_readiness	OK_n_counts,OK_filter_pass,MISSING_ensembl_id

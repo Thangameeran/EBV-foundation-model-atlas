@@ -1,0 +1,1 @@
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/02_atlas_projection/CG8C3_GSE189141_EBNA2_trajectory.tsv

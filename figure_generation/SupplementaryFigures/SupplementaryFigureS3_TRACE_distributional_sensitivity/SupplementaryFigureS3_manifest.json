@@ -1,0 +1,37 @@
+{
+  "figure": "Supplementary Figure S3",
+  "title": "TRACE distributional sensitivity analysis",
+  "TRACE_workspace": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813",
+  "panels": {
+    "S3A": "RNA representational similarity between distribution-aware and centroid geometries",
+    "S3B": "RNA design delta relative to centroid and number of tests showing positive mean gain",
+    "S3C": "ATAC geometry RSA using centroid, Sliced-Wasserstein and Sinkhorn representations"
+  },
+  "locked_results": {
+    "RNA_SW_vs_centroid_RSA": 0.985465,
+    "RNA_Sinkhorn_vs_centroid_RSA": 0.980209,
+    "RNA_SW_design_delta": -0.016636,
+    "RNA_Sinkhorn_design_delta": -0.024838,
+    "RNA_SW_positive_mean_gain_tests": "2/6",
+    "RNA_Sinkhorn_positive_mean_gain_tests": "0/6",
+    "ATAC_centroid_RSA": 0.832042,
+    "ATAC_SW_RSA": 0.634706,
+    "ATAC_Sinkhorn_RSA": 0.255036
+  },
+  "conclusion": "Distribution-aware optimal-transport metrics did not consistently improve biological geometry over the centroid representation and were therefore retained as supplementary sensitivity analyses rather than primary metrics.",
+  "changes_primary_analysis": false,
+  "cells_as_biological_replicates": false,
+  "new_inferential_test": false,
+  "layout_refinement": {
+    "figure_height_increased": true,
+    "note_row_height_increased": true,
+    "plot_note_hspace": 0.34,
+    "x_tick_padding_increased": true,
+    "panel_note_cards_lowered": true,
+    "panel_note_cards_no_longer_overlap_xticklabels": true,
+    "global_footnote_separated": true,
+    "panel_A_zoomed_axis_explicit": true,
+    "panel_B_positive_gain_capsules": true,
+    "panel_C_ranking_in_footer": true
+  }
+}

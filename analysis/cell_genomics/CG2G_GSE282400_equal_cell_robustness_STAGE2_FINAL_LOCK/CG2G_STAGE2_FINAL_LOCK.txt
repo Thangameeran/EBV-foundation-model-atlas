@@ -1,0 +1,11 @@
+CG2G_STAGE2_FINAL_LOCK_PASS
+Stage 2: GSE282400 independent external validation
+External cells: 40097
+External samples: 7
+Representations: scGPT=512, Geneformer=1152, PCA=19
+Equal-cell iterations: 100
+Day2 matched n: 4186
+Day5 matched n: 5287
+Day8 matched n: 1763
+No target fitting or tuning.
+No biological-replicate significance inference.

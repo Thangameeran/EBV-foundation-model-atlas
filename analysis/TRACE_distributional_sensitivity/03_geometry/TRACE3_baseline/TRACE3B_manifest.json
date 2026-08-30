@@ -1,0 +1,32 @@
+{
+  "stage": "TRACE-3B",
+  "status": "PASS",
+  "purpose": "Quantify cross-context transfer and EBNA-LP perturbation using simple centroid response vectors before OT/GW.",
+  "source": "GSE189141",
+  "external": "GSE282400",
+  "source_replicates": [
+    "TX1241",
+    "TX1242"
+  ],
+  "external_reference": "shared uninfected Day0",
+  "external_WT_days": [
+    2,
+    5,
+    8
+  ],
+  "external_LPKO_days": [
+    2,
+    5,
+    8
+  ],
+  "matched_day_metric": "cosine of baseline-corrected response vectors",
+  "source_consensus": "equal-weight mean of the two donor centroids at each day",
+  "perturbation": "LPKO centroid minus WT centroid at matched day",
+  "signed_source_axis_fraction": "dot(LPKO-WT, source_response_axis) / ||source_response_axis||^2",
+  "interpretation_of_fraction": {
+    "negative": "LPKO perturbation moves opposite the source infection-response axis",
+    "positive": "LPKO perturbation extends along the source infection-response axis"
+  },
+  "inference": "descriptive baseline only; donor-aware null inference deferred to TRACE-7",
+  "next_step": "TRACE-3C CKA and ordinary-GW baseline; complete Checkpoint 4/8"
+}

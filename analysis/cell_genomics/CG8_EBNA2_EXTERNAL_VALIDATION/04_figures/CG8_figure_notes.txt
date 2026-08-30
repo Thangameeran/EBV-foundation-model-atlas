@@ -1,0 +1,69 @@
+CG8 EBNA2 FIGURE PACKAGE
+
+MAIN PANEL B
+------------
+Independent external EBNA2 transcriptional program across GSE189141.
+Authoritative Hong et al. signature:
+421 genes total.
+356 exact atlas gene-symbol matches used:
+209 EBNA2-UP + 147 EBNA2-DOWN.
+
+EBNA2 directional score =
+mean log1p(CPM) of EBNA2-UP genes
+minus
+mean log1p(CPM) of EBNA2-DOWN genes.
+
+Biological unit = donor-time sample.
+Individual cells were NOT treated as biological replicates.
+
+Temporal Spearman:
+TX1241 = 1.000
+TX1242 = 1.000
+
+
+MAIN PANEL C
+------------
+Primary representation-fidelity metric:
+D0-to-D8 representation axis built from one donor,
+then transferred to the other donor.
+
+Displayed bars:
+mean held-out-donor Spearman rho.
+
+Displayed points:
+the two directional donor-transfer tests.
+
+Exact P values:
+within-donor permutation of the external EBNA2 score.
+
+
+FINAL PRIMARY RESULTS
+---------------------
+PCA:
+mean cross-donor axis rho = 1.000
+exact P = 0.00347
+
+Geneformer:
+mean cross-donor axis rho = 0.700
+exact P = 0.05719
+
+scGPT:
+mean cross-donor axis rho = 0.400
+exact P = 0.21144
+
+
+IMPORTANT INTERPRETATION
+------------------------
+Do NOT claim PCA is universally superior.
+Do NOT describe this as predictive performance.
+
+The correct interpretation is:
+representation fidelity to an independently defined biological program
+is context-dependent and is not determined by model complexity.
+
+
+SUPPLEMENTARY PANEL
+-------------------
+Secondary comparison:
+within-donor-centered linear CKA
+and within-donor Euclidean distance RSA.

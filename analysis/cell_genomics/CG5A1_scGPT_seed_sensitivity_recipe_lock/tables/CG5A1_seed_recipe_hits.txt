@@ -1,0 +1,27 @@
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_PASS.txt:1:CG2E_B_PRIMARY_FROZEN_SCGPT_SEED1701_PASS
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:59:RUNOUT = OUT / "primary_seed1701"
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:61:SEED = 1701
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:74:print("PRIMARY SEED: 1701", flush=True)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:177:# 2. Lock token-sampling RNG before invoking historical script.
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:180:print("\n[2/4] Locking random seed...", flush=True)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:182:random.seed(SEED)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:183:np.random.seed(SEED)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:184:torch.manual_seed(SEED)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:187:    torch.cuda.manual_seed(SEED)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:188:    torch.cuda.manual_seed_all(SEED)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:193:print("SCGPT_LOCKED_RANDOM_SEED=1701", flush=True)
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:224:    "1200",
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:337:    "primary_seed": 1701,
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:343:    "max_length": 1200,
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py:363:    "CG2E_B_PRIMARY_FROZEN_SCGPT_SEED1701_PASS",
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_run.log:3:PRIMARY SEED: 1701
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_run.log:14:[2/4] Locking random seed...
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_run.log:15:SCGPT_LOCKED_RANDOM_SEED=1701
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/meta/CG2E_B_postinference_repair_report.txt:4:primary_seed	1701
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/meta/CG2E_B_postinference_repair_report.txt:11:pre_repair_file	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.PRE_REPAIR_40097rows.tsv.gz
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/meta/CG2E_B_postinference_repair_report.txt:12:corrected_file	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.tsv.gz
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/meta/CG2E_B_primary_summary.json:5:  "primary_seed": 1701,
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/step4_scgpt_frozen_summary.txt:5:max_length	1200
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/step4_scgpt_frozen_summary.txt:15:embeddings_h5ad	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/atlas_scgpt_frozen_embeddings_only.h5ad
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/step4_scgpt_frozen_summary.txt:16:embeddings_npy	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/atlas_scgpt_frozen_embeddings.npy
+/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/meta/step4_scgpt_frozen_summary.txt:17:sample_mean_tsv	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/primary_seed1701/embeddings/sample_mean_scgpt_frozen_embeddings.tsv.gz

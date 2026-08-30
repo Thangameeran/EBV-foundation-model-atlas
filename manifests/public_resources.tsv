@@ -1,0 +1,11 @@
+resource_type	accession_or_identifier	role
+GEO	GSE158275	EBV-transformed lymphoblastoid-cell single-cell transcriptomes
+GEO	GSE189141	Longitudinal EBV infection RNA and paired scATAC analysis
+GEO	GSE272763	EBV lytic-reactivation and treatment-response contexts
+GEO	GSE282400	Independent EBV infection and EBNA-LP perturbation validation
+ENCODE	ENCSR000AKC	GM12878 H3K27ac regulatory context for JUN locus
+ENCODE	ENCSR874AFU	GM12878 IKZF1 regulatory context for JUN locus
+ENCODE	ENCSR000BGT	GM12878 BATF regulatory context for JUN locus
+ENCODE	ENCSR000BQK	GM12878 ATF2 regulatory context for JUN locus
+ENCODE	ENCSR000AKB	GM12878 CTCF regulatory context for JUN locus
+GENCODE	GRCh38 release 41	Human gene annotation used for locus and promoter definitions

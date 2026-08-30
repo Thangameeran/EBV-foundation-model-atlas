@@ -1,0 +1,10 @@
+{
+  "all_five_seeds_keep_PCA_stronger_for_broad_WT_transfer": true,
+  "all_five_seeds_keep_day8_LPKO_minus_WT_delta_negative": true,
+  "all_five_seeds_keep_scGPT_day8_LPKO_departure_more_negative_than_PCA": true,
+  "seed_ranges_are_confidence_intervals": false,
+  "biological_replicate_inference": false,
+  "training": false,
+  "fine_tuning": false,
+  "target_tuning": false
+}

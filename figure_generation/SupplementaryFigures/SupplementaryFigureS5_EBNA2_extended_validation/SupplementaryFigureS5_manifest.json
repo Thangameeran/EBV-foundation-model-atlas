@@ -1,0 +1,89 @@
+{
+  "figure": "Supplementary Figure S5",
+  "title": "Extended validation using an independent EBNA2 transcriptional program",
+  "panels": {
+    "S5A": "Composition and exact atlas coverage of the 421-gene external EBNA2-responsive signature",
+    "S5B": "Trajectory of the external EBNA2 program across D0, D2, D5 and D8 in two biological donors",
+    "S5C": "Cross-donor EBNA2 target-axis fidelity for PCA, Geneformer and scGPT",
+    "S5D": "Secondary EBNA2 geometric validation using linear CKA and Euclidean RSA"
+  },
+  "sources": {
+    "authoritative_signature": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/01_signature/authoritative_SuppTableS1/Hong2021_Supplemental_Table_S1.xlsx",
+    "trajectory": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/02_atlas_projection/CG8C3_GSE189141_EBNA2_trajectory.tsv",
+    "representation_fidelity": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/03_representation_fidelity/CG8D_EBNA2_representation_fidelity_summary.tsv"
+  },
+  "signature": {
+    "total_DEGs": 421,
+    "UP": 243,
+    "DOWN": 178,
+    "exact_atlas_matches": 356,
+    "matched_UP": 209,
+    "matched_DOWN": 147,
+    "exact_coverage_fraction": 0.8456057007125891
+  },
+  "trajectory": {
+    "TX1241": {
+      "D0": 0.2072,
+      "D2": 0.4282,
+      "D5": 0.5737,
+      "D8": 0.6507,
+      "temporal_spearman": 1.0,
+      "D8_minus_D0": 0.4434
+    },
+    "TX1242": {
+      "D0": 0.1561,
+      "D2": 0.3916,
+      "D5": 0.5356,
+      "D8": 0.6368,
+      "temporal_spearman": 1.0,
+      "D8_minus_D0": 0.4807
+    },
+    "cross_donor_356_gene_D8_D0_effect_spearman": 0.9429
+  },
+  "representation_fidelity": {
+    "PCA": {
+      "axis_mean": 1.0,
+      "axis_exact_p": 0.00347,
+      "CKA": 0.83247,
+      "CKA_exact_p": 0.00347,
+      "RSA_all8": 0.89217,
+      "RSA_within_donor": 0.85315
+    },
+    "Geneformer": {
+      "axis_mean": 0.7,
+      "axis_exact_p": 0.05719,
+      "CKA": 0.75096,
+      "CKA_exact_p": 0.03466,
+      "RSA_all8": 0.84127,
+      "RSA_within_donor": 0.78322
+    },
+    "scGPT": {
+      "axis_mean": 0.4,
+      "axis_exact_p": 0.21144,
+      "CKA": 0.59841,
+      "CKA_exact_p": 0.06586,
+      "RSA_all8": 0.77723,
+      "RSA_within_donor": 0.65734
+    }
+  },
+  "descriptive_EBNA2_order": [
+    "PCA",
+    "Geneformer",
+    "scGPT"
+  ],
+  "pairwise_model_significance_claim": false,
+  "EBNA2_mechanism_discovery_claim": false,
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "panel_A_overall_coverage_reserved_space": true,
+    "panel_B_summary_strip": true,
+    "panel_B_direct_donor_labels": true,
+    "panel_C_pvalue_top_band": true,
+    "panel_C_legend_outside_axes": true,
+    "panel_D_pvalue_top_band": true,
+    "panel_D_legend_outside_axes": true,
+    "bottom_margin_for_legends": 0.17,
+    "vertical_panel_spacing": 0.55,
+    "legend_bar_overlap": false
+  }
+}

@@ -1,0 +1,16 @@
+stage	filter_or_level	n	TF	recurrent_relationships	main_figure	supplementary_figure
+1	Direction-concordant tri-modal regulatory relationships	204.0			Figure 4D	Figure S4D
+2	Candidate transcription factors	41.0			Figure 4D	Figure S4D
+3	Cross-layer TF intersection	25.0			Figure 4D	Figure S4D
+4	Recurrent transcription-factor program	11.0			Figure 4D–E	Figure S4D
+5	Recurrent TF rank 1		JUN	44.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 2		JUNB	42.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 3		FOS	28.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 4		FOSB	8.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 5		RFX5	7.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 6		EGR1	5.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 7		JDP2	5.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 8		SRF	4.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 9		PATZ1	3.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 10		ERF	3.0	Figure 4E	Figure S4D
+5	Recurrent TF rank 11		NR4A1	3.0	Figure 4E	Figure S4D

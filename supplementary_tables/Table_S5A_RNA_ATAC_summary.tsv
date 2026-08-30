@@ -1,0 +1,13 @@
+analysis_section	modality	representation_or_scope	metric	value	numerator	denominator	percent	main_figure	supplementary_figure	interpretation
+Cross-donor matched-day structure	RNA	scGPT	Cross-donor matched-day concordance	0.985				Figure 4A	Figure S4A	RNA infection-state structure reproduced across TX1241 and TX1242.
+Cross-donor matched-day structure	RNA	Geneformer	Cross-donor matched-day concordance	0.97				Figure 4A	Figure S4A	RNA infection-state structure reproduced across TX1241 and TX1242.
+Cross-donor matched-day structure	RNA	PCA	Cross-donor matched-day concordance	0.95				Figure 4A	Figure S4A	RNA infection-state structure reproduced across TX1241 and TX1242.
+Cross-donor matched-day structure	ATAC	scGPT	Cross-donor matched-day concordance	0.822				Figure 4A	Figure S4B	ATAC reproduced infection-state structure across donors, with lower concordance than RNA.
+Cross-donor matched-day structure	ATAC	Geneformer	Cross-donor matched-day concordance	0.777				Figure 4A	Figure S4B	ATAC reproduced infection-state structure across donors, with lower concordance than RNA.
+Cross-donor matched-day structure	ATAC	PCA	Cross-donor matched-day concordance	0.721				Figure 4A	Figure S4B	ATAC reproduced infection-state structure across donors, with lower concordance than RNA.
+Cross-modal geometry	RNA–ATAC	PCA	Representational similarity analysis (Spearman rho)	0.814286				Figure 4B	Figure S4B	Correspondence between RNA-derived and ATAC-derived infection-state geometry.
+Cross-modal geometry	RNA–ATAC	scGPT	Representational similarity analysis (Spearman rho)	0.735714				Figure 4B	Figure S4B	Correspondence between RNA-derived and ATAC-derived infection-state geometry.
+Cross-modal geometry	RNA–ATAC	Geneformer	Representational similarity analysis (Spearman rho)	0.632143				Figure 4B	Figure S4B	Correspondence between RNA-derived and ATAC-derived infection-state geometry.
+Directional molecular concordance	RNA–ATAC	Genome-wide	Direction concordance	0.734146025158864	11322.0	15422.0	73.4146025158864	Figure 4C	Figure S4C	Fraction of evaluable RNA–ATAC relationships with concordant directionality.
+Directional molecular concordance	RNA–ATAC	Promoter-associated	Direction concordance	0.7652111667859699	2138.0	2794.0	76.521116678597	Figure 4C	Figure S4C	Fraction of evaluable RNA–ATAC relationships with concordant directionality.
+Directional molecular concordance	RNA–ATAC	Promoter enrichment	Promoter minus genome-wide concordance	0.03106514162710594			3.106514162710594	Figure 4C	Figure S4C	Increase in direction concordance after restricting to promoter-associated relationships.

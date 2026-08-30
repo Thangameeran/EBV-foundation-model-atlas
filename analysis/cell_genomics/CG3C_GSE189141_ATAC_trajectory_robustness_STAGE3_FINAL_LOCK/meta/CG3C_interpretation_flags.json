@@ -1,0 +1,10 @@
+{
+  "primary_full_nearest_time_accuracy": 1.0,
+  "sensitivity_full_nearest_time_accuracy": 1.0,
+  "primary_fraction_equal_cell_nearest_accuracy_1": 1.0,
+  "sensitivity_fraction_equal_cell_nearest_accuracy_1": 1.0,
+  "PCA_has_highest_full_RSA_primary": true,
+  "PCA_has_highest_equal_cell_median_RSA_primary": true,
+  "PCA_has_highest_full_RSA_sensitivity": true,
+  "PCA_has_highest_equal_cell_median_RSA_sensitivity": true
+}

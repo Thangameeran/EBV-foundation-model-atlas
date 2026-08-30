@@ -1,0 +1,13 @@
+content	placement
+Primary LOSO comparison	MAIN_FIGURE_2
+PCA host-all/HVG sensitivity	SUPPLEMENT
+GSE282400 WT transfer	MAIN_FIGURE_3
+GSE282400 equal-cell resampling distributions	MAIN_FIGURE_3_OR_SUPPLEMENT_DETAIL
+ATAC cross-donor trajectory	MAIN_FIGURE_4
+ATAC LSI2-30 sensitivity	SUPPLEMENT_WITH_MAIN_SUMMARY
+Global RNA-ATAC concordance	MAIN_FIGURE_5
+Recurrent tri-modal TF program	MAIN_FIGURE_5
+Top 100 concordant genes	SUPPLEMENT_WITH_SELECTED_MAIN_GENES
+Five-seed scGPT sensitivity	SUPPLEMENT_WITH_MAIN_ROBUSTNESS_SUMMARY
+Full Stage-5 robustness table	SUPPLEMENT
+Cross-context geometry	MAIN_FIGURE_6

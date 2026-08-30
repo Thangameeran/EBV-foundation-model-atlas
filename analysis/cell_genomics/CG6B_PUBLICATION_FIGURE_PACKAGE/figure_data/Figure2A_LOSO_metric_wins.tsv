@@ -1,0 +1,4 @@
+representation	spearman_wins	pearson_wins	rmse_wins	mae_wins
+Frozen_scGPT	2	1	1	2
+Pseudobulk_PCA	3	3	3	3
+Frozen_Geneformer	1	2	2	1

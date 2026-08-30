@@ -1,0 +1,4 @@
+representation	RNA_cross_donor_matched_day	ATAC_cross_donor_matched_day	RNA_minus_ATAC
+scGPT	0.985	0.822	0.16300000000000003
+Geneformer	0.97	0.777	0.19299999999999995
+PCA	0.95	0.721	0.22899999999999998

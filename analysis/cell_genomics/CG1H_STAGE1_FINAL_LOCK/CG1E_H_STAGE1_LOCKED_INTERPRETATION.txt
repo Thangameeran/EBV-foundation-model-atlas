@@ -1,0 +1,49 @@
+CELL GENOMICS ENHANCEMENT — STAGE 1 LOCKED INTERPRETATION
+
+1. Conventional pseudobulk expression PCA is a strong baseline and must not
+   be described as biologically uninformative.
+
+2. Frozen scGPT provides the strongest rank-preserving performance on the
+   primary signed host-response endpoint:
+       frozen scGPT Spearman ≈ 0.930
+       primary matched-gene PCA ≈ 0.839
+       host-all PCA ≈ 0.841
+       5,000-HVG PCA ≈ 0.736
+
+3. The primary scGPT-versus-PCA result is robust to the conventional PCA gene
+   universe. Expanding from 21,490 matched human genes to all 22,187 human
+   genes produces essentially no change in the primary endpoint. Restricting
+   PCA to 5,000 training-fold HVGs weakens the primary result.
+
+4. Conventional PCA can equal or outperform frozen scGPT on other endpoints.
+   Therefore the manuscript must not claim universal foundation-model
+   superiority.
+
+5. GSE189141 cross-donor timepoint recognition is stronger for the
+   leakage-safe PCA baseline (0.875) than frozen scGPT (0.750).
+
+6. Both representations preserve strong within-context GSE189141 response
+   directions and strong P3 late-response coherence.
+
+7. Mixed-context held-out response-state classification is higher for frozen
+   scGPT (0.400) than PCA (0.200), whereas P3-only held-out classification is
+   identical (0.667 versus 0.667).
+
+8. Cross-context response-vector cosine values are representation-dependent.
+   They should not be presented as winner/loser comparisons because there is
+   no ground-truth cosine target for those contrasts.
+
+9. Absolute orthogonal distances in scGPT and PCA spaces must not be compared
+   because their coordinate scales differ. Normalized response-axis scores
+   are the appropriate cross-representation comparison.
+
+10. The Stage-1 manuscript conclusion is:
+    Conventional expression PCA captures substantial sample composition and
+    biologically meaningful EBV-response structure, whereas frozen
+    foundation-model representations preferentially preserve specific
+    biologically defined response features. Performance is endpoint- and
+    context-dependent, and cross-system transfer remains limited.
+
+11. No claim of statistically significant representation superiority is made
+    at this stage. Bootstrap confidence intervals, permutation analyses, and
+    broader robustness tests belong to the later robustness stage.

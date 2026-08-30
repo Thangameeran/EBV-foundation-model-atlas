@@ -1,0 +1,244 @@
+gene	gene_key	EBNA2_direction	Wang_et_al_direction	Wang_direction_comparable	Wang_direction_agrees
+ADGRL1	ADGRL1	UP	not differential	False	False
+ADPRH	ADPRH	UP	up	True	True
+AFF1-AS1	AFF1-AS1	UP	not differential	False	False
+AGMAT	AGMAT	UP	not differential	False	False
+AIM2	AIM2	UP	not differential	False	False
+AK4	AK4	UP	up	True	True
+ANK2	ANK2	UP	not differential	False	False
+ANXA2	ANXA2	UP	up	True	True
+ANXA2R	ANXA2R	UP	not differential	False	False
+ANXA6	ANXA6	UP	up	True	True
+APBB3	APBB3	UP	down	True	False
+APOBEC3D	APOBEC3D	UP	not differential	False	False
+APOBEC3F	APOBEC3F	UP	not differential	False	False
+APOBEC3G	APOBEC3G	UP	up	True	True
+ATP2B4	ATP2B4	UP	not differential	False	False
+ATP6V0A1	ATP6V0A1	UP	not differential	False	False
+ATP6V1B1-AS1	ATP6V1B1-AS1	UP	not differential	False	False
+B3GNT7	B3GNT7	UP	not differential	False	False
+B4GALNT1	B4GALNT1	UP	not differential	False	False
+BATF	BATF	UP	up	True	True
+BATF3	BATF3	UP	up	True	True
+BCL2A1	BCL2A1	UP	not differential	False	False
+BCL3	BCL3	UP	down	True	False
+BMPR2	BMPR2	UP	up	True	True
+BSPRY	BSPRY	UP	up	True	True
+BST1	BST1	UP	not differential	False	False
+C15ORF65	C15ORF65	UP	not differential	False	False
+C16ORF54	C16ORF54	UP	not differential	False	False
+C18ORF61	C18ORF61	UP	not differential	False	False
+C1ORF54	C1ORF54	UP	not differential	False	False
+C2ORF27A	C2ORF27A	UP	not differential	False	False
+C7orf72	C7ORF72	UP	not differential	False	False
+C8G	C8G	UP	not differential	False	False
+C8ORF88	C8ORF88	UP	not differential	False	False
+CAND1.11	CAND1.11	UP	not differential	False	False
+CARD16	CARD16	UP	not differential	False	False
+CARD6	CARD6	UP	not differential	False	False
+CBLN3	CBLN3	UP	not differential	False	False
+CCDC144A	CCDC144A	UP	not differential	False	False
+CCR10	CCR10	UP	up	True	True
+CD58	CD58	UP	up	True	True
+CD80	CD80	UP	not differential	False	False
+CD82	CD82	UP	up	True	True
+CD84	CD84	UP	not differential	False	False
+CDKN1B	CDKN1B	UP	down	True	False
+CENPV	CENPV	UP	not differential	False	False
+CEP19	CEP19	UP	up	True	True
+CES3	CES3	UP	not differential	False	False
+CHI3L2	CHI3L2	UP	up	True	True
+CHST12	CHST12	UP	up	True	True
+CLEC2B	CLEC2B	UP	down	True	False
+COL5A1	COL5A1	UP	not differential	False	False
+COL9A2	COL9A2	UP	up	True	True
+COPZ2	COPZ2	UP	not differential	False	False
+CPEB4	CPEB4	UP	not differential	False	False
+CREBL2	CREBL2	UP	up	True	True
+CTH	CTH	UP	up	True	True
+CTSD	CTSD	UP	not differential	False	False
+CYSTM1	CYSTM1	UP	up	True	True
+DAB2IP	DAB2IP	UP	not differential	False	False
+DDX58	DDX58	UP	up	True	True
+DECR2	DECR2	UP	not differential	False	False
+DGAT2	DGAT2	UP	not differential	False	False
+DLGAP4-AS1	DLGAP4-AS1	UP	not differential	False	False
+DMXL2	DMXL2	UP	not differential	False	False
+DNAJC15	DNAJC15	UP	not differential	False	False
+DTX4	DTX4	UP	not differential	False	False
+DUSP10	DUSP10	UP	not differential	False	False
+DUSP16	DUSP16	UP	not differential	False	False
+DYRK3	DYRK3	UP	not differential	False	False
+EGLN3	EGLN3	UP	not differential	False	False
+EIF2AK2	EIF2AK2	UP	up	True	True
+ELL2	ELL2	UP	not differential	False	False
+ENO2	ENO2	UP	not differential	False	False
+ERN1	ERN1	UP	not differential	False	False
+EVC2	EVC2	UP	not differential	False	False
+F12	F12	UP	not differential	False	False
+FAM167A-AS1	FAM167A-AS1	UP	not differential	False	False
+FAM198B	FAM198B	UP	not differential	False	False
+FAM27C	FAM27C	UP	not differential	False	False
+FBXO4	FBXO4	UP	not differential	False	False
+FGR	FGR	UP	not differential	False	False
+FIRRE	FIRRE	UP	not differential	False	False
+FLJ32255	FLJ32255	UP	not differential	False	False
+FNDC10	FNDC10	UP	not differential	False	False
+FOCAD	FOCAD	UP	not differential	False	False
+FOXO3	FOXO3	UP	down	True	False
+FRY	FRY	UP	not differential	False	False
+FUT8	FUT8	UP	up	True	True
+FUT8-AS1	FUT8-AS1	UP	not differential	False	False
+GABRR2	GABRR2	UP	up	True	True
+GFI1	GFI1	UP	up	True	True
+GGACT	GGACT	UP	not differential	False	False
+GIMAP2	GIMAP2	UP	not differential	False	False
+GIMAP6	GIMAP6	UP	up	True	True
+GNB4	GNB4	UP	not differential	False	False
+GPD2	GPD2	UP	not differential	False	False
+GRK5	GRK5	UP	down	True	False
+GSTO2	GSTO2	UP	not differential	False	False
+GUCY1B3	GUCY1B3	UP	up	True	True
+GYPC	GYPC	UP	not differential	False	False
+HBEGF	HBEGF	UP	up	True	True
+HCST	HCST	UP	up	True	True
+HEATR6	HEATR6	UP	not differential	False	False
+HIST1H1D	HIST1H1D	UP	not differential	False	False
+HLA-DQA1	HLA-DQA1	UP	not differential	False	False
+HVCN1	HVCN1	UP	not differential	False	False
+IFI27L2	IFI27L2	UP	up	True	True
+IFITM1	IFITM1	UP	up	True	True
+IFITM2	IFITM2	UP	up	True	True
+IL1B	IL1B	UP	not differential	False	False
+IL2RG	IL2RG	UP	not differential	False	False
+IQGAP2	IQGAP2	UP	not differential	False	False
+ITGA3	ITGA3	UP	not differential	False	False
+JAG2	JAG2	UP	not differential	False	False
+KHK	KHK	UP	not differential	False	False
+KREMEN2	KREMEN2	UP	not differential	False	False
+LBH	LBH	UP	not differential	False	False
+LDLRAD4	LDLRAD4	UP	not differential	False	False
+LGALS3BP	LGALS3BP	UP	up	True	True
+LILRB1	LILRB1	UP	not differential	False	False
+LIMD1	LIMD1	UP	up	True	True
+LINC00239	LINC00239	UP	not differential	False	False
+LINC00324	LINC00324	UP	not differential	False	False
+LINC00337	LINC00337	UP	not differential	False	False
+LINC00884	LINC00884	UP	not differential	False	False
+LINC00926	LINC00926	UP	not differential	False	False
+LINC00959	LINC00959	UP	not differential	False	False
+LINC01644	LINC01644	UP	not differential	False	False
+LINC01887	LINC01887	UP	not differential	False	False
+LINC02363	LINC02363	UP	not differential	False	False
+LINC02446	LINC02446	UP	not differential	False	False
+LMCD1	LMCD1	UP	not differential	False	False
+LMO2	LMO2	UP	up	True	True
+LNP1	LNP1	UP	up	True	True
+LOC100129034	LOC100129034	UP	not differential	False	False
+LOC100130476	LOC100130476	UP	not differential	False	False
+LOC100506098	LOC100506098	UP	not differential	False	False
+LOC105377372	LOC105377372	UP	not differential	False	False
+LOC155060	LOC155060	UP	not differential	False	False
+LOC728739	LOC728739	UP	not differential	False	False
+LRP11	LRP11	UP	not differential	False	False
+LTB	LTB	UP	down	True	False
+LY9	LY9	UP	down	True	False
+LYSMD2	LYSMD2	UP	up	True	True
+LZTS1-AS1	LZTS1-AS1	UP	not differential	False	False
+MAG	MAG	UP	not differential	False	False
+MAP1A	MAP1A	UP	not differential	False	False
+MAP1B	MAP1B	UP	not differential	False	False
+MAP3K8	MAP3K8	UP	down	True	False
+MAPK11	MAPK11	UP	not differential	False	False
+MCTP1	MCTP1	UP	not differential	False	False
+MEGF11	MEGF11	UP	not differential	False	False
+MEI1	MEI1	UP	up	True	True
+MELTF	MELTF	UP	up	True	True
+MIR1324	MIR1324	UP	not differential	False	False
+MIR215	MIR215	UP	not differential	False	False
+MIR3142HG	MIR3142HG	UP	up	True	True
+MIR4496	MIR4496	UP	not differential	False	False
+MIR5087	MIR5087	UP	not differential	False	False
+MLLT11	MLLT11	UP	down	True	False
+MREG	MREG	UP	up	True	True
+MSR1	MSR1	UP	not differential	False	False
+MT1X	MT1X	UP	up	True	True
+MX2	MX2	UP	up	True	True
+MXI1	MXI1	UP	down	True	False
+NAALADL2-AS2	NAALADL2-AS2	UP	not differential	False	False
+NAPSA	NAPSA	UP	not differential	False	False
+NECAB1	NECAB1	UP	not differential	False	False
+NECTIN1	NECTIN1	UP	not differential	False	False
+NEK6	NEK6	UP	up	True	True
+NETO2	NETO2	UP	up	True	True
+NEUROG2	NEUROG2	UP	not differential	False	False
+NKAPP1	NKAPP1	UP	not differential	False	False
+NRN1	NRN1	UP	not differential	False	False
+NUCB2	NUCB2	UP	up	True	True
+OPTN	OPTN	UP	not differential	False	False
+OTUD1	OTUD1	UP	down	True	False
+P2RX5	P2RX5	UP	down	True	False
+P2RY10	P2RY10	UP	down	True	False
+PARP14	PARP14	UP	not differential	False	False
+PARP3	PARP3	UP	not differential	False	False
+PARVG	PARVG	UP	down	True	False
+PCED1B	PCED1B	UP	not differential	False	False
+PCED1B-AS1	PCED1B-AS1	UP	not differential	False	False
+PELI2	PELI2	UP	not differential	False	False
+PEPD	PEPD	UP	up	True	True
+PIEZO2	PIEZO2	UP	not differential	False	False
+PLCB1	PLCB1	UP	not differential	False	False
+PLEK	PLEK	UP	not differential	False	False
+PLEKHG4	PLEKHG4	UP	not differential	False	False
+PLGRKT	PLGRKT	UP	up	True	True
+POF1B	POF1B	UP	not differential	False	False
+PPM1J	PPM1J	UP	not differential	False	False
+PRAMENP	PRAMENP	UP	not differential	False	False
+PROCR	PROCR	UP	not differential	False	False
+RARRES3	RARRES3	UP	not differential	False	False
+RASGRP1	RASGRP1	UP	not differential	False	False
+RELB	RELB	UP	down	True	False
+RGS10	RGS10	UP	up	True	True
+RHPN1	RHPN1	UP	not differential	False	False
+RNU4ATAC	RNU4ATAC	UP	not differential	False	False
+S100A13	S100A13	UP	not differential	False	False
+S100A4	S100A4	UP	up	True	True
+S100A6	S100A6	UP	down	True	False
+SARDH	SARDH	UP	not differential	False	False
+SCMH1	SCMH1	UP	not differential	False	False
+SELL	SELL	UP	not differential	False	False
+SH3PXD2A	SH3PXD2A	UP	up	True	True
+SLA2	SLA2	UP	up	True	True
+SLAMF1	SLAMF1	UP	up	True	True
+SLC27A5	SLC27A5	UP	not differential	False	False
+SLC2A3	SLC2A3	UP	not differential	False	False
+SLC35A4	SLC35A4	UP	up	True	True
+SLC9A9	SLC9A9	UP	not differential	False	False
+SMARCD3	SMARCD3	UP	not differential	False	False
+SNORD116-20	SNORD116-20	UP	not differential	False	False
+SOGA1	SOGA1	UP	not differential	False	False
+SPNS3	SPNS3	UP	not differential	False	False
+SRD5A3	SRD5A3	UP	not differential	False	False
+STX11	STX11	UP	not differential	False	False
+SYNE3	SYNE3	UP	down	True	False
+TBC1D27	TBC1D27	UP	not differential	False	False
+TCTN1	TCTN1	UP	not differential	False	False
+TIMD4	TIMD4	UP	not differential	False	False
+TLR3	TLR3	UP	not differential	False	False
+TMEM191B	TMEM191B	UP	not differential	False	False
+TNFAIP3	TNFAIP3	UP	not differential	False	False
+TNFRSF13B	TNFRSF13B	UP	up	True	True
+TNFSF9	TNFSF9	UP	not differential	False	False
+TNNT3	TNNT3	UP	not differential	False	False
+TOX	TOX	UP	up	True	True
+TPST1	TPST1	UP	not differential	False	False
+TRIM42	TRIM42	UP	not differential	False	False
+TUBB2A	TUBB2A	UP	not differential	False	False
+UBE2Q2P1	UBE2Q2P1	UP	not differential	False	False
+UNC119	UNC119	UP	not differential	False	False
+VPS37B	VPS37B	UP	not differential	False	False
+WDR63	WDR63	UP	not differential	False	False
+WNT10A	WNT10A	UP	up	True	True
+ZNF680	ZNF680	UP	not differential	False	False
+ZNF826P	ZNF826P	UP	not differential	False	False
+ZNRF1	ZNRF1	UP	up	True	True

@@ -1,0 +1,35 @@
+n_samples_expected_prelock	21
+n_samples_locked	20
+n_samples_missing	1
+missing_sample_units	GSE158275__GSM4796273
+n_embedding_dims	512
+n_ai18_columns	14
+
+[EXPECTED SPLIT COUNTS]
+test	3
+train	15
+val	3
+
+[LOCKED SPLIT COUNTS]
+train	15
+val	2
+test	3
+
+[MISSING SPLIT COUNTS]
+val	1
+
+[AI18 NONMISSING COUNTS]
+AI18_n_cells	18
+AI18_spearman_signed_vs_log1p_lytic	18
+AI18_pearson_signed_vs_log1p_lytic	18
+AI18_auc_signed_mixed_vs_low	12
+AI18_median_signed_low	18
+AI18_median_signed_mixed	12
+AI18_join_matched	20
+AI18_n_cells_scgpt	18
+AI18_spearman_signed_vs_log1p_lytic_scgpt	18
+AI18_pearson_signed_vs_log1p_lytic_scgpt	18
+AI18_auc_signed_mixed_vs_low_scgpt	12
+AI18_median_signed_low_scgpt	18
+AI18_median_signed_mixed_scgpt	12
+AI18_join_matched_scgpt	20

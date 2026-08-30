@@ -1,0 +1,19 @@
+{
+  "figure": "Supplementary Figure S1",
+  "title": "Atlas composition and sample-level QC",
+  "source": "/mnt/EBV_Data_2TB/EBV_virtualcell/foundation_model_v2/step4_scgpt_frozen_embeddings_20260416_150841/embeddings/atlas_scgpt_frozen_embeddings_only.h5ad",
+  "sample_column": "sample_std",
+  "dataset_column": "dataset_std",
+  "atlas_cells": 194153,
+  "biological_sample_units": 20,
+  "datasets": 3,
+  "panels": {
+    "S1A": "Cells per biological sample unit",
+    "S1B": "Number of biological sample units per dataset",
+    "S1C": "Total cells contributed by each dataset",
+    "S1D": "Cumulative cell contribution across sample units"
+  },
+  "inferential_statistics": false,
+  "cells_used_as_biological_replicates": false,
+  "purpose": "Descriptive atlas composition and sample-level quality-control summary supporting the main manuscript."
+}

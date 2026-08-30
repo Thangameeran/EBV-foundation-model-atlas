@@ -1,0 +1,18 @@
+n_samples_expected	20
+n_samples_with_geneformer_embeddings	20
+n_samples_missing_geneformer_embeddings	0
+n_geneformer_embedding_dims	1152
+n_canonical_ai18_targets	7
+missing_sample_units	
+
+[EXPECTED SPLIT COUNTS]
+test	3
+train	15
+val	2
+
+[PRESENT SPLIT COUNTS]
+test	3
+train	15
+val	2
+
+[MISSING SPLIT COUNTS]

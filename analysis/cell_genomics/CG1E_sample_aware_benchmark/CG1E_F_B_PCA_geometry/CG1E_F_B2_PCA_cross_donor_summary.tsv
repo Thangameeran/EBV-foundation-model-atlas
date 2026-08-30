@@ -1,0 +1,7 @@
+metric	train_donor	test_donor	n_test_samples_scGPT	n_correct_scGPT	accuracy_scGPT	n_test_samples_PCA	n_correct_PCA	accuracy_PCA
+euclidean	TX1241	TX1242	4	3	0.75	4	3	0.75
+euclidean	TX1242	TX1241	4	3	0.75	4	4	1.0
+euclidean	overall	overall	8	6	0.75	8	7	0.875
+cosine	TX1241	TX1242	4	3	0.75	4	4	1.0
+cosine	TX1242	TX1241	4	3	0.75	4	3	0.75
+cosine	overall	overall	8	6	0.75	8	7	0.875

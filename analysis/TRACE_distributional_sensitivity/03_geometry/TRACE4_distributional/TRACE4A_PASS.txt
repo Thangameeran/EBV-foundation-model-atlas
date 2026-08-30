@@ -1,0 +1,3 @@
+TRACE-4A PASS
+Sliced-Wasserstein distributional geometry complete.
+No centroid reduction used.

@@ -1,0 +1,8 @@
+node_id	cohort	dataset	sample_unit	donor	day	genotype	infection_state	primary_role	title	n_scGPT	n_PCA	n_Geneformer	n_ATAC
+EXT__D0__UNINFECTED	EXTERNAL	GSE282400	GSE282400__GSM8642542	not_reported	0	UNINFECTED	uninfected	shared_uninfected_baseline	Day0_Uninfected	7937	7937	7937	0
+EXT__D2__LPKO	EXTERNAL	GSE282400	GSE282400__GSM8642543	not_reported	2	LPKO	infected	LPKO_external_perturbation	Day2_LPKO	6855	6855	6855	0
+EXT__D2__WT	EXTERNAL	GSE282400	GSE282400__GSM8642544	not_reported	2	WT	infected	WT_external_trajectory	Day 2_WT	4186	4186	4186	0
+EXT__D5__LPKO	EXTERNAL	GSE282400	GSE282400__GSM8642545	not_reported	5	LPKO	infected	LPKO_external_perturbation	Day5_LPKO	5287	5287	5287	0
+EXT__D5__WT	EXTERNAL	GSE282400	GSE282400__GSM8642546	not_reported	5	WT	infected	WT_external_trajectory	Day5_WT	7192	7192	7192	0
+EXT__D8__LPKO	EXTERNAL	GSE282400	GSE282400__GSM8642547	not_reported	8	LPKO	infected	LPKO_external_perturbation	Day8_LPKO	1763	1763	1763	0
+EXT__D8__WT	EXTERNAL	GSE282400	GSE282400__GSM8642548	not_reported	8	WT	infected	WT_external_trajectory	Day8_WT	6877	6877	6877	0

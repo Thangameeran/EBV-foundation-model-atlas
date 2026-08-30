@@ -1,0 +1,13 @@
+{
+  "tri_modal_rows_expected_204": true,
+  "all_trimodal_chromVAR_donor_concordant": true,
+  "all_trimodal_chromVAR_match_DA_direction": true,
+  "all_trimodal_RNA_high_confidence": true,
+  "all_trimodal_RNA_match_DA_direction": true,
+  "motif_implies_causal_TF_binding": false,
+  "nearest_gene_implies_direct_peak_gene_regulation": false,
+  "chromVAR_p_values_generated": false,
+  "new_cell_level_inference_performed": false,
+  "ranking_uses_arbitrary_composite_score": false,
+  "ranking_basis": "descriptive recurrence/breadth first: rows, states, contrasts, temporal phases, then effect magnitude"
+}

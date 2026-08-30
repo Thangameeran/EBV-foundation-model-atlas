@@ -1,0 +1,21 @@
+{
+  "stage": "TRACE-2B",
+  "status": "PASS",
+  "n_nodes": 15,
+  "n_primary_edges": 19,
+  "n_cross_context_anchors": 8,
+  "edge_channels": {
+    "source_trajectory": 6,
+    "source_replicate": 4,
+    "external_WT_trajectory": 3,
+    "external_LPKO_trajectory": 3,
+    "external_WT_vs_LPKO": 3
+  },
+  "design_principle": "Biological edge types are retained as separate channels. No learned or arbitrary edge-type weighting is introduced at TRACE-2.",
+  "source_design": "Two donor-specific Day0-Day2-Day5-Day8 trajectories plus same-day donor anchors.",
+  "external_design": "Shared Day0 baseline branching into WT and LPKO Day2-Day5-Day8 trajectories, with matched-day WT-LPKO perturbation edges.",
+  "cross_context_policy": "Matched-day source-to-external WT-compatible anchors are stored separately and are not treated as primary biological graph edges.",
+  "design_distance_primary": "unweighted graph hop distance",
+  "temporal_distance": "absolute difference in experimental day",
+  "next_step": "TRACE-2C construct fixed-size empirical cell distributions for every node and representation"
+}

@@ -1,0 +1,7 @@
+primary_target	AI18_median_signed_low
+secondary_target	AI18_spearman_signed_vs_log1p_lytic
+n_linear_modules_total	46
+n_linear_families_total	13
+n_candidate_families	3
+recommended_candidate_roles_found	['attention_out_proj', 'ffn_linear1', 'ffn_linear2']
+note	PyTorch MultiheadAttention packs qkv into in_proj_weight, so direct q_proj/k_proj/v_proj LoRA targets are not exposed as separate nn.Linear modules here; start with transformer self_attn.out_proj and FFN linear1/linear2.

@@ -1,0 +1,2 @@
+gene	chrom	TSS	gene_start	gene_end	radius_kb	window_start	window_end	dual_concordant_bins	fraction_total_dynamic_score_captured
+JUN	1	58784048	58776844	58784048	25	58759048	58809048	26	0.7167997696806038

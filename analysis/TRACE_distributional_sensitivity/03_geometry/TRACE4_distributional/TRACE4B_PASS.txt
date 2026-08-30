@@ -1,0 +1,4 @@
+TRACE-4B PASS
+Debiased Sinkhorn divergence calculated.
+Source-only cost calibration used.
+External scale frozen from source.

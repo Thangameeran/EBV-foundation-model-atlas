@@ -1,0 +1,15 @@
+{
+  "stage": "TRACE-4A",
+  "status": "PASS",
+  "method": "sliced Wasserstein-2",
+  "empirical_cells_per_node": 512,
+  "n_random_projections": 256,
+  "projection_distribution": "isotropic Gaussian normalized to unit sphere",
+  "projection_seed": 1701,
+  "source_external_projection_lock": "same projection directions used for source and external datasets for each RNA representation",
+  "centroid_reduction": false,
+  "distance_normalization": "raw SW2 retained; median-normalized version additionally saved",
+  "primary_question": "Does full-distribution geometry provide biological-design information beyond simple node centroids?",
+  "formal_inference": "deferred to TRACE-7",
+  "next_step": "TRACE-4B Sinkhorn divergence"
+}

@@ -1,0 +1,12 @@
+{
+  "source": "/media/user/\u65b0\u589e\u78c1\u789f\u53401/EBV_virtualcell/condition_time_benchmarking/step2_gse189141_timecourse_ordering/step2_gse189141_sample_centroids.tsv",
+  "embedding_dimensions": 512,
+  "sample_count": 8,
+  "distance_rows": 32,
+  "definition": "For each test sample, compare its 512-D frozen-scGPT sample centroid against the four timepoint centroids from the opposite donor. Predict the reference dpi with minimum Euclidean distance or minimum cosine distance independently.",
+  "distance_numeric_match": true,
+  "prediction_exact_match": true,
+  "summary_exact_match": true,
+  "max_euclidean_abs_error": 3.3306690738754696e-16,
+  "max_cosine_distance_abs_error": 6.314393452555578e-16
+}

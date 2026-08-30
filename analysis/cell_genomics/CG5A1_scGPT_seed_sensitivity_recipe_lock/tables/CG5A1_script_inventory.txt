@@ -1,0 +1,2 @@
+      7285  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_primary_job.py
+     54675  /mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG2E_B_GSE282400_frozen_scGPT/CG2E_B_run.log

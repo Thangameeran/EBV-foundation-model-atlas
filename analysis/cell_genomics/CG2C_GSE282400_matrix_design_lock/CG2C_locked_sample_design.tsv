@@ -1,0 +1,8 @@
+dataset	gsm	sample_unit	title	day	genotype	infection_state	primary_role
+GSE282400	GSM8642542	GSE282400__GSM8642542	Day0_Uninfected	0	UNINFECTED	uninfected	shared_uninfected_baseline
+GSE282400	GSM8642543	GSE282400__GSM8642543	Day2_LPKO	2	LPKO	infected	LPKO_external_perturbation
+GSE282400	GSM8642544	GSE282400__GSM8642544	Day 2_WT	2	WT	infected	WT_external_trajectory
+GSE282400	GSM8642545	GSE282400__GSM8642545	Day5_LPKO	5	LPKO	infected	LPKO_external_perturbation
+GSE282400	GSM8642546	GSE282400__GSM8642546	Day5_WT	5	WT	infected	WT_external_trajectory
+GSE282400	GSM8642547	GSE282400__GSM8642547	Day8_LPKO	8	LPKO	infected	LPKO_external_perturbation
+GSE282400	GSM8642548	GSE282400__GSM8642548	Day8_WT	8	WT	infected	WT_external_trajectory

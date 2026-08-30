@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "n_samples": 7,
+  "expected_design": "one Day0 uninfected baseline; WT and EBNA-LP knockout at days 2, 5, 8",
+  "n_uninfected": 1,
+  "n_WT": 3,
+  "n_LPKO": 3,
+  "timepoints": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "feature_tables_identical": true,
+  "candidate_EBV_named_features": 57,
+  "important_design_note": "These are seven GEO sample libraries. They must not be treated as biological replicates until replicate/donor structure is established.",
+  "stage2_primary_validation_plan": {
+    "WT": "test whether the previously learned early GSE189141 infection trajectory generalizes to an independent dataset",
+    "LPKO": "test whether EBNA-LP loss produces divergence from the WT infection trajectory"
+  }
+}

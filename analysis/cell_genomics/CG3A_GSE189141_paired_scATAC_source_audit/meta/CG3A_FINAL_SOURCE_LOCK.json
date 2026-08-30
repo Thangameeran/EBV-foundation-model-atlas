@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "paired_ATAC_samples": 8,
+  "donors": [
+    "TX1241",
+    "TX1242"
+  ],
+  "days": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "day7_day8_discrepancy": false,
+  "retained_cell_peak_matrix": "/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_13C_retained_cell_consensus_peak_matrices/matrices/retained_cells_consensus_peaks.unique_fragment_counts.mtx.gz",
+  "host_ATAC_pseudobulk": "/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14B_donor_aware_ATAC_pseudobulk/matrices/host_consensus_peak_pseudobulk.unique_fragment_counts.mtx.gz",
+  "EBV_ATAC_pseudobulk": "/media/user/Seagate Hub1/EBV_REGAL/01_data_feasibility/GSE189141/checkpoint_14B_donor_aware_ATAC_pseudobulk/matrices/EBV_consensus_peak_pseudobulk.unique_fragment_counts.mtx.gz",
+  "n_LSI_assets": 36,
+  "rebuild_ATAC_from_fragments": false
+}

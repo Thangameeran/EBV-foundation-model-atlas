@@ -1,0 +1,5 @@
+TRACE-3 PASS
+Centroid/RSA baseline complete.
+Cross-context transfer baseline complete.
+Perturbation centroid baseline complete.
+CKA and ordinary GW baseline complete.

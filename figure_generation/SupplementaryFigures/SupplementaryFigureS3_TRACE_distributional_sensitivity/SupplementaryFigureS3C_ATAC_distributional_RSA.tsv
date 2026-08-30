@@ -1,0 +1,4 @@
+method	ATAC_RSA
+Centroid	0.832042
+Sliced-Wasserstein	0.634706
+Sinkhorn	0.255036

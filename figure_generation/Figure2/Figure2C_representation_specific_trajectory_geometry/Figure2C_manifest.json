@@ -1,0 +1,35 @@
+{
+  "panel": "Figure 2C",
+  "panel_type": "representation-specific temporal geometry maps",
+  "dataset": "GSE189141",
+  "n_biological_samples": 8,
+  "donors": [
+    "TX1241",
+    "TX1242"
+  ],
+  "days": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "representations": [
+    "scGPT",
+    "Geneformer",
+    "PCA"
+  ],
+  "distance_metric": "cosine distance between sample-level representations",
+  "visualization": "2-dimensional metric MDS",
+  "mds_random_seed": 17,
+  "mds_stress": {
+    "scGPT": 0.00010120531672472535,
+    "Geneformer": 7.10398450557517e-07,
+    "PCA": 0.004685964487855214
+  },
+  "panel_scaling": "Each representation is independently centered and scaled for display after MDS.",
+  "quantitative_cross_model_distance_comparison_from_display_coordinates": false,
+  "matched_day_bridge": "dashed line between TX1241 and TX1242 at the same infection day",
+  "arrow_direction": "D0 -> D2 -> D5 -> D8",
+  "cells_as_biological_replicates": false,
+  "interpretation": "The visualization compares trajectory topology and donor-matched organization within each representation. Axes and absolute panel scale have no direct biological meaning."
+}

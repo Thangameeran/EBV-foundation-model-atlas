@@ -1,0 +1,16 @@
+{
+  "panel": "Figure 4D",
+  "panel_type": "regulatory evidence-convergence cascade",
+  "analysis_level": "regulatory biology",
+  "contains_model_comparison": false,
+  "counts": {
+    "tri_modal_direction_concordant_relationships": 204,
+    "candidate_TFs": 41,
+    "intersecting_TFs": 25,
+    "recurrent_TFs": 11
+  },
+  "important_interpretation": "Concordant molecular evidence supports a compact recurrent transcription-factor program emerging from the broader EBV-associated regulatory landscape.",
+  "important_caution": "The four counts refer to different analysis objects/stages. Graphic widths are therefore conceptual and should not be interpreted as proportional attrition or causal evidence.",
+  "contains_causal_claim": false,
+  "cells_as_biological_replicates": false
+}

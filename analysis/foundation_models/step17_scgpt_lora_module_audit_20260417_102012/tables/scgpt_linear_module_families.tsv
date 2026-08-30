@@ -1,0 +1,14 @@
+module_family	n_modules	total_params	mean_in_features	mean_out_features	any_transformer_backbone	any_attention_out_proj	any_ffn_linear1	any_ffn_linear2	any_classifier_like
+transformer_encoder.layers.<L>.linear1	12	3151872	512.0	512.0	True	False	True	False	False
+transformer_encoder.layers.<L>.linear2	12	3151872	512.0	512.0	True	False	False	True	False
+transformer_encoder.layers.<L>.self_attn.out_proj	12	3151872	512.0	512.0	True	True	False	False	False
+cls_decoder._decoder.0	1	262656	512.0	512.0	False	False	False	False	True
+cls_decoder._decoder.3	1	262656	512.0	512.0	False	False	False	False	True
+decoder.fc.0	1	262656	512.0	512.0	False	False	False	False	True
+decoder.fc.2	1	262656	512.0	512.0	False	False	False	False	True
+mvc_decoder.gene2query	1	262656	512.0	512.0	False	False	False	False	True
+value_encoder.linear2	1	262656	512.0	512.0	False	False	False	True	False
+mvc_decoder.W	1	262144	512.0	512.0	False	False	False	False	True
+value_encoder.linear1	1	1024	1.0	512.0	False	False	True	False	False
+cls_decoder.out_layer	1	513	512.0	1.0	False	False	False	False	True
+decoder.fc.4	1	513	512.0	1.0	False	False	False	False	True

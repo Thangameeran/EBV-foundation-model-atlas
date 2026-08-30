@@ -1,0 +1,8 @@
+target	biosample	role_in_Figure4F	ENCODE_experiment	peak_file_accession	peak_output_type	signal_bigwig_accession	JUN_window_peak_count	nearest_peak_to_JUN_TSS_kb	genome_assembly	interpretation	main_figure
+H3K27ac	GM12878	Continuous signal + called peaks	ENCSR000AKC	ENCFF361XMX	replicated peaks	ENCFF087YCU	6	0.2475	GRCh38	Independent lymphoblastoid regulatory reference; not measured in TX1241/TX1242.	Figure 4F
+IKZF1	GM12878	Called occupancy peaks	ENCSR874AFU	ENCFF968NOG	optimal IDR thresholded peaks	ENCFF137RSX	9	0.282	GRCh38	Independent lymphoblastoid regulatory reference; not measured in TX1241/TX1242.	Figure 4F
+BATF	GM12878	Called occupancy peaks	ENCSR000BGT	ENCFF832YIE	optimal IDR thresholded peaks	ENCFF139KRD	1	0.031	GRCh38	Independent lymphoblastoid regulatory reference; not measured in TX1241/TX1242.	Figure 4F
+ATF2	GM12878	Called occupancy peaks	ENCSR000BQK	ENCFF806KKM	optimal IDR thresholded peaks	ENCFF027TXI	3	0.1465	GRCh38	Independent lymphoblastoid regulatory reference; not measured in TX1241/TX1242.	Figure 4F
+CTCF	GM12878	Called occupancy peaks	ENCSR000AKB	ENCFF356LIU	optimal IDR thresholded peaks	ENCFF010MUF	4	1.244	GRCh38	Independent lymphoblastoid regulatory reference; not measured in TX1241/TX1242.	Figure 4F
+RELA	GM12878	Excluded	ENCSR664POU	ENCFF218OPP	conservative IDR thresholded peaks	ENCFF023OED	0		GRCh38	No called peak within the locked JUN window; excluded from Figure 4F.	Not shown
+H3K36me3	GM12878	Excluded	ENCSR000AKE	ENCFF674TVF	replicated peaks	ENCFF107FTE	0		GRCh38	No local called peak and not required for the final main-panel regulatory context.	Not shown

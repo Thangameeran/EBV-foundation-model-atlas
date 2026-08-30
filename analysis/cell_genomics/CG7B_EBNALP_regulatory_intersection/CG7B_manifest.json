@@ -1,0 +1,19 @@
+{
+  "stage": "CG7B",
+  "status": "PASS",
+  "purpose": "Test whether recurrent external EBNA-LP perturbation converges on independently derived GSE189141 RNA-ATAC-TF programs.",
+  "strict_4_layer_gene_definition": [
+    "GSE189141 promoter RNA-ATAC concordance",
+    "support in >=2 source states and >=2 source contrasts",
+    "GSE282400 WT temporal direction reproduces every represented source phase type",
+    "GSE282400 LPKO attenuation screen passes all three days"
+  ],
+  "strict_5_layer_TF_definition": [
+    "meets strict 4-layer gene definition",
+    "independent high-confidence motif/chromVAR/RNA TF support",
+    "TF RNA direction matches promoter RNA-ATAC direction",
+    "TF program present in >=2 states and >=2 contrasts"
+  ],
+  "external_inference": "descriptive effect-size screen only; no day-specific DEG p-values because GSE282400 lacks biological replication within genotype/day",
+  "AP1_policy": "JUN/JUNB/FOS/FOSB treated as recovery anchors rather than novelty claims"
+}

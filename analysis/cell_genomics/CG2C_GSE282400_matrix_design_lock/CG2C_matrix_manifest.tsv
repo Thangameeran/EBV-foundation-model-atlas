@@ -1,0 +1,8 @@
+gsm	title	day	genotype	infection_state	n_features	n_cells	nnz	barcode_lines	feature_lines	matrix_file	barcodes_file	features_file
+GSM8642542	Day0_Uninfected	0	UNINFECTED	uninfected	33637	7941	10926257	7941	33637	GSM8642542_Day0_matrix.mtx.gz	GSM8642542_Day0_barcodes.tsv.gz	GSM8642542_Day0_features.tsv.gz
+GSM8642543	Day2_LPKO	2	LPKO	infected	33637	6982	22153472	6982	33637	GSM8642543_Day2_LPKO_matrix.mtx.gz	GSM8642543_Day2_LPKO_barcodes.tsv.gz	GSM8642543_Day2_LPKO_features.tsv.gz
+GSM8642544	Day 2_WT	2	WT	infected	33637	4370	15306500	4370	33637	GSM8642544_Day2_WT_matrix.mtx.gz	GSM8642544_Day2_WT_barcodes.tsv.gz	GSM8642544_Day2_WT_features.tsv.gz
+GSM8642545	Day5_LPKO	5	LPKO	infected	33637	5441	19314456	5441	33637	GSM8642545_Day5_LPKO_matrix.mtx.gz	GSM8642545_Day5_LPKO_barcodes.tsv.gz	GSM8642545_Day5_LPKO_features.tsv.gz
+GSM8642546	Day5_WT	5	WT	infected	33637	7389	24400044	7389	33637	GSM8642546_Day5_WT_matrix.mtx.gz	GSM8642546_Day5_WT_barcodes.tsv.gz	GSM8642546_Day5_WT_features.tsv.gz
+GSM8642547	Day8_LPKO	8	LPKO	infected	33637	1946	4330906	1946	33637	GSM8642547_Day8_LPKO_matrix.mtx.gz	GSM8642547_Day8_LPKO_barcodes.tsv.gz	GSM8642547_Day8_LPKO_features.tsv.gz
+GSM8642548	Day8_WT	8	WT	infected	33637	7240	20476627	7240	33637	GSM8642548_Day8_WT_matrix.mtx.gz	GSM8642548_Day8_WT_barcodes.tsv.gz	GSM8642548_Day8_WT_features.tsv.gz

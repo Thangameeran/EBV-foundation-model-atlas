@@ -1,0 +1,4 @@
+gene	total_matching_lines	distinct_matching_files	promoter_evidence	ATAC_evidence	motif_TF_evidence	regulatory_link_evidence	state_contrast_evidence	evidence_category_count	audit_priority_score
+EGR1	27	15	1	1	1	1	1	5	60
+JUN	120	17	0	1	1	1	1	4	50
+RFX5	28	14	0	1	1	1	1	4	50

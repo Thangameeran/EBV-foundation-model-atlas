@@ -1,0 +1,13 @@
+{
+  "stage": "CG7A",
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "matrix_access": "direct HDF5 CSR data/indices/indptr; anndata.X indexing bypassed",
+  "gene_identifier": "locked_gene_symbol",
+  "genes_tested": 21490,
+  "biological_replicate_policy": "all cells aggregated within each GSM/sample; cells never treated as biological replicates",
+  "formal_DE": false,
+  "formal_p_values": false,
+  "effect_map": "CPM-based descriptive WT infection response and matched-day LPKO-vs-WT perturbation",
+  "purpose": "independent external screen for EBNA-LP-dependent genes prior to intersection with GSE189141 RNA-ATAC-TF regulatory evidence"
+}

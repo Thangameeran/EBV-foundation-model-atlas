@@ -1,0 +1,34 @@
+{
+  "n_usable_targets": 7,
+  "usable_targets": [
+    "AI18_join_matched",
+    "AI18_median_signed_low",
+    "AI18_n_cells",
+    "AI18_pearson_signed_vs_log1p_lytic",
+    "AI18_spearman_signed_vs_log1p_lytic",
+    "AI18_auc_signed_mixed_vs_low",
+    "AI18_median_signed_mixed"
+  ],
+  "n_regression_targets": 6,
+  "regression_targets": [
+    "AI18_median_signed_low",
+    "AI18_n_cells",
+    "AI18_pearson_signed_vs_log1p_lytic",
+    "AI18_spearman_signed_vs_log1p_lytic",
+    "AI18_auc_signed_mixed_vs_low",
+    "AI18_median_signed_mixed"
+  ],
+  "deferred_targets": [
+    "AI18_join_matched"
+  ],
+  "benchmark_rule": "LOOCV RidgeCV; representation standardization within outer training fold",
+  "ridge_alphas": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ]
+}

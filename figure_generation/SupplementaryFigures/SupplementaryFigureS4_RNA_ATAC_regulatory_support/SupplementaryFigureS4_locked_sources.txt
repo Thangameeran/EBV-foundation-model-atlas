@@ -1,0 +1,2 @@
+S4A	locked manuscript RNA-ATAC directional counts
+S4B-S4D	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG4B_GSE189141_regulatory_program_prioritization_STAGE4_FINAL_LOCK/tables/CG4B_recurrent_multistate_trimodal_TFs.tsv

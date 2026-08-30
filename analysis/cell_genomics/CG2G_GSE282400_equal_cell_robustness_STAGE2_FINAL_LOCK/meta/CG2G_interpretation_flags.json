@@ -1,0 +1,11 @@
+{
+  "PCA_has_highest_full_WT_transfer": true,
+  "PCA_has_highest_equal_cell_median_WT_transfer": true,
+  "scGPT_day8_delta_more_negative_than_PCA_full": true,
+  "Geneformer_day8_delta_more_negative_than_PCA_full": true,
+  "scGPT_day8_delta_more_negative_than_PCA_equal_cell_median": true,
+  "Geneformer_day8_delta_more_negative_than_PCA_equal_cell_median": true,
+  "scGPT_day8_negative_direction_stability": 1.0,
+  "Geneformer_day8_negative_direction_stability": 1.0,
+  "PCA_day8_negative_direction_stability": 1.0
+}

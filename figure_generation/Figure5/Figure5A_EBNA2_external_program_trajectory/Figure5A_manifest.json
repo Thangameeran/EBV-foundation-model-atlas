@@ -1,0 +1,58 @@
+{
+  "panel": "Figure 5A",
+  "panel_type": "independent EBNA2 biological-program trajectory",
+  "analysis_level": "external biological validation",
+  "contains_model_comparison": false,
+  "locked_source": "/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG8_EBNA2_EXTERNAL_VALIDATION/02_atlas_projection/CG8C3_GSE189141_EBNA2_trajectory.tsv",
+  "external_signature_size": 421,
+  "exact_atlas_matches": 356,
+  "exact_match_fraction": 0.8456057007125891,
+  "donors": [
+    "TX1241",
+    "TX1242"
+  ],
+  "days": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "trajectory_values": {
+    "TX1241": {
+      "D0": 0.2072463313991801,
+      "D2": 0.428219124576553,
+      "D5": 0.5736895416946131,
+      "D8": 0.6506726215181966
+    },
+    "TX1242": {
+      "D0": 0.1560788435592743,
+      "D2": 0.3915701208047615,
+      "D5": 0.5355586584724596,
+      "D8": 0.6367921697287486
+    }
+  },
+  "temporal_spearman": {
+    "TX1241": 1.0,
+    "TX1242": 1.0
+  },
+  "D8_minus_D0": {
+    "TX1241": 0.44342629011901646,
+    "TX1242": 0.4807133261694744
+  },
+  "cross_donor_356_gene_D8_D0_effect_spearman": 0.9429,
+  "interpretation": "An independently defined EBNA2-responsive transcriptional program strengthens monotonically across EBV infection in both donors and shows strong donor-to-donor recovery at the gene-effect level.",
+  "contains_causal_claim": false,
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "data_and_summary_panels_separated": true,
+    "scatter_nodes": true,
+    "day_specific_value_offsets": true,
+    "D8_blue_value_moved_left": true,
+    "D8_day_label_overlap_removed": true,
+    "footer_cards_use_vertical_metric_rows": true,
+    "TX1241_metric_overlap_removed": true,
+    "TX1242_metric_overlap_removed": true,
+    "cross_donor_card_verticalized": true,
+    "external_signature_above_plot": true
+  }
+}

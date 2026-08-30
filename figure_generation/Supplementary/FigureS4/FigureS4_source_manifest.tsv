@@ -1,0 +1,5 @@
+panel	source	source_file
+S4A	Locked GSE189141 RNA cross-donor matched-day analysis	manuscript-locked values
+S4B	Locked GSE189141 paired-ATAC trajectory analysis	manuscript-locked matched-day and stepwise values
+S4C	Locked RNA–ATAC directional concordance analysis	manuscript-locked global/promoter totals
+S4D	Exact recurrent regulatory-TF output	/mnt/EBV_Data_2TB/EBV_virtualcell/cell_genomics_enhancement/CG4B_GSE189141_regulatory_program_prioritization_STAGE4_FINAL_LOCK/tables/CG4B_all_204_trimodal_direction_concordant_rows.tsv

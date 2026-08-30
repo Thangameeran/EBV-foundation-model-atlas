@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "publication_sources": 25,
+  "figures": 6,
+  "locked_tables_only": true,
+  "new_analysis": false,
+  "next_action": "Generate figure-ready derivative tables and publication graphics directly from these locked schemas."
+}

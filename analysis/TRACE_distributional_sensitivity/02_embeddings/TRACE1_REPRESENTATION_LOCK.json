@@ -1,0 +1,47 @@
+{
+  "stage": "TRACE-1",
+  "status": "PASS",
+  "purpose": "Lock cell-level representations required for TRACE-GW Stage-I distributional geometry.",
+  "source_atlas_cells": 194153,
+  "source_GSE189141_cells": 105830,
+  "external_GSE282400_cells": 40097,
+  "paired_ATAC_retained_cells": 105715,
+  "representations": {
+    "scGPT_source": [
+      194153,
+      512
+    ],
+    "scGPT_external": [
+      40097,
+      512
+    ],
+    "PCA_source": [
+      194153,
+      19
+    ],
+    "PCA_external": [
+      40097,
+      19
+    ],
+    "Geneformer_source": [
+      194153,
+      1152
+    ],
+    "Geneformer_external": [
+      40097,
+      1152
+    ],
+    "ATAC_LSI": [
+      105715,
+      50
+    ]
+  },
+  "primary_ATAC_dimensions": "LSI2-LSI50",
+  "ATAC_sensitivity_dimensions": "LSI2-LSI30",
+  "cell_pairing_policy": {
+    "scGPT_PCA": "same locked RNA cell cohort",
+    "Geneformer": "sample-distribution alignment only; historical cell IDs not retained",
+    "RNA_ATAC": "paired at donor-timepoint biological-sample level; no one-to-one cell pairing assumed"
+  },
+  "next_stage": "TRACE-2 biological sample distributions and experimental-design graph"
+}

@@ -1,0 +1,13 @@
+tier	title	subtitle	color
+SOURCE	Locked EBV atlas	"194,153 cells
+20 sample units"	#455A64
+INTERNAL	Reproducibility	"Temporal structure
+Cross-donor agreement"	#3B82C4
+TRANSFER	Generalization	"Cross-context transfer
+GSE282400 WT trajectory"	#18A98C
+PERTURBATION	Viral perturbation	"EBNA-LP knockout
+Late-trajectory disruption"	#E5A43A
+ORTHOGONAL	Chromatin validation	"Paired RNA–ATAC
+Regulatory geometry"	#7564A5
+EXTERNAL	Biological ruler	"Independent published
+EBNA2 program"	#D96C55

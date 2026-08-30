@@ -1,0 +1,4 @@
+CG8D PASS
+Final EBNA2 representation comparison completed.
+scGPT sample centroids vs frozen Geneformer sample means vs PCA.
+Biological unit = sample.

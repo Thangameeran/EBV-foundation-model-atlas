@@ -1,0 +1,24 @@
+{
+  "representation": "cell-level projection into locked source pseudobulk PCA loading basis",
+  "status": "PASS",
+  "pca_refit": false,
+  "external_data_used_for_fit": false,
+  "pca_gene_count": 21031,
+  "pca_dimensions": 19,
+  "source_cells": 194153,
+  "external_cells": 40097,
+  "source_shape": [
+    194153,
+    19
+  ],
+  "external_shape": [
+    40097,
+    19
+  ],
+  "normalization": "per-cell log1p CPM using full host library before locked PCA-gene projection",
+  "source_output": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/PCA_locked_source_basis/GSE189141_cell_PCA_locked_basis.npy",
+  "external_output": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/PCA_locked_source_basis/GSE282400_cell_PCA_locked_basis.npy",
+  "source_metadata": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/PCA_locked_source_basis/GSE189141_cell_metadata.tsv.gz",
+  "external_metadata": "/mnt/EBV_Data_2TB/EBV_virtualcell/TRACE_GW_STAGE1_20260813/02_embeddings/PCA_locked_source_basis/GSE282400_cell_metadata.tsv.gz",
+  "important_note": "TRACE-GW cell-distribution PCA representation; original pseudobulk PCA benchmark remains unchanged."
+}

@@ -1,0 +1,3 @@
+metric	n_test_samples_scGPT	n_correct_scGPT	accuracy_scGPT	n_test_samples_PCA	n_correct_PCA	accuracy_PCA
+euclidean	10	4	0.4	10	2	0.2
+cosine	10	4	0.4	10	2	0.2

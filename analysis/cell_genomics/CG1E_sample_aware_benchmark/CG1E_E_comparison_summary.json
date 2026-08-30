@@ -1,0 +1,22 @@
+{
+  "representations": [
+    "Pseudobulk_PCA",
+    "Frozen_scGPT",
+    "Frozen_Geneformer"
+  ],
+  "n_targets": 6,
+  "primary_target": "AI18_median_signed_low",
+  "comparison": "same target-specific sample counts and identical outer LOSO evaluation metrics",
+  "important_note": "RMSE and MAE are compared within target only; they are not averaged across targets because target scales differ.",
+  "PCA_method": "log1pCPM pseudobulk; 21490 scGPT-vocabulary-matched human genes; PCA fit inside each LOSO training fold; all nonredundant training PCs",
+  "source_files": {
+    "PCA": "/media/user/\u65b0\u589e\u78c1\u789f\u53401/EBV_virtualcell/cell_genomics_enhancement/CG1E_sample_aware_benchmark/CG1E_D_PCA_LOOCV_regression_summary.tsv",
+    "Frozen_scGPT": "/media/user/\u65b0\u589e\u78c1\u789f\u53401/EBV_virtualcell/foundation_model_v2/step8_scgpt_loocv_regression_20260416_152917/tables/scgpt_loocv_regression_summary.tsv",
+    "Frozen_Geneformer": "/media/user/\u65b0\u589e\u78c1\u789f\u53401/EBV_virtualcell/foundation_model_v2/step15_geneformer_loocv_regression_20260417_100220/tables/geneformer_loocv_regression_summary.tsv"
+  },
+  "source_sha256": {
+    "PCA": "a1782856d4fb256f5fc6852f769b3a3fb047d122a69623ee2d72591812ddc3c0",
+    "Frozen_scGPT": "5a23cb2881c2c2081e6463771271d6723508ab096021af99a0067c432ac9477d",
+    "Frozen_Geneformer": "aa6b6910ddfcc4c0a6f3f2b40d5ab31484633ba68553ae0464dbf02184729e00"
+  }
+}

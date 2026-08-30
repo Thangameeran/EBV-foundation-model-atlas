@@ -1,0 +1,23 @@
+{
+  "n_samples_expected": 21,
+  "n_samples_with_scgpt_embeddings": 20,
+  "n_samples_missing_scgpt_embeddings": 1,
+  "n_embedding_dims": 512,
+  "n_ai18_columns": 7,
+  "missing_sample_units": [
+    "GSE158275__GSM4796273"
+  ],
+  "expected_split_counts": {
+    "test": 3,
+    "train": 15,
+    "val": 3
+  },
+  "present_split_counts": {
+    "test": 3,
+    "train": 15,
+    "val": 2
+  },
+  "missing_split_counts": {
+    "val": 1
+  }
+}

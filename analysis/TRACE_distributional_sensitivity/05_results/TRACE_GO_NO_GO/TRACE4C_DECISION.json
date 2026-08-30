@@ -1,0 +1,40 @@
+{
+  "branch": "TRACE-GW methodological development",
+  "decision_point": "TRACE-4C",
+  "stage_I_checkpoint": "5 of 8",
+  "decision": "NO-GO",
+  "date": "2026-08-13",
+  "original_go_no_go_principle": "Continue distributional method development only if full-distribution geometry adds interpretable, reproducible information beyond centroid/sample-level geometry.",
+  "decision_reason": "Across the core RNA representations, both sliced-Wasserstein and debiased Sinkhorn geometries were highly redundant with centroid geometry and did not produce a consistent improvement in biological-design fidelity. ATAC showed substantial distributional divergence, but this weakened rather than improved its strong centroid-level correspondence with the experimental graph. Therefore full cell-distribution OT/GW does not currently justify the added methodological complexity.",
+  "core_quantitative_evidence": {
+    "mean_RNA_SW_vs_centroid_RSA": 0.98546466305087,
+    "mean_RNA_Sinkhorn_vs_centroid_RSA": 0.9802093181403526,
+    "mean_RNA_SW_design_delta": -0.016636289025585674,
+    "mean_RNA_Sinkhorn_design_delta": -0.024838387684042288,
+    "ATAC_centroid_graph_RSA": 0.8320416759310508,
+    "ATAC_SW_graph_RSA": 0.6347058554259057,
+    "ATAC_Sinkhorn_graph_RSA": 0.2550363528165912
+  },
+  "retained_for_Cell_Genomics": [
+    "Centroid/sample-level geometry",
+    "Representation RSA",
+    "Linear CKA",
+    "Ordinary unconstrained GW as structural comparator",
+    "Independent GSE282400 WT trajectory transfer",
+    "EBNA-LP knockout perturbation geometry",
+    "RNA-ATAC orthogonal geometry comparison",
+    "Sliced-Wasserstein as supplementary robustness analysis",
+    "Sinkhorn divergence as supplementary robustness analysis"
+  ],
+  "not_pursued_now": [
+    "Full distributional TRACE-GW centerpiece",
+    "Design-constrained cell-distribution GW optimization",
+    "Large TRACE hyperparameter-development program",
+    "TRACE Stage-II general-method development"
+  ],
+  "checkpoint_6_TRACE5": "NOT RUN \u2014 stopped by GO/NO-GO",
+  "checkpoint_7_TRACE6": "NOT RUN \u2014 stopped by GO/NO-GO",
+  "checkpoint_8_TRACE7": "Full TRACE robustness program not run. Only manuscript-relevant validation/null analyses may be performed later if required for Cell Genomics.",
+  "stage_II": "NOT STARTED",
+  "next_project_action": "Return to Cell Genomics manuscript enhancement using validated representation-conditional biology story."
+}

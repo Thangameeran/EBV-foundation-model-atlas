@@ -1,0 +1,2 @@
+CG8C3 PASS
+EBNA2 biological trajectory evaluated using 356 exact symbol matches only.

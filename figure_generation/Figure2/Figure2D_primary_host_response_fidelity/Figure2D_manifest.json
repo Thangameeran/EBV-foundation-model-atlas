@@ -1,0 +1,27 @@
+{
+  "panel": "Figure 2D",
+  "panel_type": "concentric fidelity arcs",
+  "metric": "locked primary host-response Spearman correlation",
+  "values": {
+    "scGPT": 0.929825,
+    "Geneformer": 0.768834,
+    "PCA": 0.839009
+  },
+  "descriptive_ranking": [
+    "scGPT",
+    "PCA",
+    "Geneformer"
+  ],
+  "arc_length_encodes": "Spearman rho",
+  "endpoint_position_encodes": "Spearman rho",
+  "pairwise_significance_test": false,
+  "important_interpretation": "This ranking applies to the locked primary host-response benchmark only and should not be interpreted as a universal representation ranking.",
+  "cells_as_biological_replicates": false,
+  "layout_refinement": {
+    "score_cards_in_dedicated_left_column": true,
+    "gauge_shifted_right": true,
+    "interpretive_callout_below_gauge": true,
+    "score_cards_overlap_gauge": false,
+    "callout_overlaps_outer_arc": false
+  }
+}

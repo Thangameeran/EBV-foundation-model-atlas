@@ -1,0 +1,14 @@
+step1_dir	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step1_scgpt_data_prep_20260416_134954
+step2_dir	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235
+h5ad	/media/user/新增磁碟區/EBV_virtualcell/foundation_model_v2/step2_scgpt_h5ad_build_20260416_140235/h5ad/atlas_scgpt_input.h5ad
+n_cells	198273
+n_genes	22258
+nnz	526555040
+median_genes_per_cell	2541
+median_cells_per_gene	4315
+cells_test	18332
+cells_train	154734
+cells_val	25207
+samples_test	3
+samples_train	15
+samples_val	3

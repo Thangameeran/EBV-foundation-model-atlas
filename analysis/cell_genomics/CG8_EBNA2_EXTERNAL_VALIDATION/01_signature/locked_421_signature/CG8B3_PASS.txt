@@ -1,0 +1,4 @@
+CG8B3 PASS
+Authoritative EBNA2 signature locked.
+421 genes = 243 UP + 178 DOWN.
+Source: Hong et al. Supplemental Table S1, EBNA2 DEGs sheet.

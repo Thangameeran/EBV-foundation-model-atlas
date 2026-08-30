@@ -1,4 +1,0 @@
-"model"	"analysis_mode"	"release_role"	"redistributed_model_weights"	"relevant_script_directory"
-"scGPT"	"Frozen representation"	"Selected primary foundation-model representation"	FALSE	"scripts/03_scgpt_embeddings"
-"Geneformer"	"Frozen representation"	"Independent frozen-model comparator"	FALSE	"scripts/04_geneformer_embeddings"
-"scGPT LoRA"	"Parameter-efficient adaptation"	"Adaptation benchmark; did not replace the frozen primary model"	FALSE	"scripts/06_lora_adaptation"

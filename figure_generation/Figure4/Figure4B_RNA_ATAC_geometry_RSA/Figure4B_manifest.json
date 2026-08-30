@@ -1,0 +1,53 @@
+{
+  "panel": "Figure 4B",
+  "panel_type": "cross-modal RNA-ATAC geometry bridge",
+  "dataset": "GSE189141",
+  "biological_design": {
+    "donors": [
+      "TX1241",
+      "TX1242"
+    ],
+    "days": [
+      0,
+      2,
+      5,
+      8
+    ],
+    "paired_states": 8,
+    "modalities": [
+      "RNA",
+      "ATAC"
+    ]
+  },
+  "metric": "representational similarity analysis between RNA and ATAC geometry",
+  "values": {
+    "scGPT": 0.735714,
+    "Geneformer": 0.632143,
+    "PCA": 0.814286
+  },
+  "descriptive_ranking": [
+    "PCA",
+    "scGPT",
+    "Geneformer"
+  ],
+  "statistical_inference": false,
+  "cells_as_biological_replicates": false,
+  "visual_encoding": {
+    "bridge_curvature": "representation identity",
+    "bridge_width": "fixed",
+    "bridge_opacity": "fixed",
+    "exact_RSA_value": "printed in dedicated model capsule"
+  },
+  "interpretation": "The relative organization of paired EBV infection states in RNA is substantially recapitulated in chromatin accessibility, providing orthogonal molecular validation.",
+  "important_caution": "This is a geometry-level cross-modal comparison. The representation ranking is descriptive and is not interpreted as a universal model ranking.",
+  "layout_refinement": {
+    "secondary_metric_subtitle_removed": true,
+    "metric_heading_single_line": true,
+    "scGPT_capsule_lowered": true,
+    "result_capsule_width": 2.2,
+    "dedicated_model_text_zone": true,
+    "dedicated_rho_text_zone": true,
+    "Geneformer_text_collision_fixed": true,
+    "vertical_capsule_spacing_increased": true
+  }
+}

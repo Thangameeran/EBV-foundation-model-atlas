@@ -1,0 +1,16 @@
+analysis	comparison	metric	Frozen_scGPT	Pseudobulk_PCA	PCA_minus_scGPT
+GSE189141_response_direction	0_to_2	cosine_similarity	0.9852698247008996	0.950373735991574	-0.0348960887093257
+GSE189141_response_direction	2_to_5	cosine_similarity	0.7583553688924253	0.8692616974529457	0.1109063285605204
+GSE189141_response_direction	5_to_8	cosine_similarity	0.2069953097390972	0.5298213762717321	0.3228260665326349
+GSE189141_response_direction	0_to_8	cosine_similarity	0.9164220172717704	0.9342227641195684	0.017800746847798
+GSE189141_cross_donor_recognition	overall	euclidean_accuracy	0.75	0.875	0.125
+GSE189141_cross_donor_recognition	overall	cosine_accuracy	0.75	0.875	0.125
+GSE272763_response_vector_transfer	P3_late_mean vs B958_HT24	cosine_similarity	-0.0625495226979765	0.0050795215361427	0.0676290442341192
+GSE272763_response_vector_transfer	P3_late_mean vs Akata_Ig24	cosine_similarity	-0.4278120325397187	-0.0187730216323807	0.4090390109073379
+GSE272763_response_vector_transfer	P3_late_mean vs P3_MeOH24	cosine_similarity	0.3807881819010983	0.1820134121935996	-0.1987747697074986
+GSE272763_response_vector_transfer	P3_HT48 vs P3_HT72	cosine_similarity	0.8434887491581533	0.8961305503314109	0.0526418011732575
+GSE272763_response_vector_transfer	B958_HT24 vs Akata_Ig24	cosine_similarity	0.4786611471063378	0.0128402810641111	-0.4658208660422266
+mixed_context_state_classification	overall	euclidean_accuracy	0.4	0.2	-0.2
+mixed_context_state_classification	overall	cosine_accuracy	0.4	0.2	-0.2
+P3_only_state_classification	overall	euclidean_accuracy	0.6666666666666666	0.6666666666666666	0.0
+P3_only_state_classification	overall	cosine_accuracy	0.6666666666666666	0.6666666666666666	0.0

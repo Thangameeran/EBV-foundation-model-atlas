@@ -1,0 +1,17 @@
+{
+  "n_samples_locked": 20,
+  "n_embedding_dims": 512,
+  "n_ai18_columns_all": 14,
+  "n_ai18_columns_canonical": 7,
+  "n_ai18_columns_dropped_duplicate_scgpt_suffix": 7,
+  "n_usable_targets": 7,
+  "usable_targets": [
+    "AI18_join_matched",
+    "AI18_median_signed_low",
+    "AI18_n_cells",
+    "AI18_pearson_signed_vs_log1p_lytic",
+    "AI18_spearman_signed_vs_log1p_lytic",
+    "AI18_auc_signed_mixed_vs_low",
+    "AI18_median_signed_mixed"
+  ]
+}

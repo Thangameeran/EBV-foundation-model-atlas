@@ -1,0 +1,16 @@
+{
+  "tokenized_dataset_path": "/media/user/\u65b0\u589e\u78c1\u789f\u5340/EBV_virtualcell/foundation_model_v2/step12_geneformer_tokenize_20260416_164137/tokenized/ebv_locked_v2.dataset",
+  "n_rows_tokenized": 194153,
+  "column_names": [
+    "input_ids",
+    "sample_unit",
+    "split",
+    "dataset_std",
+    "sample_std",
+    "donor_std",
+    "time_std",
+    "condition_std",
+    "batch_std",
+    "length"
+  ]
+}

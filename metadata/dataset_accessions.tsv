@@ -1,4 +1,0 @@
-"accession"	"data_role"	"final_cells"	"final_sample_units"	"notes"
-"GSE158275"	"EBV-associated B-cell atlas component"	5704	2	"Initial source contained 9,824 cells across 3 samples. The locked atlas retained 5,704 cells across 2 samples. The exact historical exclusion rationale was not recovered during release auditing."
-"GSE189141"	"Early EBV infection time-course component"	105830	8	"Final locked atlas contribution."
-"GSE272763"	"Inducible lytic-response component"	82619	10	"Final locked atlas contribution."

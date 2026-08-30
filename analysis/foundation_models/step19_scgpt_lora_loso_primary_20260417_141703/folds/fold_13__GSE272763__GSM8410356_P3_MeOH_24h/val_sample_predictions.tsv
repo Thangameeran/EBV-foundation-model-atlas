@@ -1,0 +1,2 @@
+split	sample_unit	y_true	y_pred
+val	GSE272763__GSM8410357_P3_HT_24h_rep2	-0.2738879919052124	-0.14328028996897046

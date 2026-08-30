@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "dataset": "GSE282400",
+  "n_cells": 41309,
+  "n_samples": 7,
+  "filtering_applied": false,
+  "candidate_rules_tested": [
+    "R0_no_filter",
+    "R1_complexity_only_200genes_500UMI",
+    "R2_complexity_only_300genes_500UMI",
+    "R3_300genes_500UMI_mt50",
+    "R4_300genes_500UMI_mt40",
+    "R5_300genes_500UMI_mt30",
+    "R6_300genes_500UMI_mt20"
+  ],
+  "selection_guardrail": "QC-rule choice must be based only on technical QC distributions and retention balance. No EBV signal, WT/LPKO biological response, embedding geometry, or downstream endpoint is used to choose filtering.",
+  "next_step": "Review this audit and lock one primary QC rule plus at least one sensitivity rule before producing any filtered dataset."
+}

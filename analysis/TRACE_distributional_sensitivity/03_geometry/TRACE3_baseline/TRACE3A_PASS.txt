@@ -1,0 +1,4 @@
+TRACE-3A PASS
+Centroid geometry calculated.
+Design RSA calculated.
+Cross-representation RSA calculated.
